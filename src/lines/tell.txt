@@ -65,7 +65,7 @@ mend|One of the lenses in her binoculars has fogged on the inside. She's just us
 food|There's a plate on the workbench. It's got a knife and a fork on it, set very straight, and nothing else.
 water|The kettle's cold. That's how you know. The kettle's never cold.
 rest|"Just resting my eyes," he says. He's standing up.
-warm|He's got newspaper up his jumper. He crackles.
+warm|He's got newspaper stuffed up his sweater. He crackles.
 dry|There's a bit of roof missing over the wing. He's holding an umbrella over the aeroplane.
 mend|He's taped his spectacles. They're on at a slant. He's got his head at a slant, to match.
 ## oona
