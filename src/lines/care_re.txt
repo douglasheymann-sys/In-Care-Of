@@ -285,3 +285,88 @@ tomasz|He doesn't ask. He takes the bag off your shoulder, and puts a glass of t
 tomasz|"A tired man lays a crooked wall," he says. He puts you in the good chair, and turns it to the river, and sweeps round you.
 kit|"Dude. When did you EAT?" they say, and there are nine kinds of snack on the ground, and they're ranking them for you.
 kit|They sit down next to you. Kit does. They sit right down on the ground. "See?" they say. "It's not even hard."
+## celeste
+food|I had an apple. | …It was in a painting. I see what's happened.
+food|*She eats it over a sheet of newspaper, neatly, all the way to the end, and looks surprised at the paper.
+water|*She drinks it. She looks at the empty glass as if it had been a rather short book.
+water|I poured one this morning. | *You both look at it. There's a brush in it.
+rest|I'll close my eyes until the glue takes. | *The glue took an hour ago.
+rest|*She's asleep sitting up, very straight, with her finger marking her place.
+warm|I'm not cold. | *She's got her hands round it before the end of the sentence.
+warm|It's kept at sixty for the leather. | Nobody's ever asked what I'm kept at.
+dry|Not on the sheepskin! | …I beg your pardon. Thank you. Yes. I'm soaked.
+dry|*She lets you take the wet coat off her shoulders. She holds quite still, like a page being turned.
+mend|You've mended the mender. | There's a joke in that. I'll have it by Thursday.
+mend|*She runs her thumb over it, twice, looking for the join.
+fuss|I'm not a rare item. You needn't use both hands.
+deep|You did that without a word. | I kept waiting for the invoice.
+deep|I've spent my life looking after things that can't say when it hurts. | You asked me where it hurt.
+again|A second edition. | I like it better than the first.
+## omar
+food|I had the crackers from the nurses' station. | They're not food. They're a sort of an idea of a plate.
+food|*He sits down to eat it. He's surprised at the chair.
+water|Oh, that's good. | All that river, and I never think of it.
+water|*He drinks half, and holds the rest out for you, and doesn't look away from the cable.
+rest|If I sit, somebody'll need a, | *He's asleep. The wheel goes round. Nobody needs a thing.
+rest|Wake me at thirty miles an hour. | *You read him the dial for an hour. It says four.
+warm|It gets you in the ears, up there. | *He lets you do the scarf. He puts his chin up, like a kid at a bus stop.
+warm|*He holds it against his chest, under the jacket, on the side where the phone used to go.
+dry|I was only out there for a minute. | …It was a bunch of minutes.
+dry|You brought a towel? Up the hill? | You biked a towel up a hill.
+mend|*He opens it and shuts it, five or six times. | That's been squeaking since May. I'd thought it was me.
+mend|You fixed that while I was talking. | I didn't even see you.
+fuss|I'm okay. Really. I'm the guy who asks if everybody's okay.
+deep|I do this for three hundred people a day. | Nobody's ever done it back.
+deep|You didn't say "mind the step." You just put your hand there.
+again|Same time tomorrow? | …I'm kidding. I'm sort of kidding.
+## vivian
+food|Is this a sandwich? | Don't tell me what's in it. I'm going to have an experience.
+food|I ate! I had a mint. | It was a big mint.
+water|*She drinks it in one go and holds out the cup, a bit to the left of you. You move to the left.
+water|God, I was a raisin. | I was a raisin in a headset.
+rest|I'm just resting my eyes. | …I know. I heard it too. Shut up.
+rest|*She's flat on her back, center stage, with her arms out. She's snoring in the dark like a little saw.
+warm|It's always freezing in a theater. | They heat it with applause.
+warm|What color's the blanket? | *You tell her. She pulls it up to her chin. "Perfect," she says.
+dry|I walked home in that? | I thought it was a sound cue.
+dry|*You do her hair with the towel. She shuts her eyes, and tips her head, and for once she doesn't say anything at all.
+mend|You taped it! You used MY tape! | You tore it with your teeth. I heard you. I've never been so attracted to anybody.
+mend|*She finds the place with her fingertips. | That's a nice tight wrap. Who taught you?
+fuss|I can find my own MOUTH, honey.
+deep|You didn't grab my arm. | You just made some noise with your feet, so I'd know where the wall was.
+deep|That's going in the book. | "Like when someone puts your cup down where you left it."
+again|Encore! | *She's clapping. She means it.
+## jonah
+food|Is that REAL food? With a VEGETABLE?
+food|*He eats it so fast that he has to hold on to the counter. "Thanks," he says. "I think I was mad because of that."
+water|I had an energy drink! | *He looks at the water. "Oh, right," he says. "This stuff."
+water|*He drinks it, wipes his mouth on a cape, and does a small, quiet burp, and says sorry to the cape.
+rest|No, I'm good, I'm good, I'm, | *You catch the wrench on its way down.
+rest|Can you count them? If I lie down? | *You count them. Fourteen. He was gone by six.
+warm|My hands are cold? | *He looks at them. "Oh, dude," he says. "They're BLUE."
+warm|*He puts the blanket on like a cape. It takes him a minute to put it on like a blanket.
+dry|I'm not wet, I'm AERODYNAMIC. | …Yeah, okay. I'm really wet.
+dry|*You hand him a dry shirt. It's got a wolf on it. He puts his hand on his heart.
+mend|That's been broken since I got it! I thought that's how it WENT!
+mend|You trued it. You trued it better than me. | *He spins it by his ear with his eyes shut.
+fuss|I'm fine! I'm indestructible! Ow. Don't touch that one.
+deep|Nobody checks MY strap. | *He's holding on to it where you tugged it.
+deep|You stuck a bear on me. | That's my thing. I'm the guy with the bears. | …Can you do the other knee?
+again|You did it AGAIN! You can't just keep on doing it! | …Can you keep on doing it?
+## imani
+food|I was going to eat. | I was going to eat right after that row, about four rows ago.
+food|*She takes a bite, and shuts her eyes, and sits down on an upturned pot, and gives the job her whole attention.
+water|*She's halfway to pouring it on the seedlings. She stops. She drinks it, looking right at you.
+water|I tell everybody else. | "Water at the roots, and in the morning." Listen to me.
+rest|There's a tray wants turning. | *You turn the tray. When you look round, she's got her boots off.
+rest|*She sleeps on the peat sacks with one hand open. You've never seen it open before.
+warm|Mm. | You had that by the fire. You thought about it before you came.
+warm|My feet are cold. I didn't say so. | How'd you know that? I never told my feet that they could talk.
+dry|I'm not sugar. | *But she stands there and lets you hang up the coat.
+dry|Put it round the both of us. | It's a big towel. Don't be foolish.
+mend|You sharpened them. | *She tries the edge on a leaf. It falls without a sound. She looks at you a good while.
+mend|You sewed that glove. | With green thread. You went and found green.
+fuss|All right. I'm not a cutting. You can let go.
+deep|I keep on waiting to find out what it's for.
+deep|I didn't get up. | Did you see that? You were doing it, and I just let you, and I didn't get up.
+again|I could get used to you. | I'm trying to do it slowly.

@@ -6,7 +6,9 @@ const CL=[{id:'top',n:'Tophill',line:'trail',a:[84,116],b:[104,168],r:'v',g:[2,3
  {id:'pum',n:'Pumpkin Ridge',line:'ridge',a:[163,254],b:[191,211],r:'h',g:[3,6,9,12,8,5,10,13,9,6,11,14,8,3],w:'Gravel. Fourteen percent in the last corner. Nobody will tell you it’s fun.'},
  {id:'kev',n:'Kevin',line:'salt2',a:[298,119],b:[257,122],r:'f',g:[3,6,9,11,8,6,9,12,10,7,4],w:'Saltzman Road, on the map. Kit named it. It isn’t mean, it’s only a lot.'},
  {id:'mom',n:'Kevin’s Mom',line:'germ',a:[296,61],b:[240,56.4],r:'f',g:[5,9,12,10,13,11,8,12,15,10,6,3],w:'Germantown Road. She’s heard about you from Kevin.'},
- {id:'lane',n:'Firelane 3',line:'lane3',a:[256,180.6],b:[213,181],r:'f',g:[4,8,11,7,5,9,13,8,4],w:'Gravel and roots, up to Skyline. The owls keep score.'}];
+ {id:'lane',n:'Firelane 3',line:'lane3',a:[256,180.6],b:[213,181],r:'f',g:[4,8,11,7,5,9,13,8,4],w:'Gravel and roots, up to Skyline. The owls keep score.'},
+ {id:'zoom',n:'The way they come down',line:'park',a:[276,298.3],b:[234,294],r:'w',g:[3,5,7,6,8,9,7,10,8,6,4],w:'From Goose Hollow, up through the roses. At night there are people coming the other way on very small bicycles.'},
+ {id:'marq',n:'Marquam Hill',line:'hill',a:[276,339.4],b:[252.4,312],r:'w',g:[4,7,9,11,8,12,14,10,13,9,5],w:'The tram does it in three minutes. This is the other way.'}];
 for(const c of CL){const L=lines[c.line],near=p=>L.reduce((b,q,i)=>{const d=Math.hypot(q[0]-p[0],q[1]-p[1]);return d<b[0]?[d,i]:b},[1e9,0])[1];c.i0=near(c.a);c.i1=near(c.b);c.s=c.i1>c.i0?1:-1;c.N=Math.abs(c.i1-c.i0);c.foot=L[c.i0];c.top=L[c.i1];c.pt=p=>L[clamp(Math.round(c.i0+c.s*p),0,L.length-1)];c.gr=p=>{const u=clamp(p/c.N,0,.9999)*(c.g.length-1),i=u|0;return c.g[i]+(c.g[i+1]-c.g[i])*(u-i)};
  c.x0=Math.min(...L.map(p=>p[0]))-3;c.x1=Math.max(...L.map(p=>p[0]))+3;let h=0;c.h=[0];for(let i=1;i<=60;i++)c.h.push(h+=c.gr(i/60*c.N));}
 const clAt=(x,y)=>{let b=null,bd=26;for(const c of CL)for(let p=0;p<=c.N;p+=2){const q=c.pt(p),d=Math.hypot(q[0]*16-x,q[1]*16-y);if(d<bd){bd=d;b=[c,p]}}return b};

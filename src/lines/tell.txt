@@ -103,3 +103,38 @@ rest|They ran past you, and turned round, and ran past you again. They didn't kn
 warm|They're bouncing. It isn't the happy one. Their lips are blue.
 dry|There's a noise when they walk like somebody eating soup.
 mend|The sole's come off one shoe. It's flapping. They've started saying hello to it.
+## celeste
+food|There's an apple on the bench with a label on it. It says, "Lunch, Tuesday." It isn't Tuesday.
+water|She's licked her thumb to turn the page, and it's done no good. She tries again. She frowns at the thumb.
+rest|She's sewn the same section in twice. She's looking at it with real dislike.
+warm|She's got a sheepskin offcut round her neck, and she's pretending that it's work.
+dry|There's a drip on her collar, and she's standing so that it'll miss the book.
+mend|Her chair's got a bad leg, and she's got four volumes of sermons under it. She's sitting very carefully.
+## omar
+food|His stomach goes, in the middle of the bridges. "And that's the Fremont," he tells it.
+water|He clears his throat before the announcement, and then again in the middle of it.
+rest|He's leaning on the glass with his eyes shut, and his lips are doing the bridges.
+warm|He's got both hands in his armpits, and he's working the button with his elbow.
+dry|There's a puddle in the shape of two shoes, and he's standing in it, telling somebody to mind the wet.
+mend|The door squeaks. He winces, every time, and says sorry to whoever's nearest.
+## vivian
+food|She's chewing on a pencil, and she's not doing it to think.
+water|She's gone hoarse. She's still shouting, only it's coming out as a sort of rustle.
+rest|She's put her hand on the rail, and it's stayed there. She's having a little talk with it.
+warm|She's holding her hands over a lamp. It's off.
+dry|Her hair's dripping on the script, and the purple's running. Act Two looks like a sunset.
+mend|There's tape on her shoe, and tape on the tape. It flaps when she walks. She's counting the flaps.
+## jonah
+food|He's talking even faster than usual, and he's just called you "Mom."
+water|He licks his lips and grins, and one of them splits. "I'm good!" he says.
+rest|He's got the same screw in his hand that he had an hour ago, and he's looking for it.
+warm|He's bouncing. It isn't the good kind.
+dry|He's wearing a garbage bag, and it's got a hole in it, and he's telling people it's a vent.
+mend|There's something wrong with his front wheel. He's riding a circle round it, so as not to look.
+## imani
+food|She's stopped singing. There's a sandwich on the fence post, and a crow's looking at it, and so's she.
+water|She's just watered eleven hundred roses, and she's licking the salt off her lip.
+rest|She's leaning on the rake. That's what it's for, but she isn't usually this far over.
+warm|She's got her hands down in the compost. It's warm in there. She says she's checking it.
+dry|Rain's running off the brim of her hat and down her neck, and she's telling a bush that it'll soon be over.
+mend|There's a thorn hole in her glove, and she keeps on finding it with the same finger.

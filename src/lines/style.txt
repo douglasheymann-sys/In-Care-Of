@@ -125,3 +125,43 @@ match|You look nice today. I'm only saying it because it's true.
 loud|I saw that from the end of the street, and I thought, good.
 wet|You want a raincoat, you do. Second Wind's got them.
 cold|Aren't you cold? I'm cold, and I've got two of everything on.
+## celeste
++old|That's been relined. By hand. | *She's turned back the front of it before she's thought. "I'm so sorry," she says. "I do ask, usually."
++neat|You've pressed the seams open. | I may have to sit down.
+-loud|It's a great many colors. | I expect that they've been introduced.
+-sport|What's it made of? | *She touches it. She looks at her fingers. "Ah," she says. "Oil."
+cold|You've come out in your endpapers. | *She gives you a cardigan. There's a pencil in the pocket.
+wet|Not near the vellum. | …Come here, then. Come in the back. There's a stove.
+match|That's properly bound. | Nothing's fighting anything. I could look at it for some time. I have been.
+## omar
++soft|That looks warm. | I mean, it looks like it'd be nice to stand next to.
++work|You've got pockets. | I like somebody who's got a place for things.
+-wild|You're going to blend into the hill. | I'd never find you. Don't wear that when I'm looking.
+-loud|I could see you from the top. | I could see you from the top with my eyes shut.
+cold|You're not dressed for up there. | *He's already got one arm out of his jacket.
+wet|There's a heater under bench three. | Don't tell folks. They'll all want bench three.
+match|You look like you're going somewhere. | I mean somewhere good.
+## vivian
++loud|YES. | God, yes. I could find you in a crowd. I could find you in a FIELD.
++old|Turn around. That's a real one. That's got a history. | I think that I went out with that jacket.
+-neat|You look like somebody's lawyer. | It's very clean. Is that good? I can't tell if you're happy.
+-work|It's brown, honey. | It's brown on brown. I lost your legs.
+cold|You'll catch your death. It's ACT ONE, they always die by three.
+wet|*She puts out a hand and finds your sleeve. She wrings it. "Special effects," she says.
+match|Somebody dressed you. | You did that? By yourself? Come here and let me see it on the edges.
+## jonah
++loud|DUDE! You can see that from SPACE! | That's the safest jacket I've ever seen in my life!
++sport|Oh, that's FAST. That's a fast shirt. | Is it faster on? It's faster on.
+-neat|You look so nice! | *He's holding his hands up, away from you. They're covered in grease. He doesn't know where to put them.
+-old|It's got moths, my dude. | You're, like, sixty percent coat.
+cold|You need a cape. | *He's got a cape. Of course he's got a cape. It's got a lining.
+wet|You're soaked! That's so slippery! Get off the bike! | Get ON the couch!
+match|Whoa. It all, like, GOES. | Did somebody help you? Can they help me?
+## imani
++wild|Now, that's a sensible color. | You could sit down in that.
++soft|*She takes the cuff between two fingers. | That's a petal. That's what that is.
+-loud|I can't hear what you're saying over that shirt. | *She's laughing. She's looking at it again.
+-sport|You're all zipped up like a packet of seeds.
+cold|Where's your mulch? | You can't go into the winter with your roots bare.
+wet|You'll do. I've got tomatoes who'd pay for that. | Come in the shed, though.
+match|Well, look who's in bloom. | In December.

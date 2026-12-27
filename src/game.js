@@ -4,7 +4,7 @@ const fresh=()=>({look:defLook(),name:'',money:12,food:72,water:80,tire:82,chain
 let S_=fresh(),doll=null,npcDoll={},mode='title',menu=null,near=null,act2=null,cam={x:0,y:0},you={x:0,y:0,a:-Math.PI/2,v:0,ph:0,dir:'back',flip:false,idle:0,jog:0},room=null,drops=[],bellT=-9,busy=false,zone='',zoneT=0,cars=[],anims=[],still=0,scene=null,wx_='clear';
 const save=()=>{try{if(mode==='play'){S_.x=room?room.door.x:you.x;S_.y=room?room.door.y+7:you.y;localStorage.setItem(KEY,JSON.stringify(S_))}}catch(e){}};
 const hasSave=()=>{try{return !!localStorage.getItem(KEY)}catch(e){return false}};
-const load=()=>{try{S_={...fresh(),...JSON.parse(localStorage.getItem(KEY))};return true}catch(e){return false}};
+const load=()=>{try{S_={...fresh(),...JSON.parse(localStorage.getItem(KEY))};if(S_.q===14&&!S_.f.end){S_.q=13;S_.f.danceDay=0}return true}catch(e){return false}};
 const bikeU=()=>({...S_.up,col:S_.col,bag:1,tent:!S_.tent});const redoll=()=>{doll=makeDoll(S_.look,bikeU())};
 const hour=()=>S_.min/60,night=()=>hour()<6.3||hour()>=18.6;
 const have=k=>(S_.bag[k]||0)>0,give=(k,n=1)=>{if(n<0&&/^q_/.test(k)&&k!=='q_key')S_.done++;S_.bag[k]=(S_.bag[k]||0)+n;if(S_.bag[k]<=0)delete S_.bag[k]};
@@ -17,9 +17,10 @@ let nearLine=null;
 function trailHelp(x,y,ax,ay){let best=null,bd=30;for(const k of['trail','bikeN','bikeS','lakeloop','linear','over','ridge','wild','salt','salt2','lane3','ridge2','balch']){const L=lines[k];for(let i=0;i<L.length;i+=2){const dx=L[i][0]*16-x,dy=L[i][1]*16-y;if(dx>30||dx<-30||dy>30||dy<-30)continue;const d=Math.hypot(dx,dy);if(d<bd){bd=d;best=[L,i]}}}
  if(!best)return null;const[L,i]=best;const s=(d)=>{const j=clamp(i+d*5,0,L.length-1),p=L[j];return[p[0]*16-x,p[1]*16-y]};const f=s(1),b=s(-1),df=f[0]*ax+f[1]*ay,db=b[0]*ax+b[1]*ay;const p=df>=db?f:b,n=Math.hypot(...p);if(n<8)return null;return[p[0]/n,p[1]/n,bd]}
 const surf=(x,y)=>cellAt(x,y);
+const SLIP=[4,-4,8,-8,12,-12,16,-16];
 function move(dx,dy){const r=S_.on?4:3;let hit=0;const t=(x,y)=>room?roomBlocked(x,y):blocked(x,y,r);
- if(!t(you.x+dx,you.y))you.x+=dx;else{hit=1;if(Math.abs(dx)>.01){for(const s of[4,-4,8,-8])if(!t(you.x+dx,you.y+s)&&!t(you.x,you.y+Math.sign(s))){you.y+=Math.sign(s)*Math.min(1,Math.abs(dx)+.2);hit=.4;break}}}
- if(!t(you.x,you.y+dy))you.y+=dy;else{hit=Math.max(hit,1);if(Math.abs(dy)>.01){for(const s of[4,-4,8,-8])if(!t(you.x+s,you.y+dy)&&!t(you.x+Math.sign(s),you.y)){you.x+=Math.sign(s)*Math.min(1,Math.abs(dy)+.2);hit=.4;break}}}return hit}
+ if(!t(you.x+dx,you.y))you.x+=dx;else{hit=1;if(Math.abs(dx)>.01){for(const s of S_.on?SLIP:SLIP.slice(0,6))if(!t(you.x+dx,you.y+s)&&!t(you.x,you.y+Math.sign(s))){you.y+=Math.sign(s)*Math.min(1,Math.abs(dx)+.2);hit=.4;break}}}
+ if(!t(you.x,you.y+dy))you.y+=dy;else{hit=Math.max(hit,1);if(Math.abs(dy)>.01){for(const s of S_.on?SLIP:SLIP.slice(0,6))if(!t(you.x+s,you.y+dy)&&!t(you.x+Math.sign(s),you.y)){you.x+=Math.sign(s)*Math.min(1,Math.abs(dy)+.2);hit=.4;break}}}return hit}
 function input(){let ax=0,ay=0;if(P.down&&!P.ui&&P.moved){if(S_.steer===1){const X=you.x-(room?room.cx:cam.x),Y=you.y-(room?room.cy:cam.y)-10;ax=(P.x-X)/46;ay=(P.y-Y)/46}
   else{let dx=P.x-P.sx,dy=P.y-P.sy,m=Math.hypot(dx,dy);if(m>26){P.sx+=dx*(m-26)/m;P.sy+=dy*(m-26)/m;dx=P.x-P.sx;dy=P.y-P.sy;m=26}if(m>3){ax=dx/22;ay=dy/22}}const m=Math.hypot(ax,ay);if(m>1){ax/=m;ay/=m}}
  if(keys.ArrowLeft||keys.a)ax=-1;if(keys.ArrowRight||keys.d)ax=1;if(keys.ArrowUp||keys.w)ay=-1;if(keys.ArrowDown||keys.s)ay=1;const m=Math.hypot(ax,ay);return m>1?[ax/m,ay/m]:[ax,ay]}
@@ -120,7 +121,7 @@ function roomDraw(dt){const r=room,w=r.w*16,h=r.h*16;rect(0,0,W,H,'#0b1024');con
  for(const x of r.win){spr('i_win',x*16-12-X,-13-Y);if(!n){g.fillStyle='rgba(255,238,180,.17)';for(let k=0;k<30;k++)g.fillRect(R(x*16-9-X-k*.35),40-Y+k,18,1)}}
  {const B_=[...r.win.map(x=>[x*16-15,x*16+15]),...r.it.filter(o=>o[2]<3.6&&F[o[0]][3]>28).map(o=>[o[1]*16-F[o[0]][2]/2-2,o[1]*16+F[o[0]][2]/2+2])];for(let x=12,k=0;x<w-12&&k<3;x+=11){const q=9+(hash(x,r.w)*4|0);if(B_.some(b=>x+q>b[0]&&x-1<b[1]))continue;const a=x-X,b=-9-Y+(hash(x,3)*3|0);rect(a-1,b-1,q+2,11,'ink');rect(a,b,q,9,'#b07c4c');rect(a+1,b+1,q-2,7,['#8cc4f2','#f0d8a8','#c8d4b0'][x%3]);rect(a+1,b+5,q-2,3,['#4a8648','#b8543a','#5b6488'][x%3]);k++;x+=q+14}}
  spr('i_mat',w/2-9-X,h-10-Y);rect(w/2-10-X,h-Y,20,6,n?'navy':'lit2');rect(w/2-11-X,h-Y,1,6,'ink');rect(w/2+10-X,h-Y,1,6,'ink');
- const L=[];for(const[nn,x,y,o]of r.it)L.push([o&&o.fl?-1:y*16,o&&o.id==='dtrain'?()=>deepTrain(x*16-X,y*16-Y):()=>foot(nn,x*16-X,y*16-Y)]);{const f=roomFire();if(f)L.push([f.y*16+1,()=>{fireArt(f.x*16-X,f.y*16-Y-1,1,.85,0)}])}if(r.keep)L.push([r.keep.y*16,()=>{const k=r.keep,d=keepDoll(k.seed);shadow(k.x*16-X,k.y*16-Y,6);cvs(d[Math.hypot(you.x-k.x*16,you.y-k.y*16)<60?'front0':'front0'],k.x*16-X-12,k.y*16-Y-35)}]);
+ const L=[];for(const[nn,x,y,o]of r.it)L.push([o&&o.fl?-1:y*16,o&&o.id==='dtrain'?()=>deepTrain(x*16-X,y*16-Y):o&&o.dr?()=>DEADART[o.dr](x*16-X,y*16-Y,nn):()=>foot(nn,x*16-X,y*16-Y)]);{const f=roomFire();if(f)L.push([f.y*16+1,()=>{fireArt(f.x*16-X,f.y*16-Y-1,1,.85,0)}])}if(r.keep)L.push([r.keep.y*16,()=>{const k=r.keep,d=keepDoll(k.seed);shadow(k.x*16-X,k.y*16-Y,6);cvs(d[Math.hypot(you.x-k.x*16,you.y-k.y*16)<60?'front0':'front0'],k.x*16-X-12,k.y*16-Y-35)}]);
  for(const p of npcs)if(p.here&&!p.lock)L.push([p.y,()=>person(p,p.x-X,p.y-Y)]);for(const e of extras())L.push([e.y,()=>foot(e.n,e.x-X,e.y-Y,e.flip)]);L.push([you.y,()=>youDraw(you.x-X,you.y-Y)]);L.sort((a,b)=>a[0]-b[0]);for(const l of L)l[1]();
  const li=[[w/2-X,h/2-Y,'L56'],[w/2-X,h/2-Y,'L56','#806040']];for(const[nn,x,y]of r.it)if(/oven|i_stove/.test(nn))li.push([x*16-X,y*16-14-Y,'L56','#ff9c50']);{const f=roomFire();if(f)li.push([f.x*16-X,f.y*16-Y,'L56','#ff9c50'],[f.x*16-X,f.y*16+16-Y,'L56',(T*9|0)%3?'#e08040':'#c87038'])}for(const x of r.win)li.push([x*16-X,30-Y,'L36',n?'#4058a0':'#fff0c8']);lightPass(li,n?[150,140,176]:[236,228,220])}
 const shc={};const shadeH=(c,f)=>shc[c+f]??=(()=>{const[r,g_,b]=rgb(c);return`rgb(${r*f|0},${g_*f|0},${b*f|0})`})();

@@ -286,7 +286,7 @@ sip2|I read the bag. | I know that it's only coffee. I read the bag, and I read 
 sip3|We'd have it out of the lid, me and Mam. In the van. | There'd be needles in it. | I still think that it's missing something, without the needles.
 sip4|The night we were in the hospital, there was a machine. | It did chicken soup and it did coffee, and it did them out of the same spout. | I had nine. I can taste it now. I said to Niamh's mother, "Can I get you one?" And she said, "No, Oona." So kindly.
 sip5|You made this, and I drank it, and I didn't look at it first. | *She looks into the cup. It's empty. | Would you look at that. It is fine.
-mine|*There's a cup by your head, with a leaf laid across the top to keep it warm. | It's only a maple leaf, she says, from the other side of the shed. | I've checked. Yes. You can lick it.
+mine|*There's a cup by your head, with a leaf laid across the top to keep it warm. | It's only a maple leaf. From the other side of the shed. | I've checked. Yes. You can lick it.
 ## rafael
 take|A little sugar. | It's for the spoon. I like what the spoon does.
 see|May I? | *He puts the little microphone next to the kettle. "Go ahead," he says. "I'm not here."
@@ -312,7 +312,7 @@ sip2|There was a diner in Burbank, open all night, for people who mixed. | We'd 
 sip3|Marisol took hers cold. She'd make it, and she'd practice, and she'd forget. | I used to drink hers after she'd gone to bed. | I don't know why. It tasted of the Elgar.
 sip4|I can't hear it boil. | I burned a pot out, last week. I was standing next to it. | I threw it in the river, so that nobody'd see. I stood there, and I thought, now I'm a man who throws pots into rivers.
 sip5|You do three taps, on the filter. Then you breathe out. | I can't always get the taps. | I get the breath. I'm usually holding on to you for that part.
-mine|*He's put a coffee next to you, and his hand's flat on the table by it. | It's drumming, he says. The rain. You can feel it in the cup. | Put your hand here. It's in three.
+mine|*He's put a coffee next to you, and his hand's flat on the table by it. | It's drumming. The rain. You can feel it in the cup. | Put your hand here. It's in three.
 ## bea
 take|Hot, and in something with a lid. | I've never once finished one sitting down.
 see|You've got it on a level surface. | I'm not going to say anything. I'm just very attracted to that.
@@ -338,7 +338,7 @@ sip2|People leave me coffees on the hood. | I never know who it is. | I stand th
 sip3|Dad's was always half a cup. | The bell'd go. | My mom'd put a saucer on it. There'd be four or five round the house, with saucers on. It's how you knew that he was coming back.
 sip4|The day we found Edie, somebody put a cup in my hand. | I held it for the whole of the, for everything. | I had to sign something, and I couldn't work out how to put it down. ? What did you do? > I signed with it in my hand. | There's a ring on the form. It's right by my name.
 sip5|I finished it. | Look. That's the bottom. | I'm thirty-eight. I've never seen the bottom of a cup of coffee.
-mine|*There's a cup on the box by the bed, and there's a saucer on it. | I'm not going anywhere, she says. She's got her boots off. | I just wanted to do it. I wanted to do it, and then not go.
+mine|*There's a cup on the box by the bed, and there's a saucer on it. | I'm not going anywhere. | *She's got her boots off. | I just wanted to do it. I wanted to do it, and then not go.
 ## tomasz
 take|In a glass. With the mud. | You'll make a face. Everybody makes a face.
 see|You weigh it. | My mother weighs with her eye. But she's got a very accurate eye. She once weighed a priest.
@@ -350,7 +350,7 @@ bloom|*He nods at it, the way he'd nod to a man across a street.
 drip|This is how you make a cave.
 drip|You see. Nothing's pushing it. | It just goes down because that's where down is.
 drip|I like a thing that you can't hurry by being important.
-love|*He says something, in Polish, to the cup. | I told it that it can stay, he says.
+love|*He says something, in Polish, to the cup. | I told it that it can stay.
 love|That's Christmas. | There were nuts, on a string. We weren't allowed to touch the string.
 love|It's got a good foundation. | You could put something on that.
 like|This is honest.
@@ -364,7 +364,7 @@ sip2|The boy at the hardware store makes me one. "Here you go, Tom." | It's terr
 sip3|My father drank it standing up, at the window, and he looked at the wall. | He'd leave a little. For the wall, I used to think. He'd go out, and he'd throw it on the stones.
 sip4|Seven years ago, my mother rang me, and I'd just made a glass of it. | I came back to it after. There was a skin on it. I drank it. | I thought, this was made by somebody whose father was alive.
 sip5|I made two, this morning. I put them on the wall, outside. | I looked at them. Two glasses, with the river behind them. | I thought, there. I'm finished. Somebody can take the scaffolding away.
-mine|*There's a glass of it on the wide stone by the bed. He cut that stone to be exactly as wide as a glass. | Wait, he says. Let the mud go down. | He's holding your foot. He isn't doing anything with it. He's only waiting for the mud.
+mine|*There's a glass of it on the wide stone by the bed. He cut that stone to be exactly as wide as a glass. | Wait. Let the mud go down. | *He's holding your foot. He isn't doing anything with it. He's only waiting for the mud.
 ## kit
 take|Can I just eat the beans? | Kidding. Loads of milk. Like, a cow.
 see|How long does it TAKE? | …No, it's good. It's good for me. I'm being so good.
@@ -391,3 +391,133 @@ sip3|I wasn't allowed it. When I was racing. | It was on the list. "Coffee, soda
 sip4|I'm not meant to have it now, either. The doctor said "limit." | I said, "Like, a mile?" | …I didn't tell you, because you were being so nice with the kettle. ? Do you want to stop? > Can we just do a small one? | A little tiny one. And you have the big one, and I'll watch.
 sip5|This is, like, a third of a cup. | It's the best coffee I ever had. I think it's because I'm not going anywhere after it.
 mine|*There are two cups. One's enormous. One's an eggcup. | That one's mine, they say, about the eggcup. | They clink it on yours so carefully. Then they get back in, and put their cold feet on you, and don't move for an hour.
+## celeste
+take|A square of chocolate, on the side. | Not in it. I like to be able to see where I am.
+see|You weigh it. | *She's stopped pretending to sew.
+see|You've creased the filter along the seam. | Nobody creases the filter.
+see|Slowly. | I'm not instructing you. I was enjoying it.
+bloom|Oh. It lifts. | Like a page that's been damp.
+bloom|That's the smell of my father's shop at six in the morning. | It was that, and lead.
+bloom|I'm going to say something about bubbles, and I'd rather that you didn't repeat it.
+drip|It's a very even hand. | You'd have made a decent finisher.
+drip|I like the last few. | They take their time. They know they're the end.
+drip|*She's watching the cup fill, with her chin on her fist. She's forgotten that anybody can see her.
+love|*She drinks it. All of it. Hot. She looks into the cup, as though somebody had moved the floor.
+love|There's a beginning, and then something happens. | I didn't guess it.
+love|I'd put that on the first page.
+like|That's very sound. | It's good, plain work, with no show in it.
+like|I'd recommend it to a friend. | I'd have to go and get one.
+no|It's rather bright. | It's like being read to by somebody who's standing up.
+no|There's lemon in it. | I'm sure that it means well.
+bad|It's a draft. | One should never judge a draft.
+bad|*She drinks it. She turns the cup round and drinks from the other side, in case it's better there.
+sip1|You drink from the left of the handle. | I've got it on a card.
+sip2|He brought me tea every morning. At nine. He'd put it down on whatever I was reading. | People used to say, "Isn't he good?"
+sip3|I let it go cold on purpose, at the end. | It was a sort of a protest. | He never noticed. He said, "You do like it cold."
+sip4|I poured one out this morning, and it was hot. | And I drank it. And there was nobody there to see. | I don't know why I should want to cry about a hot drink.
+sip5|I've written it in. The coffee. | It's in chapter four. | I couldn't get the smell right. I put, "Come here and I'll show you."
+mine|*There's a cup on your side. It's on a coaster. It's lettered. It says, "Hot."
+## omar
+take|Cardamom, if you've got it. | You crush it with the cup.
+see|My mother did that. With the spoon. | …No, go on. It's nice.
+see|You don't look at the clock. | I'd be looking at the clock.
+see|Can I hold something? | I'm no good at standing around. I know, it's my job.
+bloom|Look at it go up.
+bloom|That's the same smell in every kitchen that I look into. | I never knew what it was. I only ever saw the steam.
+bloom|*He's put his hand out flat over the steam, palm down, as if to see how windy it is.
+drip|That's four minutes. | It's always four minutes. I could do that.
+drip|It comes down, and it gets there. | I'm sorry. I'm at work in my head.
+drip|I like that it's got to go through something.
+love|*He holds it in his mouth, and he shuts his eyes. "Yeah," he says. "That's the kitchen."
+love|It's got a dip in it. | You get used to it, and then there's that dip.
+love|Could we just stay here a minute? | I don't mean the coffee. I mean the coffee, too.
+like|That's good. That's a good ride.
+like|I'd have that again. I'd have that on a Monday.
+no|It's a little bit like jam. | I like jam.
+no|It's sour. It isn't you. I think it's just what it's like.
+bad|It's hot, though. | I'll say this. It's a very hot one.
+bad|*He drinks it like you'd listen to a kid play the recorder.
+sip1|I get mine from the machine on nine. | It does soup, too. It's the same button.
+sip2|She'd let me have a sip. When she got in. I was six. | It was mostly milk. We'd stand at the window, and she'd say, "All right, who's up?"
+sip3|I had one in my hand that day. A coffee. | I held onto it the whole time. An hour and ten. | It was still full. I gave it to somebody.
+sip4|I make two. | I've always made two, it's how she did it. I'd drink the one, and I'd look at the other one. | I don't know how to make one.
+sip5|I made two this morning. | And you came in, and you picked it up, and you drank it. | You just drank it. You didn't know. I had to go and stand in the hall.
+mine|*There are two cups on the sill. He's already at the window. "All right," he says. "Who's up?"
+## vivian
+take|Black. In a mug with a handle. | On the RIGHT. My right.
+see|What's happening? Narrate!
+see|I can hear that you know what you're doing. | It's a rhythm. It's sort of filthy.
+see|Is there a flame? What kind? Is it blue? | Oh, I love a blue flame. It's the only honest thing in a kitchen.
+bloom|OH. There it is. That's the overture.
+bloom|*She's leaned over it with her eyes shut, and got a drip on her nose. She doesn't mind.
+bloom|You know that smell's a color? | It's a one-seventeen. It's the inside of a cello.
+drip|Shh. I'm listening to it. | It's getting smaller.
+drip|I could do a whole scene with that sound. | A woman, a kitchen, and that. And nobody comes home.
+drip|Is it nearly? Is it nearly? Don't tell me.
+love|*She takes a sip, and she puts her other hand flat on the table, like somebody in an elevator.
+love|That's a third act. | That's when you find out he had the letter all along.
+love|It's SMOKY. It's got a cigarette, and it isn't sorry.
+like|That's a very nice little number.
+like|I'd run it again. I'd run it for a season.
+no|It's a bit beige, honey. | It tastes like a man named Greg.
+no|There's a nut in it. | I've known a lot of nuts. I didn't need to drink one.
+bad|Well! | It's a preview. We can fix it in previews.
+bad|*She drinks it with one eye shut. "It's got presence," she says.
+sip1|Twenty-six years of coffee in the dark. | You learn to pour by the sound. It goes up. When it's high, you stop.
+sip2|My first husband used to throw his. | He'd say it was the character. | I'd say, "Whose character's cleaning it up?"
+sip3|Mother used to feel for the rim with her finger. | I thought that it was the most disgusting thing. | I said so. At Thanksgiving.
+sip4|I did it. This morning. I put my finger in the cup. | I stood there with my finger in the cup, and I said, "Oh, Mama."
+sip5|You put it in my hand, and you don't let go until I've got it. | It's half a second. You don't say a thing. | I've started taking longer.
+mine|*"Handle's at three o'clock," she says. She made it. She's extremely pleased. There's some on the ceiling.
+## jonah
+take|Like, a LOT of sugar. | Then a bit more. Then some of that caramel stuff.
+see|You've got a little SCALE! | It's like you're a tiny drug lord!
+see|Do you need me to do anything? I can do something! I'll hold the, okay, I'll sit.
+see|It's so CALM. | Is this what mornings are?
+bloom|IT'S ALIVE!
+bloom|It smells like my grandma's house, if she'd ever let me in the kitchen.
+bloom|*He's got his chin right down on the bench, and his eyes are crossed.
+drip|I'm being so patient. | Look at me. Look how patient. Is it done?
+drip|It's like when everyone's coming down at the end. | One. One. …One. | There they are.
+drip|I kind of don't want it to stop.
+love|*He goes completely still. He looks at the cup, and he looks at you. "Dude," he whispers.
+love|It's like a candy bar that went to COLLEGE.
+love|I just want to drink it slow. | I've never said that before about anything.
+like|That's awesome! That's a solid, solid cup.
+like|I'd ride to that!
+no|It tastes like the ground. | Like, I've tasted the ground. I'd know.
+no|Is it supposed to be kinda dirt? | It's good dirt!
+bad|It's good! | *His whole face has closed up like a fist. "It's so good," he says.
+bad|I've had worse! I've had it from a hubcap!
+sip1|I don't drink it at night! | I drink it at, like, two. That's not night. That's the other thing.
+sip2|Dre did this thing where he'd put a marshmallow in it. | He'd say, "That's a lifeguard."
+sip3|There was a machine, at the hospital. It was a quarter. | I must've put two hundred dollars in that thing. | I'd bring him one, and he'd hold it, and he'd say, "You drink it, man. You look like hell."
+sip4|If I've had enough of it then I don't dream. | That's what it's for. | I don't even like it, that much. I like yours. I like YOURS.
+sip5|I had the decaf. | I did it on purpose. I asked for it, by name. | I want to be asleep when you are.
+mine|*It's got a marshmallow in it. "That's your lifeguard," he says. He's got one, too.
+## imani
+take|Honey. Half a spoon. | And you can put it in a real cup. I'm not on a train.
+see|You wet the paper first. | That's right. You always wet the roots in.
+see|I like watching somebody take trouble. | I don't get to see it from this side.
+see|Not so fast. | …There. See, now it trusts you.
+bloom|Well, hello. | Look at you, coming up.
+bloom|Jasmine. | Right there at the front, and then it's gone. You smell it?
+bloom|That's soil, after a dry spell. | That's the first ten seconds of rain.
+drip|You can't hurry it. | I'm so glad. I'm so tired of things you can hurry.
+drip|*She's humming along with the drip. She's found the time of it.
+drip|I do that, with the seedlings. One drop. One drop. | It's how you say that you're staying.
+love|*She holds it under her nose for so long that you think she's not going to drink it. Then she does. "Oh, that's a rose," she says. "That's a tea rose, with her hat on."
+love|I could plant this.
+love|I'm going to be quiet now. | You take that how it's meant.
+like|Mm. That's a good, straight cup.
+like|I wouldn't change a leaf.
+no|Somebody's burned the garden down. | It's all right. It'll come back.
+no|I get a bonfire, and I get somebody's boots.
+bad|It's been overwatered. | It happens. You love a thing too much.
+bad|*She drinks it. She pats your hand. "It'll be good for the compost," she says.
+sip1|I had a flask up here for nineteen years. | It's never been filled by anybody but me.
+sip2|My aunt read the grounds. | She read mine, and she said, "I see a garden." I said, "Auntie, you see me looking out the window at a garden."
+sip3|Dana'd bring me coffee when I was working. She'd stand there, and look over the seedlings. | She'd say, "Which one's the good one?" | I'd tell her. I'd tell her everything.
+sip4|I drink it standing. | I was thinking about that. I don't believe that I've had a cup of coffee in a chair since my mother passed. | I don't know what I think's going to happen.
+sip5|You poured it, and you said, "Sit." | And I sat. | I want you to understand that nobody living's ever told me to sit.
+mine|*She's brought it to you in bed. She gets back in with hers, and puts her feet up on yours. "I'm sitting," she says. "Look at me."

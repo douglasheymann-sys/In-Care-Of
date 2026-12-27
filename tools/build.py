@@ -3,7 +3,7 @@ d=pathlib.Path(__file__).parent.parent;s=d/'src'
 def q(t):  # typed quotes to printed ones
     t=re.sub(r'(^|[\s(|])"',r'\1“',t);t=t.replace('"','”');t=re.sub(r"(^|[\s(|“])'(?=\w)",r'\1‘',t);return t.replace("'",'’')
 def lines(f):return [q(l.strip()) for l in (s/'lines'/f).read_text().split('\n') if l.strip()]
-WHO='marit dell june ansel roz teo priya hollis linh graham oona rafael bea tomasz kit'.split();TH={};n=0
+WHO='marit dell june ansel roz teo priya hollis linh graham oona rafael bea tomasz kit celeste omar vivian jonah imani'.split();TH={};n=0
 for w in WHO:
     t=[[],[],[],[],[],[]];k=0
     for l in lines(w+'.txt'):
@@ -40,8 +40,8 @@ for l in lines('summit.txt'):
 J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
 js='const ATLAS='+(s/'atlas.json').read_text()+';const ATLAS_IMG="data:image/png;base64,'+base64.b64encode((s/'atlas.png').read_bytes()).decode()+'";\n'
 for nn,j,p in [('PARTS','parts.json','parts.png'),('FACEP','faces.json','faces.png')]:js+='const '+nn+'='+(s/j).read_text()+';const '+{'PARTS':'PARTS_IMG','FACEP':'FACES_IMG'}[nn]+'="data:image/png;base64,'+base64.b64encode((s/p).read_bytes()).decode()+'";\n'
-js+='const THREADS='+J(TH)+';\nconst NEIGH='+J(TOWN)+';\nconst AROUND='+J(AR)+';\nconst REACT='+J(RE)+';\nconst CARE_RAW='+J(CARE)+';\nconst CARE_RE='+J(CR)+';\nconst CLIMBL='+J(CLB)+';\nconst STYLE='+J(sect('style.txt'))+';\nconst SUMMIT='+J(SUM)+';\nconst TELL='+J(sect('tell.txt'))+';\nconst COFFEE='+J(sect('coffee.txt'))+';\nconst PAST='+J(sect('past.txt'))+';\n'
-for f in ['audio','engine','solid','east','west','world','doll','wear','rooms','forest','leif','life','story','people','talk','past','care','hills','style','brew','hearth','bond','folkf','wsecret','city','game','main']:
+js+='const THREADS='+J(TH)+';\nconst NEIGH='+J(TOWN)+';\nconst AROUND='+J(AR)+';\nconst REACT='+J(RE)+';\nconst CARE_RAW='+J(CARE)+';\nconst CARE_RE='+J(CR)+';\nconst CLIMBL='+J(CLB)+';\nconst STYLE='+J(sect('style.txt'))+';\nconst SUMMIT='+J(SUM)+';\nconst TELL='+J(sect('tell.txt'))+';\nconst COFFEE='+J(sect('coffee.txt'))+';\nconst PAST='+J(sect('past.txt'))+';\nconst VOICE='+J(sect('voice.txt'))+';\n'
+for f in ['audio','engine','solid','east','west','world','doll','wear','rooms','forest','leif','life','story','people','talk','voices','past','care','hills','style','brew','hearth','bond','folkf','folkw','wsecret','wstory','city','game','main']:
     p=s/(f+'.js')
     if p.exists():js+='// ---- '+f+'\n'+p.read_text()+'\n'
 (d/'index.html').write_text((s/'page.html').read_text().replace('/*CODE*/',js));print(len(js)//1024,'KB',{w:sum(map(len,TH[w])) for w in WHO})

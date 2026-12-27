@@ -299,3 +299,68 @@ kit5|There's a chair in the van. A real one. "It's for you," they say. "Or it's 
 all|You've talked yourselves out. It's a good sort of out.
 all|Nobody says anything for a while. Something with an engine goes by, and then it's gone.
 all|There's a comfortable gap where the talking was.
+## celeste
+share+|Thank you. | I'll keep that where the light won't get at it.
+share+|*She puts down the needle. She's never put down the needle for anyone. "Go on," she says.
+share+|You left a gap, just then. In the middle. | I'm not going to fill it in. I only wanted you to know that I'd seen it.
+share-|I see. | *She turns a page. It's blank. She reads it anyway.
+quiet+|*Neither of you says anything. She draws the thread through. It makes a noise like somebody being told a secret.
+quiet+|Most people talk to a binder as if she were a dentist.
+quiet+|That was a very good paragraph. | You didn't put anything in it.
+quiet-|Have I said something? | I sometimes have.
+joke+|*Her mouth doesn't move. The corner of her eye does. It's an enormous laugh, for her.
+joke+|I'm going to be cross about that at about three in the morning. | It's quite good.
+joke-|Yes. | I believe that's a pun. I'm sorry for your trouble.
+joke-|*She looks at you over her glasses, as though she's found a biscuit in a hymnal.
+## omar
+share+|Thanks for telling me. | I'm not going to say anything. I'm just going to ride along with it for a while.
+share+|*He's turned round. He's got his back to the mountain, and he's looking at you.
+share+|You said that like it was nothing. | It dipped, though. Right there. I felt it.
+share-|Okay. | *He looks up at the cable, as if he's heard something.
+quiet+|*You both watch a light come on, a long way down. "There she is," he says, after a while. You don't know who. It doesn't matter.
+quiet+|You're easy to be up here with.
+quiet+|I didn't do the bridges. | I just noticed. I had the whole silence there, and I didn't do the bridges.
+quiet-|That's the, uh. That's the Marquam. | …Sorry. It got quiet, and I just do that.
+joke+|*He laughs, and puts his hand over the microphone, and it's too late. Forty people downstairs heard that.
+joke+|I'm going to use it. On the four-fifteen. | I'll say it was you.
+joke-|Ha. Yeah. | *He's gone back to looking at the dial. You feel it go by, like a stop.
+joke-|I think I missed that one. The wind got it.
+## vivian
+share+|Oh. | …That's a good line. That's not a line. That's just true, isn't it?
+share+|*She's turned her head to the side, to get you in the clear part. She holds it there.
+share+|Don't you dare apologize for that. | I've sat through three hours of a man apologizing to a skull.
+share-|Mm! Mm-hm. | *She's nodding much too fast. You've lost her. She's gone to check a plug.
+quiet+|*She doesn't fill it. It's the first time that you've ever seen her not fill it.
+quiet+|Do you know what that was? | That was a beat. I pay people for those, and they can't do it.
+quiet+|I can tell you're still here. You tick.
+quiet-|Honey? Are you there? | …Say something. I don't like it when it's just the hum.
+joke+|HA! | *It bounces off the back wall, and comes round for another go.
+joke+|I'm stealing that. I'm going to say it at a funeral.
+joke-|Tough room. | I'm the room.
+joke-|Oof. | *She mimes a light going out, slowly, over your head.
+## jonah
+share+|Whoa. | Okay. Thank you. I'm going to be normal about that.
+share+|*He's stopped bouncing. He sits down on the floor next to you, so that your shoulders are touching. That's all he does.
+share+|You can say the rest. If there's more. | I've got, like, all night. I'm always up.
+share-|Dude, no way! | *It's too loud. You both hear it. He goes a bit pink.
+quiet+|*He lasts eleven seconds. You see him doing it. He's so proud.
+quiet+|That was nice. | Is that what everybody else has been doing?
+quiet+|I didn't count. | Just now. I was only sitting.
+quiet-|So! | *He claps his hands. "So," he says again, and looks around for a wheel.
+joke+|*He falls off the stool. He does it on purpose. He hurts himself a bit.
+joke+|I'm going to tell EVERYBODY that. I'm going to tell it wrong!
+joke-|Haha! Yeah! | *He's a second late. You could post a letter through that second.
+joke-|I don't get it. | I laughed, though! That one's free!
+## imani
+share+|Mm. | Well, put it down here a minute. You don't have to carry it while you're talking.
+share+|*She doesn't look up. She's stopped cutting, though. She's got the blades open, and she's holding still.
+share+|I had a feeling that there was something under there. | I wasn't going to dig.
+share-|Is that so? | *She goes on to the next bush. You've got the feeling that she's left you the last one to think about.
+quiet+|*There's only the snip, and then the snip. A cane goes in the barrow. It's about the best conversation that you've had all week.
+quiet+|You can stay. | You don't crowd a person.
+quiet+|I was singing in my head. | You were tapping your foot.
+quiet-|You've got something in your mouth that you don't like the taste of. | Go on. Spit it out, or swallow it.
+joke+|*She throws her head right back. A pigeon leaves.
+joke+|Oh, you're trouble. | I had you down for a nice quiet perennial.
+joke-|Mm-hm. | *She clips a leaf off your sleeve that wasn't there.
+joke-|You tell that one to the deer. They'll like it.

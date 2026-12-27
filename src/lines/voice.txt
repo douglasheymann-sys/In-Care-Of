@@ -1,0 +1,260 @@
+## marit
+any|Hm. | *She doesn't say thank you. She does move her stool, so that you can get by.
+any|You didn't have to do that. | …You did it right, though.
+any|*She looks at it, and then at you, as if she were checking for play.
+grave|*She puts the tool down. She doesn't pick up another one.
+grave|That's a lot to carry on two wheels. | You can leave it on the bench. I won't tidy it.
+ex|You and {A}. | I saw the bike outside. I know your bike. I built half of it.
+ex2|I'll do your tires. | I'm not doing theirs.
+exhi|Your chain's fine. | *She hasn't looked at your chain.
+extx|Heard. Fine. Bring the pump back
+rival|I know about {A}. It's a small valley. | I'm not asking for anything. I just don't like working round a thing.
+lean|*She wipes her hands. She does each finger. She's put it off as long as she can, and so have you.
+found|{A}. Over the hill. | I had it from June. June had it from a truck driver. | You were in here Tuesday. You talked about spokes.
+## dell
+any|Oh. Oh, that's, yep. | That's just what I'd have, if I'd thought of it.
+any|You went and did that. | I'm going to need a minute. I'm going to go and look at a plank.
+any|*He says "thank you" to you, and then again, by mistake, to the door.
+grave|*He doesn't say "yep." It's the first time he hasn't.
+grave|I'd like to build something round that. | Just so that the wind wouldn't get at it.
+ex|You and {A}. No, that's, that's good. {A}'s good. | *He's measuring something. It's the same something. He's measured it three times.
+ex2|I'd made you a shelf. | You can still have the shelf.
+exhi|Oh! Hey. Hey. | *He's holding a door. It isn't attached to anything.
+extx|heard about you and {A}. thats good. thats really. ok
+rival|I know that there's {A}. I'm not, I wouldn't ever. | I only thought that if I didn't say it, I'd saw something off.
+lean|*He says, "Is this, are we," and you say, "Yep." It's his word. He laughs, and it's the laugh that you kiss.
+found|So Roz said. About {A}. She thought that I knew. | I said, "Oh, yep." I said it like I knew. | I'd have liked to have known.
+## june
+any|Oh, you! | *She hits you with a dish towel. It's how she says it.
+any|I was just about to do that! I wasn't. I was never going to do that.
+any|*She stops for a whole second. For June, that's a holiday.
+grave|*She's turned off the mixer. You hadn't noticed how loud it always is.
+grave|Come round this side of the counter. | No, come ROUND. That's not a thing that you say to somebody over a counter.
+ex|{A}! Well! I'm thrilled. I'm so thrilled that I burned eleven loaves. | …I'm not thrilled. Give me a week. I'll be thrilled by Thursday week.
+ex2|{A} doesn't even LIKE cardamom.
+exhi|It's four dollars. | *It's always been three. You pay it.
+extx|I heard about you & {A}!! I'm fine!! I'm making a very big cake about it
+rival|I know about {A}, everybody knows about {A}, and I wasn't going to say anything. | And here I am, saying it, with a spatula.
+lean|*She's talking. She's still talking. You can see her notice how near you are, and go on for three more words, and stop.
+found|I had to hear it from the BREAD man. About {A}. | And I said, "Oh, I know!" And I gave him the wrong change! | I'd have been all right. If you'd told me. I'd have made a noise, and then I'd have been all right.
+## ansel
+any|Hm. | That'll do.
+any|*He nods. He puts his hat back on, and it's a bit straighter.
+any|Didn't need to. | Good of you.
+grave|*He doesn't move for about as long as it takes a bird to forget you're there.
+grave|I'd walk with you a while. If you want. | We needn't say any more about it.
+ex|{A}. | Good. Steady sort. | *He goes back to the limb. He's sawing the wrong side of it.
+ex2|You left your cup. I washed it.
+exhi|Trail's clear. | *That's all. He used to tell you which birds.
+extx|Heard. All right
+rival|There's {A}. I'm not blind. | I'm only saying it so that it's been said.
+lean|*He takes his hat off. He looks at it. He hangs it on a branch, very carefully, and he turns round, and he's run out of things to do with his hands.
+found|Man at the trailhead told me. About {A}. | I'd as soon have had it from you. | I'd have stood there. I'm good at standing there.
+## roz
+any|Look at that. Somebody raised you right, or you raised yourself.
+any|You're going on the good list. | It's a short list. There's a dog on it.
+any|*She honks. You're standing right next to her. She does it anyway.
+grave|*She's put the bus in park. She never puts the bus in park.
+grave|I've heard a lot of things from that seat. | I don't drive off after that one.
+ex|Well, well. {A}. | I'm sixty-one, sweetheart, I've been left by better. | …I haven't. But I've said it now.
+ex2|You still ride free. I'm mad. I'm not a monster.
+exhi|You're on time. | *She says it as if it were a pity.
+extx|Heard about {A}. Good for you. I'm driving and I'm crying & it's the ONIONS
+rival|I know about {A}. I drive a bus. I know about everybody. | I just want one of us to have said it out loud before I make a fool of myself.
+lean|*She says, "If you're going to do it, do it before the light changes." There isn't a light.
+found|A whole bus told me. About you and {A}. At once. In harmony. | I've got no trouble with sharing a road. | I've got trouble with finding out from the back seat.
+## teo
+any|*He tucks a flower behind the thing you've just done. It's his way of signing for it.
+any|You thought of me. | You were somewhere, and you thought of me, and you brought it here.
+any|That's kind. | I don't know where to put it. I'll put it with the other ones.
+grave|*He's stopped stripping the stem. He holds it as if it were yours.
+grave|Can I keep that in water? | I mean, can I look after it a while?
+ex|{A} came by. For a bunch. | I knew who they were for. | I did my best ones. I want you to know that I did my best ones.
+ex2|The gap's closed up, on the row. It does that. I thought I'd mind it more. | I do. I mind it.
+exhi|There's asters. | *He's looking at the asters.
+extx|I heard about you and {A}. I'm glad. I think that I'm glad
+rival|I know that there's {A}. | I do {A}'s flowers sometimes. It felt funny not to say.
+lean|*He says, "My hands are cold." You say that you know. He puts them on your face anyway, and says sorry to it.
+found|A lady told me, while I was tying. About you and {A}. | I tied it too tight. I broke the necks. | I'd have wanted to do you a bunch for them. If you'd said.
+## priya
+any|Is that for ME? | I'm going to cry, and it's nothing to do with you, it's the shift.
+any|You're so awake. | You did that with your whole brain.
+any|*She does a small dance. It's about four in the morning, inside her. It's all right.
+grave|*She's taken off her badge. She puts it face down.
+grave|Okay. I'm not going to say something fast. | I always say something fast.
+ex|You and {A}! That's great! That's great, that's great. | *She's said it once too often. She hears it, too. | …I've got to go and look at a machine.
+ex2|I moved you to a different tab. It keeps on opening.
+exhi|Hi! Bye! Hi. | *She's gone past you, and she comes back, and then she goes past you again.
+extx|{A}!!! omg. happy for you. (I'm in a supply closet) (happy tho)
+rival|So I know about {A}, and I made a spreadsheet of how to bring it up. | This wasn't on it. I just said it.
+lean|*She says, "Wait, is this the part where," and you both find out at once that it is.
+found|I found out about {A} from a guy in receiving. | He said, "Isn't that your one?" And I said, "I've got a ONE?" | And then I had eight hours to think about it. In a hood.
+## hollis
+any|Take a bow. | *They mean it. They wait until you do it.
+any|Now, that's hospitality. | I run a barn. I know it when it walks in.
+any|*They tap it out on the table, whatever you just did. It's got a nice beat.
+grave|*They've laid the bow across their knees. The whole barn's listening. There's nobody in it.
+grave|I haven't got a tune for that. | I'm not going to pretend I have.
+ex|{A} dances on the one. You'll do fine. | I had a slow number put by for us. I'm playing it at a wedding. | It's a good number.
+ex2|I called a waltz on Saturday, and I looked up to see who you'd got.
+exhi|Evening. | *They've started tuning. It was already in tune.
+extx|heard about you & {A}. save me a dance. no. don't
+rival|I know who you've been dancing with. {A}. It's all right. | I only call it. I don't get to say who picks who.
+lean|*They're counting you in, under their breath. "And five, and six." Neither of you waits for eight.
+found|Fella at the feed store told me about {A}. | Threw me clean off the beat. I had forty people going left. | You could've said, "Change partners." I'd have called it myself.
+## linh
+any|*She writes it down. You can't see what. She underlines it.
+any|Yes. | That's a very complete "yes," for her.
+any|You noticed. | People don't. They look at the bird.
+grave|*She's put the lens cap on.
+grave|I heard it. | I won't write that one down.
+ex|You and {A}. It was reported. | I've entered it. | I used pencil.
+ex2|There are nine geese on the far pond. There were ten.
+exhi|You're upwind. | *You move. She doesn't look round.
+extx|Noted. {A}. Good habitat.
+rival|There's {A}. I've seen you both. Through a scope. | It wasn't deliberate. I looked away at once. Almost at once.
+lean|*Neither of you has moved for four minutes. Then one of you does. You'll never agree which.
+found|Hollis let it drop. About {A}. | I'd seen the signs. Different mud on your tires. | I'd written "?" You could have filled it in for me.
+## graham
+any|Good heavens. | That's extraordinarily decent of you.
+any|I'd got quite used to doing without. | How foolish. Thank you.
+any|*He clears his throat. He does it twice. It's a very moved sort of throat.
+grave|*He takes his cap off, and holds it on his knee, as you would in a church.
+grave|I shan't say anything wise. | I'll put the kettle on, and I'll sit where you can see me.
+ex|I gather it's {A}. | I'm very glad. I've practiced saying that. It's come out rather well, I think.
+ex2|I've left the porch light off. It isn't pique. It's only that I found I was listening.
+exhi|Ah. Good morning. | *He's holding two mugs. He looks at the second one, and puts a spanner in it.
+extx|Dear both, I hear congratulations are in order. All good wishes. G.
+rival|I ought to say that I know about {A}. One hears things on the frequency. | I'd not want you to think that I hadn't looked before taxiing.
+lean|*"May I?" he says. Nobody's said that to you in years. You say, "Cleared to land," and he laughs, and he's still laughing when you get there.
+found|I'm told there's {A}. I was told it at the fuel pump, by a man I don't care for. | I'd set out two cups. | One would like to be told to go around, you know. Before one's on the runway.
+## oona
+any|Would you look at that. | *She does look. She gets the lens out.
+any|You're very good. You're terribly good. | I'd have died there, and been interesting to somebody.
+any|*She pats it, and then she pats you, in the same way.
+grave|*She's put the string down. The whole square of it. It's the first time that you've seen her let go of a corner.
+grave|That's been in the dark a long time. | It's all right. I'm used to the dark. There's a lot goes on in it.
+ex|{A}, is it. | That's grand. It's grand. | *She labels a jar. It's got nothing in it.
+ex2|I went to say something to you on Tuesday. There was only the tree there. The tree was very good about it.
+exhi|You're standing on my string. | *You aren't. You move, anyway.
+extx|heard about {A}. I'm grand. I'm having a sit down & a biscuit
+rival|I know there's {A}. The whole wood knows. It's all one thing, underneath. | I'd only like to be sure that I'm not growing on top of somebody.
+lean|*She says, "You've a bit of moss," and she goes to get it, and there isn't any moss.
+found|Ansel told me about {A}. He thought that I'd known since the summer. | I said, "Ah, sure." | I'd eaten your sandwiches. I'd not smelled them once. I was so SURE of you.
+## rafael
+any|Thank you. | That had a very soft landing.
+any|*He tips his head at it, as if it were the last bar of something.
+any|You do things so quietly. | I nearly missed it. I'd have been sorry.
+grave|*He's taken the headphones off, and he's switched off the machine. The little red light goes out.
+grave|I'm not going to say it back to you. | I only want you to know that it arrived. All of it.
+ex|So it's {A}. | I'd heard two bells on the road, and I thought that it was an echo.
+ex2|I've still got you at ten past six, every day in October. I'm going to need the tape. I just haven't used it yet.
+exhi|Ah. | *He's got his good side to the window.
+extx|I'm told it's {A}. I'm glad. I've put on something with a lot of brass
+rival|I know about {A}. I'm afraid that I hear everything, up to a point. | I'd rather say it than have it humming under the floor.
+lean|*You go round to his right side. He says, "It doesn't matter which side, for this."
+found|Hollis rang about a record, and it was "you'll have heard about {A}." | I hadn't. | I've gotten used to missing things. I hadn't thought that I'd miss that one because nobody'd said it.
+## bea
+any|Okay. Wow. Somebody did a thing for the ranger.
+any|*She reaches for a granola bar, to pay you with. She stops, and puts it back, and just says thanks.
+any|I had that on my list. | You did something on my LIST.
+grave|*She's turned the radio down. Not off. But all the way down.
+grave|I've got a voice for this. I'm not going to use it. | I'm so sorry. That's just me saying it.
+ex|I know about {A}. I signed you both out on Saturday. | I put the time in. I checked you both back. | It's what I do. I'm good.
+ex2|Everybody's accounted for. That's what I keep on saying.
+exhi|Trail's open. | *It's the voice for everybody.
+extx|Hey! Heard about you and {A}. That's great! Be safe out there. Both of you.
+rival|I know about {A}. It came in over the radio. | I don't want to be somebody that anyone's got to go looking for. So I'm saying it.
+lean|*"I'm on duty," she says. She looks at her watch. You both watch it get to six.
+found|Roz called it in. About {A}. "Thought you'd want to know." | I did want to know. I'd have liked to know from inside the park.
+## tomasz
+any|*He knocks on it, twice, with a knuckle. It's solid. He nods.
+any|This is good work. | I say this to four people. One is dead.
+any|You see a thing, and you do the thing. | This is all I ever wanted from an apprentice.
+grave|*He sits down on the wall. He makes room. It's a stone that he won't usually let anybody sit on.
+grave|Yes. | In my language there is a word. In this one there is only sitting next to someone.
+ex|{A} is a good person. I laid their step. | *He's got a chisel in his hand. He's looking for something that needs it.
+ex2|I built you a seat, in the river wall. It is still a seat. Anyone may sit.
+exhi|Mind the wet cement. | *There isn't any cement.
+extx|I heard. {A}. Good. I am working.
+rival|There is {A}. I am too old to say that I do not see. | I say it once. Then it is a stone in the wall, and we go on.
+lean|*He brushes the dust from his hands, and then from yours. He takes so long over it that it's already happened, really, by the time that it happens.
+found|A boy on the ferry steps told me. {A}, he said. | I had put out soup. | You can tell me a heavy thing. I lift heavy things. It is my whole life.
+## kit
+any|You did that for ME? I didn't even, like, WIN anything!
+any|*They're bouncing. They stop. They hug you, really fast, and they're off again before it's finished.
+any|That's so nice. | I'm gonna think about that for, like, a mile. A real mile.
+grave|*They've sat down. They've sat down on the GROUND.
+grave|I'm not gonna run off. | I want to. My legs do. I'm just telling you I'm not gonna.
+ex|You and {A}! Cool! Cool cool. | I ran, like, thirty yesterday. It wasn't about that. | It was a LITTLE about that.
+ex2|I still slow down at your bell. My feet do it. Nobody's told them.
+exhi|Hey! Can't stop! | *They're stopped.
+extx|{A}!!! yay!! im on a run. im on a rly long run
+rival|So I know about {A}. I'm not being weird. | I just can't run with something in my shoe.
+lean|*"Race you," they say, and they don't go anywhere.
+found|Some guy at the GATE told me about {A}. He was eating a bagel. | I was so nice about it. And then I ran up Firelane 3. Twice. | You could've just told me. I'd have run it with you.
+## celeste
+any|I'm not certain what one says. | "Thank you," I believe. Yes. That's the one.
+any|*She takes off her glasses, and cleans them. They were clean.
+any|You did that without being asked. | I'd like to know which page you got it from.
+grave|*She's put a slip of paper in her book, and shut it. She never does that. She says she'll always know where she was.
+grave|I shan't correct a word of that.
+ex|{A}. Yes. I saw it in the window of the bakery. The two of you. It was very well framed. | *She squares up some paper.
+ex2|I'd got as far as chapter three. I've left it. It may turn out to be a short story.
+exhi|Can I help you find anything? | *She used to say, "Mind the hinge."
+extx|I'm told that it's {A}. I wish you a good long edition of it.
+rival|I know about {A}. I'd sooner not be a footnote to somebody. | I've done that, you see. I was very good at it.
+lean|*She says, "I ought to tell you that I've already read this part." And then she says, "I haven't."
+found|I had it from a customer. {A}. He was paying for a diary. | I gave him his change, and I thought, "Second printing." | You needn't have made it pretty. You only had to put me on the page.
+## omar
+any|Well. Hey. | You're not supposed to look after the operator. It's on a sign.
+any|*He clicks the clicker, once. "That's for you," he says. "That's one."
+any|I'm just going to stand here a second. | It isn't a hold. It's nice.
+grave|*He's turned the speaker off. You can hear the cable.
+grave|You didn't have to say that one so that I could hear it. | I'm glad that you did. I'm not going anywhere.
+ex|I saw the two lights. On the bridge. You and {A}. | You were going really slow. That's good. That's what you want.
+ex2|I still say "left side." I say it to whoever's there.
+exhi|Next car's in four minutes. | *He's looking at the cable.
+extx|Heard about you and {A}. That's great. I waved. It's fine if you didn't see
+rival|I know about {A}. I can see the whole city from up here, it'd be hard not to. | I don't want to be a place that you pass through. So I thought I'd say.
+lean|*There's a dip. There isn't any dip. You're on the platform. You both felt it.
+found|Two ladies were talking about it, on the ten-fifteen. You and {A}. | I had to do the bridges. | I'd rather get it from you when I'm on the ground. I can take pretty much anything, on the ground.
+## vivian
+any|Oh, that's lovely. That's a lovely bit of business. | Who gave you that? You made that up?
+any|*She claps, once, with her hands up by her ear, like somebody catching a moth.
+any|I've had assistants for thirty years, and none of them ever thought of that.
+grave|*She's put her hand out for the ghost light, and she's turned it down, so that it's nearly just the two of you.
+grave|No notes. | I've got no notes for you, honey.
+ex|{A}! Well, of course it's {A}. {A}'s got a face that takes any light at all. | *She's plugging something in. She misses the socket. She lets you see her miss it.
+ex2|I haven't struck your cue. It's in the book. Ruby asked me what it was for. I said, "Weather."
+exhi|Closed set, honey. | *She does say "honey." She says it to the plumber.
+extx|{A}!!! Break a leg. I mean it nicely. I mostly mean it nicely
+rival|I know about {A}. Do I look like I don't? | I can share a stage. I can't share a stage with somebody that nobody's mentioned.
+lean|*"Closer," she says. "Closer. No, I can't, you're in the thumb. Closer." And then, "Oh. There."
+found|Hollis assumed that I KNEW. About {A}. We were talking about lanterns. | I laughed. I did the big laugh. | I can't see it coming, honey. That's the whole trouble with me. You've got to SAY it.
+## jonah
+any|Dude. DUDE. | Okay, I'm good. I'm normal. …DUDE.
+any|*He high-fives you, and he holds onto your hand, and he forgets to give it back.
+any|That's so nice, I kinda want to go lie down.
+grave|*He's taken off his hat. He's holding it in both hands. He's not saying a single thing.
+grave|I don't have a bit for that. | I looked. There's nothing in there. I'm just here.
+ex|You and {A}! Aw, that's, {A}'s awesome! | *He's got a helmet on. He's indoors. | I'm super happy for you. My face just does this.
+ex2|I still do the count with you in it. I say it really quietly.
+exhi|Hey, bud! | *He's never called you "bud."
+extx|omg {A}!! congrats!! im great!! riding a LOT
+rival|So there's {A}, right? I'm not dumb. | I'm just gonna say it, 'cause the last time I didn't say a thing, I didn't say it for four years.
+lean|*He goes to say something. You can see that it's going to be a joke. He looks at you, and it just goes out of his face, like a kid putting down a stick.
+found|Big Steve told me. About {A}. In front of the whole ride. He thought I KNEW. | I went, "Ha! Yeah!" I did, like, a dance. | Just tell me stuff. Even the bad stuff. I can't DO it when I find out at the bottom.
+## imani
+any|Mm. | *She looks at what you've done, and she looks at you. She takes her time over both.
+any|I had my mouth open to say, "You shouldn't have." | I've shut it again.
+any|You did that like somebody who's been watching.
+grave|*She's taken her gloves off. She holds her bare hands out, and she waits for you to put yours in them.
+grave|You don't have to do anything with that. | It can just be out here in the air a while.
+ex|You and {A}. I know. I cut the roses for that table. | They were good ones. I don't spoil a flower because I'm sad.
+ex2|I've filled in the place where you stood. It's sunk a bit. It'll do that, the first year.
+exhi|Garden's open till dusk. | *She's always said, "Look who it is."
+extx|I heard. You and {A}. You be good to each other. I mean that. I'm turning my phone off now.
+rival|I know about {A}. I'm not a jealous woman. I'm a tired one. | I won't be somebody's spare bed of roses. So you tell me.
+lean|*"Well, come on," she says. "It won't bloom any better for being looked at."
+found|Teo let it out, about {A}, and then he was so sorry that he couldn't finish his sentence. | I've had one person do a thing behind my back and call it kindness. | I'd have been fine. I'd have been fine with ALL of it, if you'd come up that hill and said so.

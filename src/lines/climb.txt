@@ -208,3 +208,73 @@ drop|Man, you went. | I got to be the one that watches somebody go. It sucks. I 
 near|I could totally sprint it. | …I'm not gonna. Did you see that? Did you see me not do it?
 top|*They sit down. On the actual ground. They pat it. | It's still here when you stop! The view! | Did you KNOW that?
 ask|How does it feel to come second? > We tied. | We both know that you won. But we tied.|Can I listen? > *They take your hand, and they put it there. It goes one, two, three. There's a gap in it that you could fall down. Then four. "See?" they say. "She always shows up."|Race you down > Oh, you're evil. | *They think about it. They've got both hands over their mouth. "No," they say. "I want to see the cows."
+## celeste
+start|I've read about this hill. | It's got a disappointing middle.
+up|I should say that I've not been on a bicycle since 2009. | It was also a mistake.
+up|One turns the pedals, and then one turns them again. | I see. It's sewing.
+up|Is my face doing something? | I can feel that it's doing something.
+up|If I die, the glue pot's on. | Would you turn off the glue pot?
+up|*She's counting under her breath. She's counting in Roman numerals.
+steep|I'd like to look at the last page now, please.
+crack|*She's got off. She's standing by the bike, very straight, holding it by one ear. | I'm not stopping. I'm between chapters.
+wait|You've waited. | I'd already written the bit where you didn't.
+drop|You were a very small dot. | I thought, "Well, that's how that comes out."
+near|There's more light in it. | I believe that means it's nearly over. In a book, it does.
+top|*She takes off her helmet. Her hair's come down. She doesn't put it back up. | I didn't know how it ended. | I didn't know, and I came anyway.
+ask|Was it a disappointing middle? > It was a very good middle. | There was somebody in it.|Put her hair behind her ear > *She lets you. "There's a gutter there," she says. "Things fall into it." She hasn't moved.|Say nothing. Look at the view > *You both read it, from left to right. When she gets to the end of the river, she turns to you, as if you were the next page.
+## omar
+start|You know, I usually do this in about three minutes.
+up|There's a dip. | …There isn't a dip. I keep on waiting for the dip.
+up|Is it always this, it's right there. The road. | It's so CLOSE.
+up|I've looked at this hill ninety thousand times. | It's got a mailbox! I never knew that it had a mailbox.
+up|Folks, if you'll look to your, | *He has to stop and breathe. "You can look wherever you want," he says.
+up|My legs have gone to the top without me.
+steep|Hold on, please. | I'm talking to myself.
+crack|*He's stopped, halfway. He's looking at the bars. He's gone the wrong sort of quiet. | I don't love stopping halfway.
+wait|You're here. | *He puts a hand on your handlebars, next to yours. "Okay," he says. "It isn't a hold. We're just resting."
+drop|I could see you the whole way. | That's sort of my whole problem.
+near|I can see a window that I know.
+top|*He doesn't look at the view. He's looking at the road that he's just come up. | I did every bit of that. | I didn't go over any of it.
+ask|Do the announcement > *He starts it. He gets as far as "folks," and he looks around, and there's just you. "Folk," he says.|What can you see? > Everything. Same as always. | *He's looking at your hands. "It's got you in it," he says. "That's what's different."|Flick your light at him, twice > *He goes very still. Then he finds his own, and he fumbles it, and it goes on, and off. And on, and off.
+## vivian
+start|You go in front. I'm going to stay on your left wheel. | It's because I'm lazy. It isn't. You know what it is.
+up|Talk! Keep talking! I'm steering by you!
+up|What's that? Is that a dog or a mailbox? | HELLO!
+up|I haven't sweated like this since "Cats."
+up|Tell me when it bends. | Don't say "left." Say it like I'm about to go on.
+up|*She's singing. It's got a lot of words in it that you couldn't put in a show.
+steep|Who lit this? Who DESIGNED this?
+crack|*She's put a foot down. She's got one hand out in front of her, low, moving it from side to side. | Honey? I've lost my line.
+wait|There you are. | *She's got hold of the back of your jacket. "I'm not letting go of this," she says. "It's a safety thing. It's also not."
+drop|You stopped ticking. | I stood there, and I listened, and there was just a whole lot of hill.
+near|It's got warmer. On my face. | We're coming out of the trees, aren't we? Don't tell me.
+top|*She's got her chin up and her eyes shut, and the wind's got her hair. | Okay. Do me the view. | Take your time. I've got a union break.
+ask|Do her the whole thing, left to right > *You give her the river, and the bridges, and which windows are lit. She stops you at the mountain. "Pink like what?" she says. You have to think about it. It takes you a good while to get it right.|What can you see? > The edges. | I've got the whole frame. I've got the river down one side, and some trees. | And there's a smudge in the middle, and it's you, and it's breathing like a horse.|Just hold her hand > *She squeezes it, twice. "Standing by," she says.
+## jonah
+start|WOO! | …I'm pacing myself.
+up|This is the wrong way! We're going the WRONG WAY! Hills go DOWN!
+up|You good? You good? Say "good"!
+up|My knees are in my EARS!
+up|I'm gonna sing. You can't stop me. I can't stop me.
+up|Lights! Oh, wait, it's daytime. You've got them on. I love you.
+steep|I take back everything I ever said about hills.
+crack|*He's stopped singing. You look round. He's staring at a curb. It's got nothing to do with anything. It's only a curb.
+wait|You came back down. | *He laughs, and it's shaky. "You went back down a HILL for me," he says. "Do you know how rude that is, to a hill?"
+drop|You were up there, and I couldn't see you, and I went, | *He does a thing with his hand. "It's fine! We're fine. Count off. One."
+near|I can smell the top! It smells like NACHOS!
+top|*He's lying on his back in the road with his arms out. His helmet's still on. | We're at the top. | I've never been the last one UP before.
+ask|Count us > One. | Two. | *He looks up at you from the ground. "That's a really good number," he says. "That's my new favorite number."|Ride it down with me > Yeah. | *He gets up. He looks at how wide the road is. "Next to you," he says. "Not behind."|Lie down in the road, too > *You lie down. The sky's enormous. After a while, he finds your hand, and he doesn't say one word. It's got to be nearly a minute.
+## imani
+start|I'm going to sing. You keep up.
+up|That's a wild rose, there. By the drain. | Look at her. Nobody asked her.
+up|Mm. I felt that one in my hip.
+up|*She's singing, low, one line to every four turns. Your legs have started to do it, too.
+up|I don't hurry. | I've never yet met a hill that left without me.
+up|You're pulling. I can feel you, pulling. | Get in time.
+steep|Now, who planted THIS?
+crack|*The song's stopped. She's got both her hands on the bars, and her head down. | Go on ahead. I'm fine. | …You know I always say that.
+wait|I told you to go on. | And you just stood there. | *She wipes her face with her glove. "Good," she says.
+drop|You got to the top, then. | I heard that you did. The birds went up.
+near|I can feel the wind come over. | That's what that is, that cool. That's the other side.
+top|*She gets to the top, and gets off, and she sings the last line out over the edge of it, all the way open. Down on the flat, a dog answers.
+ask|Take the low part > *You take the low part. She leans on your shoulder, and then she leans a bit more.|What do you need? > *She gives you the look that she gives a cane with a good bud on it. | Water. A sit-down. And you. | I'll have them in any order.|You were strong > I was slow. | I was slow, and I sat down twice, and you were there both times. | You can tell people THAT.

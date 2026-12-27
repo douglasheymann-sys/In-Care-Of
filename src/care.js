@@ -24,7 +24,7 @@ async function careFor(id){const nd=topNeed(id);if(!nd)return;const k=nd[0],r=st
  if(!l.length){await act('You haven’t got anything that would help. Yet.');return}const c=l[await ask0(...l.map(c=>pron(c.l,id)),'Not just now')];if(!c)return;
  for(const q of c.c){if(q.startsWith('i:')){const i=q.slice(2);give(i==='coffee'&&!have('coffee')?'bear':i,-1)}else if(q[0]==='$')pay(-+q.slice(1))}
  const love=NEEDY[id][2].includes(c.s),hate=NEEDY[id][3].includes(c.s),n=r.cu[c.i]=(r.cu[c.i]||0)+1;S_.min+=c.s==='h'?22:c.s==='c'?18:8;if(c.s==='h')tire(2);r.cn=(r.cn||0)+1;(r.nd??={})[k]=now_();
- await act(pron(c.t,id),'warm');const deep_=tierOf(id)>=4&&!hate&&hash(r.cn,3)<.5,pool=hate?R_.fuss:deep_?R_.deep:R_[k];r.cr=(r.cr||0)+1;await speak(id,pool[r.cr%pool.length].split('|'),hate?'flat':'warm');
+ await act(pron(c.t,id),'warm');const deep_=tierOf(id)>=4&&!hate&&hash(r.cn,3)<.5,pool=hate?R_.fuss:deep_?R_.deep:R_[k];r.cr=(r.cr||0)+1;if(!hate&&!deep_&&!literal(c.i))await plainThanks(id);else await speak(id,pool[r.cr%pool.length].split('|'),hate?'flat':'warm');
  // the first time you do a particular thing counts for more than the fifth. So does doing it the way they can bear.
  T_(id,(hate?.25:love?.9:.55)*(n>1?.6:1)*(nd[1]>1.7?1.3:1));if(love&&n===1&&r.hurt>0&&r.hurt<1.5)r.hurt=Math.max(0,r.hurt-.15);save()}
 // and when you are the one who is falling apart, people who know you well notice
