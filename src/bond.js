@@ -38,12 +38,13 @@ async function talk(id){busy=true;bk=null;barks=[];const r=st0(id),W_=WHO[id],m=
  if(pr&&!room&&Math.hypot(you.x-pr.x*16,you.y-pr.y*16)<120){S_.prom=S_.prom.filter(p=>p!==pr);Snd.play('close');if(hour()>pr.h+.75&&!pr.late){await act('You’re late. The light has already changed. '+NAME(id)+' doesn’t say so.','flat');A_(id,.6)}const rm=DATERM[id],od=rm&&!room&&doors.find(d=>d.room===rm[0]);if(od){S_.f.dRm=[id,...rm];await act(rm[3]);await enter(rm[0],od);you.x=rm[1]*16-26;you.y=rm[2]*16+4;you.dir='side';you.flip=false;npcStep(0)}else if(id==='omar'){sk_={d:1,p:.05,to:.8,who:'omar',pas:[]};Snd.play('tram');await go(()=>{bed=tramScene})}await W_.date(m);if(od){S_.f.dRm=null}if(id==='omar'&&bed===tramScene)await go(()=>{bed=null;sk_=null});r.ch=5;r.lt=now_();r.hurt=Math.max(0,r.hurt-.5);S_.min+=50;S_.food=Math.min(100,S_.food+14);news('date',id);save();big=1;return}
  if(mine_&&r.hurt>=4.5&&r.tr<1){await partWays(id);return}
  if(mine_&&await owed(id)){r.lt=now_();save();return}
- if(r.hurt>=1.5){await mendScene(id);if(r.hurt>=1.5)return;Snd.play(room?'inside':zoneMusic())}
+ if(r.hurt>=1.5){await mendScene(id);r.tch=now_();if(r.hurt>=1.5)return;Snd.play(room?'inside':zoneMusic())}
  else{
   if((S_.en??100)<28&&r.td!==S_.day){r.td=S_.day;await m(W_.tired,'down');if(await ask('Sit down for a bit','I’m fine.')===0){await go(()=>{S_.min+=30;rest_(20)});await act('You shut your eyes for what you’d swear was one minute.','warm');T_(id,.5)}else A_(id,.3)}
   else if(S_.f.newhair===S_.day&&r.hd!==S_.day&&r.ch>0){r.hd=S_.day;await m(W_.hair,'smile')}
   if(await careBack(id)){r.lt=now_();big=1}
   else if(r.ch>=1)await fitTalk(id);
+  if(r.ch>=9)r.tch=now_();
   const heard=r.ch>=1&&await hearNews(id),c=r.ch,ready=GAP(id)>=210&&!visitOf(id,hour())&&!wrongSpot(id,c)&&!(heard&&c<5&&S_.partner[reg]&&!mine_);
   if(mine_){if(!r.us&&nights_(id)>=1&&now_()-(r.since||0)>1200&&!heard&&usHere(id)&&!(r.hurt>.25&&r.tnD>=S_.day-3)){r.us=1;await W_.us(m);r.lt=now_()}else if(!heard&&!await cooling(id)){if(!r.us&&S_.day-r.since/1440>=6&&US_AT[id]&&!usHere(id)&&S_.day-(r.cmD||0)>=3)await comeBy(id);else if(r.n%4===0||chatLeft(id)<1)await fond(id);else await chat(id)}}
   else if(r.ex){if(!await exTalk(id))return}
@@ -98,10 +99,10 @@ const HOMEY=/asleep|\bslept?\b|snor|\bbeds?\b|our window|nine steps|van’s got|
 async function fond(id){const r=st0(id),W_=WHO[id],n=nights_(id),l=[...VOICE[id].hi5,...W_.pidle.filter(s=>n>=2||!HOMEY.test(s))],k=r.pi=(r.pi||0)+1;if(k%5===4)return act(pron(pickOf(['{n} doesn’t stop working. {n} only moves over, so that there’s a you-sized place to stand.','{n} looks up, and all the busyness goes out of {their} face for a second.','{n} straightens your collar. It was straight.','{n} holds out a hand without looking, and you’re there, and that’s that.'],(k/5|0)+idN(id)),id),'warm');await speak(id,l[k%l.length].split('|'),'warm')}
 // ---- what you did, or didn't do, brought up once, by the person it was done to
 const OWED={waited:['I said I’d be there, and I wasn’t. I’m sorry.','I got held up on the road.','It was one night.','Say nothing. Stay'],away:['I missed you.','Work got away from me.','I needed a few days.','Say nothing. Hold on'],hand:['I should’ve told you first. I’m sorry.','It didn’t mean anything.','I don’t have to clear it with you.','Say nothing. Stay']};
-async function owed(id){const r=st0(id),W_=WHO[id],m=s_(id),t=now_();let k=r.owe,h=null;
+async function owed(id){const r=st0(id),W_=WHO[id],m=s_(id),t=now_();if(typeof r.owe==='string'){r.wo=r.owe;delete r.owe}let k=r.wo,h=null;
  if(!k){h=(S_.news||[]).find(n=>n.k==='date'&&n.a&&n.a!==id&&REGION[n.a]===REGION[id]&&!st0(n.a).friend&&n.kn[id]<=t&&!n.said[id]);if(h){k='hand';h.said[id]=1;r.hurt+=r.hd2?1.5:1;r.tr-=.8;r.hd2=1}}
  if(!k&&(t-Math.max(r.lt||0,r.tch||0,r.since||0))/1440>=4){k='away';r.hurt+=.45;r.aw=(r.aw||0)+1}
- if(!k)return 0;r.owe=0;Snd.play('rift');
+ if(!k)return 0;r.wo=0;Snd.play('rift');
  const V=VOICE[id][k==='waited'&&r.wt>1?'waited2':k][0];if(k==='waited'&&r.wt>2||k==='away'&&r.aw>2)await act(pron(k==='away'?'{n} looks at you, and does a sum. You can see what it comes to.':'{n} doesn’t bring it up this time. You both stand there, and it’s in the room, taking up a chair.',id),'down');else await speak(id,(h?fill(V,h,id):V).split('|'),'down');
  const c=await ask(...OWED[k]);r.tnD=S_.day;r.tnA=0;
  if(c===0){if(k==='away')await act(pron('“Well,” says {n}. “Good.” It takes a minute. Then you’re being held on to quite hard.',id),'warm');else{const n=r.sorry=(r.sorry||0)+1;if(n>2)await act(pron('{n} nods. “I believe you,” says {n}. “I believed you the last time.”',id),'down');else await speak(id,n>1?VOICE[id].again[0].split('|'):W_.mend.own.join('|').split('|'),'away')}r.hurt=Math.max(k==='away'?0:.45,r.hurt-(k==='away'?.45:.5));r.tr+=.5;r.calm=k==='away'?0:S_.day}
