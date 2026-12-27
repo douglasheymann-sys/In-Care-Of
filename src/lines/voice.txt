@@ -42,7 +42,7 @@ any|Hm. | That'll do.
 any|*He nods. He puts his hat back on, and it's a bit straighter.
 any|Didn't need to. | Good of you.
 grave|*He doesn't move for about as long as it takes a bird to forget you're there.
-grave|I'd walk with you a while. If you want. | We needn't say any more about it.
+grave|I'd walk with you a while. If you want. | We don't have to say any more about it.
 ex|{A}. | Good. Steady sort. | *He goes back to the limb. He's sawing the wrong side of it.
 ex2|You left your cup. I washed it.
 exhi|Trail's clear. | *That's all. He used to tell you which birds.
@@ -94,7 +94,7 @@ any|Take a bow. | *They mean it. They wait until you do it.
 any|Now, that's hospitality. | I run a barn. I know it when it walks in.
 any|*They tap it out on the table, whatever you just did. It's got a nice beat.
 grave|*They've laid the bow across their knees. The whole barn's listening. There's nobody in it.
-grave|I haven't got a tune for that. | I'm not going to pretend I have.
+grave|I don't have a tune for that. | I'm not going to pretend I have.
 ex|{A} dances on the one. You'll do fine. | I had a slow number put by for us. I'm playing it at a wedding. | It's a good number.
 ex2|I called a waltz on Saturday, and I looked up to see who you'd got.
 exhi|Evening. | *They've started tuning. It was already in tune.
@@ -153,7 +153,7 @@ exhi|Ah. | *He's got his good side to the window.
 extx|I'm told it's {A}. I'm glad. I've put on something with a lot of brass
 rival|I know about {A}. I'm afraid that I hear everything, up to a point. | I'd rather say it than have it humming under the floor.
 lean|*You go round to his right side. He says, "It doesn't matter which side, for this."
-found|Hollis rang about a record, and it was "you'll have heard about {A}." | I hadn't. | I've gotten used to missing things. I hadn't thought that I'd miss that one because nobody'd said it.
+found|Hollis called about a record, and it was "you'll have heard about {A}." | I hadn't. | I've gotten used to missing things. I hadn't thought that I'd miss that one because nobody'd said it.
 ## bea
 any|Okay. Wow. Somebody did a thing for the ranger.
 any|*She reaches for a granola bar, to pay you with. She stops, and puts it back, and just says thanks.

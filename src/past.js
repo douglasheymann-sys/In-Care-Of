@@ -5,7 +5,7 @@ const PMENU={before:'What I did before',home:'Where I grew up',love:'Somebody I 
 const pastOf=d=>S_.past?.[d]===undefined?null:PHIST[d][S_.past[d]];
 const tellCap=id=>{const t=tierOf(id);return t>=4?3:t>=2?2:1};
 const kn_=id=>st0(id).kn??={};
-const pastLeft=id=>PDIM.filter(d=>(kn_(id)[d]||0)<3);
+const pastLeft=id=>PDIM.filter(d=>(kn_(id)[d]||0)<3&&!(st0(id).owe||{})[d]);
 const mine1=s=>new Promise(r=>{dlg={...(dlg||{}),k:'you',s,n:0,t:.05,r,ch:null,hold:0}});
 const meSay=async l=>{for(const s of l)await mine1(s)};
 const hearLine=(id,d,n)=>{const L=PAST[id],h=S_.past[d]+1;return pickOf(L[d+n+'.'+h]||L[d+n],1).split('|')};
@@ -14,7 +14,7 @@ async function tellPast(id,d,asked){const r=st0(id),L=PAST[id],K=kn_(id);r.pD=S_
  else if(asked&&await ask0('Tell '+pron('{them}',id),'Not today')!==0){await act('It goes by. It’ll come round again.','warm');return}
  const h=pastOf(d);let n=(K[d]||0)+1;
  for(;n<=3;n++){const cap=tellCap(id);S_.min+=4+n*4;if(n===3)Snd.play('close');await meSay(h.d[n-1]);K[d]=n;
-  if(n>cap){(r.owe??={})[d]=n;await speak(id,L.early[(r.er=(r.er||0)+1)%L.early.length].split('|'),'away');T_(id,.1);save();return}
+  if(n>cap){(r.owe??={})[d]=n;await speak(id,L.early[((r.er=(r.er||0)+1)-1)%L.early.length].split('|'),'away');T_(id,.1);save();return}
   await speak(id,hearLine(id,d,n),n>1?'down':'warm');T_(id,.25+.3*n);if(n===3){note(`${NAME(id)} knows, now. Nobody else does, unless you’ve said.`);await go(()=>{S_.min+=15;rest_(6)});break}
   if(n<3&&await ask0(n===1?'Tell the rest':'Tell the thing under that','Leave it there')!==0)break}
  save()}

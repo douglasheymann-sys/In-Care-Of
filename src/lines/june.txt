@@ -37,13 +37,13 @@ I don't like cake. | Shh. | Nobody can know.
 You learn a lot from what people buy when they're sad. | It's never the pretty ones.
 I hug too long. | I've been told. | I count now. I get to three and I let go. I don't want to, at three.
 Did you know you hold the door for people who are really far away? | They have to run. | It's so rude. I love it.
-I've got a bread for every person in this town. | In my head. | You're a rye with something in it. I haven't got to the something.
+I've got a bread for every person in this town. | In my head. | You're a rye with something in it. I haven't gotten to the something.
 I wear a dress under this. | Every day. | No one's ever seen it. It's just in case of a party.
 Ansel says it's fine cold. | Ansel would say a house fire was fine. | I send it hot. It's a war.
 I talk to the pigeons, and I've got a favorite, and the others know.
 I had my palm read. | She said I'd have a long life and a lot of laundry.
 The mixer's called Big Tony. | He's been with me longer than any man. | He's quieter, too, and he's REALLY loud.
-I ask how people are and I actually want to know. | You'd be amazed what that does to a queue.
+I ask how people are and I actually want to know. | You'd be amazed what that does to a line.
 I laugh in the wrong places. | At a funeral, once. | The widow started, then. We had to be taken outside. ? What was so funny? > The vicar said he was "a man of few words," and he'd been the town auctioneer.
 You've been quiet. | I'm not going to ask. | I'm just going to put this bun near you and see what happens.
 I make a list of good things at the end of a shift. | Yesterday it was: butter, you, the moon, butter.
@@ -54,7 +54,7 @@ Thursday's my long day. | Don't be nice to me on a Thursday. | I'll never let go
 You want to know a secret about croissants? | They're just angry butter.
 ## 3
 I'm from Tacoma. | There were six of us in four rooms. | You had to be loud to get the potatoes.
-My mum smoked at the stove and sang. | Oranges for breakfast, because my uncle had a truck. | You don't pick what love smells like.
+My mom smoked at the stove and sang. | Oranges for breakfast, because my uncle had a truck. | You don't pick what love smells like.
 I was a waitress and then I was the boss of the waitresses. | I had a red pen and a jacket. | People stood up straighter.
 I used to be able to carry four plates and a grudge.
 His name was Simon. | You don't have to do anything with that. | I just don't say it, and then it gets big.
@@ -64,13 +64,13 @@ I picked Vernonia off a bus map. | I liked that it was at the end. | You can't g
 I was going to stay six weeks.
 My sister's got three girls. | They call me Auntie Crumb. | I've got a drawing where I'm just arms.
 I'm good with people for exactly as long as a loaf takes to put in a bag.
-When you laughed at the thing I said Tuesday, I went out back and I did a little dance next to the bins. | I just think you should know what you're doing to people.
+When you laughed at the thing I said Tuesday, I went out back and I did a little dance next to the trash cans. | I just think you should know what you're doing to people.
 I haven't been out to dinner in five years. | I've seen menus. | I read them like other people read about space.
 I kept the heels. | They're in a box under the flour. | I put them on, and I do the till. At three in the morning. Nobody's ever come in. ? What if I come in? > Then you'll see something.
 I wasn't always like this. | I mean I was. | There was just a bit in the middle where I turned it down.
 You looked at me when I was talking. The whole time. | Most people look at the bread.
 I know everybody's order and nobody's middle name. | What's yours? | No! Save it. Give it to me on a bad day.
-I rang my mother and told her I was happy, and she said, "Who is it?"
+I called my mother and told her I was happy, and she said, "Who is it?"
 I bake at night because nobody's hungry at you yet.
 Someone asked if I live alone, and I said, "Oh, no, there's the mixer." | And then I heard it.
 I write to Teo because he writes slowly. | It takes him four days to say he's all right. | So you know he's looked.
@@ -78,7 +78,7 @@ You remember things I've said. | I say eight thousand things a day. | It's like 
 I can tell you're having a hard week, because you've started folding your bags.
 I do a thing where I ask you three questions so you can't ask me one. | You've noticed. | You wait till I breathe in.
 I went to the sea after Simon. | I shouted at it. | It was such a relief. It just shouted right back.
-I'd have been a good mum, I think. | A messy one. | I don't say it to make you sad. It's just a true thing, and it lives in the kitchen with me.
+I'd have been a good mom, I think. | A messy one. | I don't say it to make you sad. It's just a true thing, and it lives in the kitchen with me.
 ## 4
 I'm not cheerful. | I'm fast. | If you go fast enough it looks the same.
 It was table nine. | I'd told a story, and they were all laughing, and I had my hand on his shoulder. | He said, "She's a lot, isn't she?" and they laughed at that, too. ? What did you do? > I brought them the dessert menu. | I said, "The tart's very good."
@@ -91,7 +91,7 @@ If you go quiet, I'll fill it up. | I'll fill it up with anything, and then I'll
 I'm so tired of being a treat. | People come in and get a bit of me, and they go home to somebody else.
 I made myself smaller for four years. | I practiced. I'd count how many things I'd said at dinner. | I got it down to six. He said, "You're in a good mood tonight."
 I'm frightened you'll get full. | That's it. That's the whole of it. | Of me.
-I sent my mother a photograph of me with him, and she rang me up, and she said, "Who's that quiet girl?"
+I sent my mother a photograph of me with him, and she called me up, and she said, "Who's that quiet girl?"
 There's a moment when I hand somebody something, and I look at their face to see if I'm allowed to stay.
 I didn't leave because he said it. | I left because I said sorry. | I heard it come out. I said sorry for being funny.
 Last week a man said, "You're a bit much for this time in the morning," and I laughed. | I went in the cold room and sat on the butter. | I was in there for twenty minutes. I sold him a scone.
@@ -112,7 +112,7 @@ I'm full of flour and I want to get in your lap. | I'm giving you four seconds t
 Say my name again. | Not like you want something. | That's it. That's the one. Oh, I could eat that with a spoon.
 I slept. | In the afternoon. With the curtains open. | You were reading, and I could hear the pages, and I went out like a lamp.
 I've told you all of it now. The goose. The heels. The boat thing. | You've had the lot. ? Is that everything? > I think there's one more about a priest. | I'm keeping it for when we're old.
-You kissed me in front of the bread queue. | They clapped. | Mr. Hatch hasn't clapped since the mill.
+You kissed me in front of the bread line. | They clapped. | Mr. Hatch hasn't clapped since the mill.
 I put a note in yours. | You ate it, didn't you. ? What did it say? > It said "don't eat this."
 I've got burns on every finger and you kissed them one at a time, like you were doing the till.
 Come to bed. | I know it's noon. | That's my midnight. Come and be in my midnight.
@@ -161,7 +161,7 @@ I'm no good at presents. | I get so excited that I tell you what it is. | It's a
 There's a photo of me from the restaurant. | I've got my arms out and my mouth wide open. | I look like I'm about to catch something.
 I had an aunt who wore a fur coat to the beach. | They all said "Oh, Margaret." | I thought she was the most wonderful thing I'd ever seen. I should've written her a letter.
 I was the funny one, my sister was the pretty one, and my brother was the one with asthma.
-My mum never said "I love you." | She'd say, "There's more in the pan."
+My mom never said "I love you." | She'd say, "There's more in the pan."
 I still say it. | To customers. | "There's more in the pan." They think I mean soup.
 Osvaldo died last spring. | He left me his apron. | It's the one I don't let you see me wash.
 Did I tell you I can ride a horse? | I can. | It's never come up. There's just never been a horse.
@@ -184,10 +184,10 @@ I'm scared of dinnertime. | That's when everybody's got their person. | So I mad
 People say, "You must love mornings." | I'm hiding, love. | I'm hiding in the morning.
 I miss being looked at. | Not "that's nice, June." | Looked at. Like I might do something.
 Don't tell me I'm wonderful. | He told me I was wonderful. | Tell me something small. Something you'd only know if you'd been here. ? You hum before you lie. > I. | Do I? | Oh, my God, I do. I hum.
-My sister said, "You always pick people who want a quieter one." | I hung up on her. | Then I rang back and asked how she knew.
+My sister said, "You always pick people who want a quieter one." | I hung up on her. | Then I called back and asked how she knew.
 I think he was embarrassed that he liked me.
 If you ever want me to stop, squeeze my hand. | Don't say it out loud. | I'll know. I won't mind if it's a hand.
-I went a whole day without asking if anyone was cross with me. | I nearly asked you if that was all right.
+I went a whole day without asking if anyone was mad at me. | I nearly asked you if that was all right.
 I was so proud of being easy to leave.
 There's a version of me that's just sitting down. | I've met her about twice. | She's got a lovely speaking voice.
 ## 5
@@ -198,7 +198,7 @@ I like the weight of your arm. | It's like a good apron.
 You do an impression of me. | Dell told me. | I want to see it. I want to see it NOW.
 I read in bed now, like a person in a film. | I've got a lamp. | I've got a SIDE.
 I'm going to be sad today, and it isn't about you. | See? | I just said it. I didn't bake a thing.
-Kiss me where the burn is. | No, I haven't got one there. | I just wanted to see if you'd check.
+Kiss me where the burn is. | No, I don't have one there. | I just wanted to see if you'd check.
 I want to fall asleep in the middle of telling you something. | You can have the end tomorrow. | That's what it's for. Tomorrow.
 Osvaldo would've slapped your hands. | And then one day he'd have stopped.
 I'm the loudest I've ever been, and I'm not even tired. | Did you know it was the other thing that was tiring?

@@ -159,7 +159,7 @@ sip5|I pour yours first. I thought it was manners. | It's not manners. | I like 
 mine|*There's a cup in the gap where your bike goes. It has a saucer on top to keep the leaves out. | I wasn't sure when. So I just made it, and then I made it again.
 ## priya
 take|A lot. | Is that an amount? I'll take a lot.
-see|You're doing it with a KETTLE. We've a machine at work that does it with a barcode.
+see|You're doing it with a KETTLE. We've got a machine at work that does it with a barcode.
 see|Can I touch anything? Tell me what I can touch.
 see|I'm not going to say it's like the clean room. It's so like the clean room.
 bloom|Oh my God, it's alive.
@@ -172,14 +172,14 @@ love|It's BLUE. | Can a taste be blue? I'm putting it on the wall.
 love|*She makes a very small noise, and then looks round to see who made it. | That's what somebody being awake on purpose tastes like. That's it. That's the whole thing.
 love|Okay, so I'm going to need to sit on the floor.
 like|Yes. Good. Morning. Good morning.
-like|That's a solid eight. I've a spreadsheet. It's an eight.
+like|That's a solid eight. I've got a spreadsheet. It's an eight.
 no|It tastes like when you fall off your bike and your mouth's open.
 no|It's very... outside.
 bad|It's a prototype! | I love a prototype.
 bad|The yield's a bit low. That's fine. That's what the second wafer's for.
 sip1|There's a vending machine at work that says "enjoy" after every cup. | Somebody's taped over it. Now it says "joy." ? Was it you? > I couldn't possibly say. | It was me. It took two shifts.
 sip2|I've drunk coffee at every hour there is. | Four in the afternoon's the saddest. | Four in the morning's not sad. It's just honest.
-sip3|I used to ring my mom on her coffee break. It was my midnight. | We'd both drink something and not say much. | She'd go, "Is it dark there?" It was the same time zone. It was just dark for me. ? Do you still ring her? > Sundays. | She tells me what the light's like. I think that's where I got it from.
+sip3|I used to ring my mom on her coffee break. It was my midnight. | We'd both drink something and not say much. | She'd go, "Is it dark there?" It was the same time zone. It was just dark for me. ? Do you still call her? > Sundays. | She tells me what the light's like. I think that's where I got it from.
 sip4|I drove home once and I don't remember it. | Not any of it. I remember the coffee, and then I remember my own ceiling. ? Did you tell anyone? > I bought a bike the next day. | I thought, if I fall asleep on that, at least I'll find out.
 sip5|This is my favorite. Not the coffee. | You're half asleep and I'm half asleep, and it's the same half. | We've never had the same half before.
 mine|*There's a cup with a label on it. The label has the bean, the time, the water temperature, and "for you" underlined twice. | I controlled for everything. | It's a bit weak. I controlled for too much.

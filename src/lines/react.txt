@@ -166,7 +166,7 @@ quiet-|What? What is it? Is it your ankle? | …You were just being quiet. Okay.
 joke+|*It's a honk. It's a real one. It comes back off the other side of the valley.
 joke+|I'm stealing that. | I've got a group of Rotarians at two.
 joke-|Ha. | *She's smiling, and she's checked her watch. She isn't wearing a watch.
-joke-|I'd normally do one back. | I haven't got one for that.
+joke-|I'd normally do one back. | I don't have one for that.
 ## tomasz
 share+|So. | *He puts down what he's holding. He never does that. | Go on.
 share+|I'll put that somewhere dry.
@@ -231,7 +231,7 @@ joke-|You did the thing that I do. | It's weird from this side.
 5|You say you've stopped working out how you'd leave.
 5|You say you've stopped listening for the door.
 5|You tell about the first time you saw this face, and what you nearly did, and how you went and checked your tires instead.
-5|You say you rang somebody you hadn't rung in years. You talked for two hours, and mostly about this.
+5|You say you called somebody you hadn't called in years. You talked for two hours, and mostly about this.
 5|You say, "I keep looking up to tell you things, and you're already there."
 5|You say you were wrong about being easier to like on the way somewhere. You say it's nice to be wrong.
 ## sign

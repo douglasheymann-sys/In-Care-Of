@@ -50,7 +50,7 @@ That's my dad's vise. | You can tell. The handle's bent to fit somebody else.
 I can tell who's been riding by the wear. | You coast more than you used to. | It's not a complaint.
 Bikes come back. That's what I like about it. | People just come in for the bike.
 I measured your stem while you were talking to June. | It's a centimeter long. I didn't do anything about it. | I just know now.
-I don't take holidays. | I took one. I fixed the hotel's door.
+I don't take vacations. | I took one. I fixed the hotel's door.
 There's a boy who comes and breaks his own bike so he can watch me fix it. | He thinks I don't know. ? What do you do? > I leave the good tools at his height.
 I like snow. | It's water that's sitting down.
 You wave with your whole hand. | Most people do two fingers.
@@ -126,7 +126,7 @@ You didn't try to make it better. When I told you. | You just asked if he liked 
 I think I decided I was somebody who stays and gets the mud out. | Then there wasn't any mud. | I don't know who that person is on a dry day.
 If I go quiet, it isn't you. | I'm just listening for something. I'll come back.
 I want to be told where people are. I know it's a lot. | I know they'd be all right without me knowing.
-You could be cross with me. If you wanted. | I'd rather that than polite. Polite's what people are before they move away.
+You could be mad at me. If you wanted. | I'd rather that than polite. Polite's what people are before they move away.
 Nils has a little girl. I found out from a Christmas card. | She's six. She's got my name in the middle. ? He gave her your name? > In the middle. | Where you'd put something you didn't want to lose, but you didn't want to say.
 ## 5
 *She puts her cold hands inside your jacket without a word of warning. | I'm checking the lining.
@@ -146,7 +146,7 @@ Nobody's ever seen me asleep. | I know, because I don't. | You said I talk. What
 If you're going to go, one day, don't do it the day after something. | Pick a dry day. Tell me to my face. | That's the only thing I'll ever ask you for. That and shut the door.
 I like it when you're bad at something. | You hold a file like a toothbrush. | I could watch that for an hour.
 We could take him the wheel. | Together. It's a day there. | I think I could get past Ritzville if somebody else was looking at the road.
-He rang. | You answered it. I heard you laugh, and I thought, oh. They've got the same laugh, him and you. ? What did he want? > To know if I still had the radio. | I held it up to the phone.
+He called. | You answered it. I heard you laugh, and I thought, oh. They've got the same laugh, him and you. ? What did he want? > To know if I still had the radio. | I held it up to the phone.
 *She's got grease on your cheek and she's looking at it. She doesn't wipe it off. | That's mine. That thumb. | Leave it on.
 I thought it'd be louder. | Being in love. I thought there'd be more of a noise. | It's just that the wobble's gone.
 You smell like road. | I don't want you to wash. Not yet. Ten minutes.
