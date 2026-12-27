@@ -35,7 +35,7 @@ function rideStep(dt){const[ax,ay]=busy?[0,0]:input(),m=Math.hypot(ax,ay),s=surf
  else{ // let go and it rolls on, still following a trail
    const stop=nearNPC&&nearNPC.d<48||doors.some(d=>Math.abs(d.x-you.x)<34&&you.y>d.y-6&&you.y<d.y+34);you.v-=you.v*dt*(stop?5:off?2.2:dirt?.7:1.35)+dt*(off?20:stop?30:9)+dt*clamp(gr,-9,12)*4.2;if(you.v<5)you.v=0;if(you.v>24&&(dirt||s===4)){const h=trailHelp(you.x,you.y,Math.cos(you.a),Math.sin(you.a));if(h&&h[0]*Math.cos(you.a)+h[1]*Math.sin(you.a)>.7){const d=wrapA(Math.atan2(h[1],h[0])-you.a);you.a+=clamp(d,-4*dt,4*dt)}}}
  const vx=Math.cos(you.a)*you.v,vy=Math.sin(you.a)*you.v,ox=you.x,oy=you.y,hit=move(vx*dt,vy*dt);if(hit>=1)you.v*=Math.max(0,1-dt*7);
- const dist=Math.hypot(you.x-ox,you.y-oy);const o=you.ph;you.ph+=dist/8.5;if((o|0)!==(you.ph|0)&&you.v>14){if(m>.08||you.ph%2<1)Snd.tyre(Math.min(1,you.v/110),s===3||off?'gravel':s===7||s===18?'deck':'road');if((off||s===3)&&hash(you.ph|0,3)<.6)drops.push({x:you.x-Math.cos(you.a)*8,y:you.y,vx:-vx*.15,vy:-8,l:.35,c:s===3?'path3':'g3'})}
+ const dist=Math.hypot(you.x-ox,you.y-oy);const o=you.ph;you.ph+=dist/8.5;if((o|0)!==(you.ph|0)&&you.v>14){if((off||s===3)&&hash(you.ph|0,3)<.6)drops.push({x:you.x-Math.cos(you.a)*8,y:you.y,vx:-vx*.15,vy:-8,l:.35,c:s===3?'path3':'g3'})}
  if(s===7||s===18)if((o/3|0)!==(you.ph/3|0))Snd.clack();
  if(you.hop>0)you.hop-=dt;else if(you.v>44)for(const h of HUMP)if(you.x>h[0]-4&&you.x<h[0]+h[2]+4&&you.y>h[1]-4&&you.y<h[1]+h[3]+4){you.hop=.24;Snd.clack();break}
  // wear: dirt and rain are hard on a bike, fenders and gravel tires help
@@ -45,8 +45,10 @@ function rideStep(dt){const[ax,ay]=busy?[0,0]:input(),m=Math.hypot(ax,ay),s=surf
  const sect=Math.round(you.a/(Math.PI/4)),cur=you.sect??sect;if(Math.abs(wrapA(you.a-cur*Math.PI/4))>.5)you.sect=((sect+8)%8);else you.sect=((cur%8)+8)%8}
 function walkStep(dt){const[ax,ay]=busy?[0,0]:input(),m=Math.hypot(ax,ay),slow=S_.food<10||S_.water<8?.75:1,v=(room?66:72)*slow*(room?1:slow_());you.v=0;if(m>.1){you.idle=0;const k=v*(.55+.45*m)*dt;move(ax/m*k,ay/m*k);const o=you.ph;you.ph+=k/7;if((o|0)!==(you.ph|0)&&(you.ph|0)%2===0)Snd.tyre(.5,'gravel');if(Math.abs(ax)>Math.abs(ay)*1.05){you.dir='side';you.flip=ax<0}else if(Math.abs(ay)>Math.abs(ax)*1.05)you.dir=ay>0?'front':'back'}else{you.ph=0;you.idle+=dt}}
 function youDraw(x,y){if(you.hop>0)y-=Math.sin(you.hop/.24*Math.PI)*3;if(aboard)return;const fl=you.fall;if(fl){shadow(x,y,10);const k=Math.min(1,fl.t*4),z=Math.sin(Math.min(1,fl.t*1.7)*Math.PI)*(10+fl.sev*26);g.save();g.translate(R(x),R(y-8-z));g.rotate((fl.vx<0?-1:1)*(k*Math.PI/2+(fl.t<.55?fl.t*fl.sev*7:0)));g.drawImage(doll.side0,-12,-20);g.restore();if(fl.t>.6)for(let i=0;i<3;i++){const a=T*4+i*2.1;rect(x+Math.cos(a)*11,y-20+Math.sin(a)*4,2,2,'gold')}return}if(!S_.on){const i=you.idle===0?1+(you.ph|0)%2:0;const c=doll[you.dir+(you.idle===0&&(you.ph|0)%2===0&&!0?1:i?2:0)];shadow(x,y,6);cvs(c,x-12,y-35,you.dir==='side'&&you.flip);return}
- const ph=(you.ph|0)%8,s=you.sect??6;shadow(x,y,9);
- if(s===0||s===4)cvs(doll['ride'+ph],x-20,y-42,s===4);else if(s===1||s===3)cvs(doll['rided'+ph],x-20,y-42,s===3);else if(s===7||s===5)cvs(doll['rideu'+ph],x-20,y-42,s===5);else cvs(doll[(s===2?'ridef':'rideb')+(ph>>1)%2],x-20,y-42)}
+ const ph=(you.ph|0)%8,s=you.sect??6;bikeShade(x,y,s===0||s===1||s===7?1:s===2||s===6?0:-1,s===1||s===3?3:s===5||s===7?-3:0);
+ if(s===0||s===4)cvs(doll['ride'+ph],x-20,y-42,s===4);else if(s===1||s===3)cvs(doll['rided'+ph],x-20,y-42,s===3);else if(s===7||s===5)cvs(doll['rideu'+ph],x-20,y-42,s===5);else cvs(doll[(s===2?'ridef':'rideb')+ph%4],x-20,y-42)}
+// each wheel has its own small shadow, right where it touches
+const bikeShade=(x,y,d,k=0)=>{g.fillStyle='rgba(12,16,40,.32)';if(!d){g.fillRect(R(x-6),R(y-2),12,3);g.fillRect(R(x-4),R(y-3),8,5);return}for(let i=0;i<=20;i++){const u=i/20,yy=y-1+k*Math.max(0,(u-.1)/.9),w=u<.28||u>.72;g.fillRect(R(x+d*(-13+u*25)),R(yy-(w?1:0)),2,w?3:1)}};
 const shadow=(x,y,r)=>{g.fillStyle='rgba(12,16,40,.3)';g.fillRect(R(x-r),R(y-2),r*2,3);g.fillRect(R(x-r+2),R(y-3),r*2-4,5)};
 // ---- people in the world: who is where, by the clock
 let nearNPC=null;const at_=(p,h)=>{for(const s of SCHED[p])if(s[0]<s[1]?h>=s[0]&&h<s[1]:h>=s[0]||h<s[1])return s;return null};
@@ -94,7 +96,7 @@ function world(dt){const sk=shake>0?shake*7:0;if(shake>0)shake=Math.max(0,shake-
  const ex_=extras();{const ad=o=>ex_.push(o);folkExtras(ad);flocks(dt,ad);woodExtras(ad);climbExtras(ad);fireExtras(ad)}for(const e of ex_)L.push([e.y,()=>{if(e.draw)e.draw(e.x-X,e.y-Y);else foot(e.n,e.x-X,e.y-Y,e.flip)}]),e.light&&lights.push([e.x-X,e.y-(e.ly||8)-Y,e.light,e.lc]);
  for(const c of cars)if(inView(c.x,c.y,40)){const ca=Math.cos(c.a),sa=Math.sin(c.a),hz=Math.abs(ca)>.62;L.push([c.y+3,()=>{shadow(c.x-X,c.y-Y+2,hz?16:10);foot(hz?'carside'+c.c:sa<0?'car_u':'car_d',c.x-X,c.y-Y+4,hz&&ca<0);if(c.br>T&&hz){rect(c.x-X-(ca>0?17:-15),c.y-Y-5,2,3,'#ff5040')}if(c.br>T&&!hz&&sa<0){rect(c.x-X-8,c.y-Y-3,3,2,'#ff5040');rect(c.x-X+5,c.y-Y-3,3,2,'#ff5040')}if(c.say>T)emote(c.x-X,c.y-Y-22,'!')}]);if(night()||wx_!=='clear')lights.push([c.x+34*ca-X,c.y-5+30*sa-Y,'L56','#e8d8a0'],[c.x-X,c.y-6-Y,'L22'])}
  for(const p of npcs)if(p.here&&!p.lock)L.push([p.y,()=>person(p,p.x-X,p.y-Y)]);
- if(buddy)L.push([buddy.y,()=>{const x=buddy.x-X,y=buddy.y-Y,a=buddy.a;shadow(x,y,9);if(Math.abs(Math.cos(a))>.5)foot('ansel_ride'+(buddy.ph|0)%8,x,y+1,Math.cos(a)<0);else foot('ansel_ride'+(Math.sin(a)>0?'f':'b')+(buddy.ph>>1)%2,x,y+1)}]);
+ if(buddy)L.push([buddy.y,()=>{const x=buddy.x-X,y=buddy.y-Y,a=buddy.a;rideAt(npcRide('ansel'),1,x,y,a,buddy.ph)}]);
  if(!S_.on&&S_.bike&&!room){const b=S_.bike;L.push([b.y-1,()=>{shadow(b.x-X,b.y-Y,9);if(b.down){g.save();g.translate(R(b.x-X),R(b.y-Y-6));g.rotate(.5);g.scale(1,.6);g.drawImage(doll.bike,-20,-32);g.restore()}else cvs(doll.bike,b.x-X-20,b.y-Y-42)}])}
  L.push([you.y,()=>youDraw(you.x-X,you.y-Y)]);
  L.sort((a,b)=>a[0]-b[0]);for(const l of L)l[1]();

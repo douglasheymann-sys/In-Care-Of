@@ -70,10 +70,14 @@ async function crashTalk(f){busy=true;const s=f.sev,sd=f.who.seed,tr=f.who.train
 // ---- streets, and what drives on them. Points in tiles.
 const off_=(l,d)=>l.map((p,i)=>{const a=l[Math.max(0,i-1)],b=l[Math.min(l.length-1,i+1)],n=Math.hypot(b[0]-a[0],b[1]-a[1])||1;return[p[0]-(b[1]-a[1])/n*d,p[1]+(b[0]-a[0])/n*d]});
 lines.bikeN=off_(lines.hwy,1.85);lines.bikeS=off_(lines.hwy,-1.85);
-const HW=lines.hwy.filter((_,i)=>i%3===0&&_[1]>258&&_[1]<294),HD=off_(HW,-.68),HU=off_(HW,.68).reverse();
-// Through traffic keeps to the big roads. g marks a greenway: one neighbor, now and then, at walking pace.
-const ROUTES=[{p:[[2,48.05],[127,48.05]],v:64,n:2},{p:[[127,46.8],[2,46.8]],v:64,n:2},{p:[[98,255.05],[146.6,255.05],...HD,[152.35,296],[152.35,304],[153.6,309.05],[199,309.05]],v:98,n:3},{p:[[199,307.8],[154.6,307.8],[153.7,304],[153.7,296],...HU,[148.6,253.8],[98,253.8]],v:98,n:3},{p:[[104,309.05],[199,309.05]],v:62,n:2},{p:[[199,307.8],[104,307.8]],v:62,n:2},{p:[[13,58.7],[43,58.7]],v:24,g:1},{p:[[179,332.4],[131,332.4]],v:24,g:1},{p:[[179,295.4],[197,295.4]],v:24,g:1}];
-for(const r of ROUTES){r.p=r.p.map(([x,y])=>[x*16,y*16]);r.d=[0];for(let i=1;i<r.p.length;i++)r.d.push(r.d[i-1]+Math.hypot(r.p[i][0]-r.p[i-1][0],r.p[i][1]-r.p[i-1][1]));r.len=r.d[r.d.length-1]}
+const HW=lines.hwy.filter((_,i)=>i%3===0&&_[1]>258&&_[1]<294),HD=off_(HW,.68),HU=off_(HW,-.68).reverse(),FM=lines.farm.filter((_,i)=>i%3===0&&_[1]>257&&_[1]<304),FD=off_(FM,.68),FU=off_(FM,-.68).reverse();
+// Through traffic keeps to the big roads, and goes round: every route is a loop (o), so nobody appears or disappears on it.
+// g marks a greenway: one neighbor, now and then, at walking pace.
+const ROUTES=[{o:1,p:[[5,48.05],[126.2,48.05],[127.3,47.4],[126.2,46.8],[5,46.8],[3.9,47.4]],v:64,n:4},
+ {o:1,p:[[99.6,255.05],[146.6,255.05],...HD,[152.35,296],[152.35,304],[151.6,306.9],[149.6,307.8],[113,307.8],[107.6,305],...FU,[96.6,255.6]],v:92,n:4},
+ {o:1,p:[[113,309.05],[195.6,309.05],[197.4,307.4],[198.2,304],[198.2,298],[197.2,295.8],[195.4,295.4],[178,295.4],[176.6,297],[176.6,305],[175.8,307.2],[173.6,307.8],[154.6,307.8],[153.7,304],[153.7,296],...HU,[148.6,253.8],[99,253.8],...FD,[105.6,306.4]],v:92,n:5},
+ {p:[[13,58.7],[43,58.7]],v:24,g:1},{p:[[179,332.4],[131,332.4]],v:24,g:1},{p:[[179,295.4],[193,295.4]],v:24,g:1}];
+for(const r of ROUTES){r.p=r.p.map(([x,y])=>[x*16,y*16]);if(r.o)r.p.push(r.p[0].slice());r.d=[0];for(let i=1;i<r.p.length;i++)r.d.push(r.d[i-1]+Math.hypot(r.p[i][0]-r.p[i-1][0],r.p[i][1]-r.p[i-1][1]));r.len=r.d[r.d.length-1]}
 function atR(r,s){let i=1;while(i<r.d.length-1&&r.d[i]<s)i++;const a=r.p[i-1],b=r.p[i],k=(s-r.d[i-1])/(r.d[i]-r.d[i-1]||1);return[a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k,Math.atan2(b[1]-a[1],b[0]-a[0])]}
 let carN=0;const inView=(x,y,m=60)=>x>cam.x-m&&x<cam.x+W+m&&y>cam.y-m&&y<cam.y+H+m+40;
 // Drivers look a second and a half down the road and at where the bike is heading. They slow early, stop if you are in the way,
@@ -106,7 +110,7 @@ function traffic(dt){const busyT=night()?.45:1,here=!room&&!aboard;
   // contact
   if(here&&!you.fall&&!busy){const dx=you.x-c.x,dy=you.y-(c.y-3),ex=hor?18:10,ey=hor?7:15;if(Math.abs(dx)<ex&&Math.abs(dy)<ey){const front=dx*ca+dy*sa>7;if(c.v>24&&front){knock_(ca*c.v*1.5+(hor?0:Math.sign(dx||1)*30),sa*c.v*1.5+(hor?Math.sign(dy||1)*34:0),c.v/118,{seed:c.seed});c.v*=.3;c.see=9}
      else{const ox=ex-Math.abs(dx),oy=ey-Math.abs(dy),X=ox<oy?c.x+Math.sign(dx||1)*(ex+1):you.x,Y=ox<oy?you.y:c.y-3+Math.sign(dy||1)*(ey+1);if(!blocked(X,Y,3)){you.x=X;you.y=Y}if(S_.on&&you.v>54&&T-(c.bm||-9)>3){c.bm=T;Snd.clack();shake=.16;tire(2);toast('You bounce off a door. Everyone is fine. Everyone is embarrassed.')}you.v*=.5}}}
-  if(c.s>=c.r.len&&!inView(c.x,c.y,30)||c.s>c.r.len+200)c.dead=1}
+  if(c.r.o){if(c.s>=c.r.len)c.s-=c.r.len}else if(c.s>=c.r.len&&!inView(c.x,c.y,30)||c.s>c.r.len+200)c.dead=1}
  cars=cars.filter(c=>!c.dead)}
 
 // ---- the MAX: three stops, a timetable, and room for a bicycle
@@ -148,7 +152,7 @@ const strDoll={};const folkDoll=s=>strDoll[s]??=makeDoll(lookOf(s)),rideDoll=s=>
 function emote(x,y,k){x=R(x);y=R(y);const w=k==='hi'?17:k==='heart'?13:11;rect(x-w/2-1,y-13,w+2,12,'ink');rect(x-w/2,y-12,w,10,'cream');rect(x-1,y-2,3,2,'cream');if(k==='heart'){rect(x-3,y-10,3,3,'red');rect(x+1,y-10,3,3,'red');rect(x-3,y-8,7,2,'red');rect(x-2,y-6,5,1,'red');rect(x-1,y-5,3,1,'red')}else if(k==='phone'){rect(x-2,y-11,5,8,'ink');rect(x-1,y-10,3,5,'wat3')}else if(k==='dots'){const n=(T*3|0)%3;for(let i=0;i<=n;i++)rect(x-4+i*3,y-7,2,2,'ink')}else text(k,x,y-11,'ink','c')}
 function dogDraw(x,y,fl,ph,c='#c89058'){x=R(x);y=R(y);const s=fl?-1:1,q=(a,b,w,h,k)=>rect(s>0?x+a:x-a-w,y+b,w,h,k);q(-7,-8,12,5,'ink');q(3,-12,7,7,'ink');q(-6,-7,10,3,c);q(4,-11,5,5,c);q(8,-9,2,2,'ink');q(3,-12,2,4,'#7a4a2a');q(-9,-10+((T*7|0)%2),3,2,c);const l=ph%2|0;q(-5+l,-4,2,4,c);q(1-l,-4,2,4,c)}
 function folkExtras(add){for(const f of folk)if(!f.in&&inView(f.x,f.y)){const mv=!f.w&&f.wp.length&&!(f.cross&&!f.go),st=mv?1+(f.ph|0)%2:0;add({y:f.y,x:f.x,n:'x',draw:(x,y)=>{shadow(x,y,5);const c=folkDoll(f.seed)[f.dir+st];if(f.kid){g.drawImage(c,R(x-9),R(y-27),18,29)}else cvs(c,x-12,y-35,f.dir==='side'&&f.fl);if(f.dog)dogDraw(x+(f.fl?15:-15),y+2,f.fl,mv?f.ph:0);if(wx_==='rain'&&!f.kid){const u=['#b8433c','#3e6ca8','#d8a03c','#4a7a48'][f.seed%4];rect(x-9,y-40,19,2,'ink');rect(x-10,y-39,21,4,u);rect(x-7,y-42,15,3,u);rect(x,y-36,1,12,'ink')}if(f.em>0)emote(x,y-37,f.ek);else if(f.st==='chat'&&(T*.7+f.seed|0)%2)emote(x,y-37,'dots');else if(f.st==='phone')emote(x,y-37,'phone')}})}
- for(const r of riders)if(inView(r.x,r.y)){add({x:r.x,y:r.y,n:'x',draw:(x,y)=>{shadow(x,y,8);const c=Math.cos(r.a),s=Math.sin(r.a),d=rideDoll(r.seed);if(r.run){const k=Math.abs(c)>.6?'side':s>0?'front':'back';cvs(d[k+(1+(r.ph|0)%2)],x-12,y-35,k==='side'&&c<0);dogDraw(x-c*17,y-s*12+2,c<0,r.ph,'#e8dcc4')}else if(Math.abs(c)>.5)cvs(d['ride'+(r.ph|0)%8],x-20,y-42,c<0);else cvs(d[(s>0?'ridef':'rideb')+(r.ph>>1)%2],x-20,y-42);if(r.em>T)emote(x,y-42,'hi')}});if(night())add({x:r.x+Math.cos(r.a)*30,y:r.y+Math.sin(r.a)*24,n:'x',draw(){},light:'L36'})}}
+ for(const r of riders)if(inView(r.x,r.y)){add({x:r.x,y:r.y,n:'x',draw:(x,y)=>{const c=Math.cos(r.a),s=Math.sin(r.a),d=rideDoll(r.seed);if(r.run){shadow(x,y,8);const k=Math.abs(c)>.6?'side':s>0?'front':'back';cvs(d[k+(1+(r.ph|0)%2)],x-12,y-35,k==='side'&&c<0);dogDraw(x-c*17,y-s*12+2,c<0,r.ph,'#e8dcc4')}else rideAt(d,0,x,y,r.a,r.ph);if(r.em>T)emote(x,y-42,'hi')}});if(night())add({x:r.x+Math.cos(r.a)*30,y:r.y+Math.sin(r.a)*24,n:'x',draw(){},light:'L36'})}}
 // ---- birds that mind you
 const FLOCK=[[64,71,'p'],[71,73.4,'p'],[45,49.4,'p'],[106,75,'c'],[139,313,'p'],[145,312,'p'],[160,318.6,'p'],[134,256,'c'],[120,264,'c'],[172,264,'c'],[141,177,'c'],[60,95,'c'],[88,118,'c'],[104,166,'c'],[152,232,'c'],[136,345,'c']].map(([x,y,k],i)=>({x:x*16,y:y*16,k,b:Array.from({length:4+i%4},(_,j)=>({x:hash(i,j)*46-23,y:hash(j,i+9)*20-10,z:0,vx:0,h:hash(j,i)*9})),up:0}));
 function flocks(dt,add){if(night())return;for(const f of FLOCK){if(!inView(f.x,f.y,120)){if(f.up&&T-f.up>30)f.up=0;continue}const d=Math.hypot(f.x-you.x,f.y-you.y);if(!f.up&&d<(T-bellT<.3?120:you.v>40?66:30)&&(you.v>12||!S_.on)&&!room){f.up=T;for(const b of f.b)b.vx=(b.x+(f.x-you.x)*.6>0?1:-1)*(50+Math.random()*50);f.k==='c'&&Snd.crow();for(let i=0;i<3;i++)Snd.snap()}

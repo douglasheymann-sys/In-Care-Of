@@ -87,11 +87,14 @@ function rideSide(L,U,ph,k=0){const p=new Px(40,44),bc=botC(L),b=rgb(bc),bd=mix(
  const leg=(back)=>{const a=an+(back?Math.PI:0),fx=cx+Math.cos(a)*3,fy=cy+Math.sin(a)*3,[kx,ky]=ik(hx,hy,fx,fy,6.4,6.4),c=back?bd:b;for(const[w,k]of[[back?5:4,INK],[back?3:2,c]]){p.l(hx,hy,kx,ky,k,w);p.l(kx,ky,fx,fy,k===INK?INK:botK_(L)===2?rgb(SKIN[L.skin]):c,w)}p.r(fx-1,fy,5,2,[92,58,36])};
  leg(1);bikeSide(p,ph,U,1,2,k);leg(0);p.ink();const q=new Px(40,44);q.put(top,4,-1,0,28);for(let y=0;y<44;y++)for(let x=0;x<40;x++)if(q.has(x,y)){const i=(y*40+x)*4;p.p(x,y,[q.d[i],q.d[i+1],q.d[i+2]])}
  p.l(18,21,25,25+k*.6,INK,4);p.l(18,21,24,24+k*.6,rgb(topC(L)),2);p.r(25,24+k*.6,3,2,rgb(SKIN[L.skin]));return p}
-function rideFB(L,U,v,ph){const p=new Px(40,44),c=20,bc=botC(L),b=rgb(bc),fc=rgb(U.col||'red');
- p.r(c-2,30,4,12,INK);p.r(c-1,31,2,10,ph%2?[109,112,134]:[154,154,168]);if(U.tires)p.r(c-2,31,1,10,[110,78,52]);p.r(c-1,25,2,7,fc);
- for(const[s,x]of[[0,c-7],[1,c+3]]){const u=s===ph%2?2:0;p.r(x,25,4,11-u,INK);p.r(x+1,25,2,9-u,b);p.r(x+1,34-u,2,2,[92,58,36])}
+// A wheel seen end on: a narrow upright oval with tread that rolls, held in a fork, touching the ground at one point.
+function wheelFB(p,c,U,ph,back){const fc=rgb(U.col||'red'),t0=U.tires?[74,52,38]:[40,42,56],t1=U.tires?[136,100,66]:[92,95,116];for(let y=30;y<=41;y++){const e=y===30||y===41?1:y===31||y===40?2:3;p.r(c-e,y,e*2,1,INK);if(e>1){const w=e-1;p.r(c-w,y,w*2,1,t0);if((y+ph)%3===0)p.r(c-w,y,w*2,1,t1);p.p(c-w,y,(y+ph)%3===0?[150,152,170]:t1)}}
+ p.l(c-4,26,c-4,35,back?mix(U.col||'red',.75):fc);p.l(c+3,26,c+3,35,back?mix(U.col||'red',.75):fc);p.r(c-4,35,1,2,[214,214,224]);p.r(c+3,35,1,2,[214,214,224])}
+function rideFB(L,U,v,n){const ph=n>>1;const p=new Px(40,44),c=20,bc=botC(L),b=rgb(bc),fc=rgb(U.col||'red');
+ wheelFB(p,c,U,n,v==='back');p.r(c-4,26,8,2,fc);
+ for(const[s,x]of[[0,c-9],[1,c+5]]){const u=s===ph%2?2:0;p.r(x,25,4,11-u,INK);p.r(x+1,25,2,9-u,b);p.r(x+1,34-u,2,2,[92,58,36])}
  p.ink();p.put(figure(L,v),8,-1,0,28);
- if(v==='front'){p.r(c-8,26,16,2,INK);p.r(c-7,26,3,1,[154,154,168]);p.r(c+4,26,3,1,[154,154,168]);if(U.fend)p.r(c-2,30,4,2,[240,236,220]);if(U.basket){p.r(c-5,25,10,6,INK);p.r(c-4,26,8,4,[176,124,76])}if(U.light){p.r(c-1,28,3,3,[255,240,176])}}
+ if(v==='front'){p.r(c-8,26,16,2,INK);p.r(c-7,26,3,1,[154,154,168]);p.r(c+4,26,3,1,[154,154,168]);if(U.fend){p.r(c-3,28,6,2,INK);p.r(c-2,28,4,2,[240,236,220])};if(U.basket){p.r(c-5,25,10,6,INK);p.r(c-4,26,8,4,[176,124,76])}if(U.light){p.r(c-1,28,3,3,[255,240,176])}}
  else{if(U.rack||U.bag){p.r(c-6,24,12,8,INK);p.r(c-5,25,10,6,[176,124,76]);p.r(c-5,27,10,1,[106,66,48]);p.r(c-1,25,2,6,[208,170,116])}if(U.tent){p.r(c-7,21,14,4,INK);p.r(c-6,22,12,2,[224,136,56])}if(U.fend)p.r(c-1,33,2,5,[240,236,220]);p.r(c-1,32,2,2,U.light?[255,80,60]:[120,40,40])}return p}
 function parked(U){const p=new Px(40,44);bikeSide(p,1,U,1,2);p.l(20,36,17,41,[109,112,134]);return p.ink().cv()}
-function makeDoll(L,U){const d={};for(const v of['front','side','back'])for(let i=0;i<3;i++)d[v+i]=figure(L,v,i).cv();d.shut=figure(L,'front',0,1).cv();if(U){for(let i=0;i<8;i++){d['ride'+i]=rideSide(L,U,i).cv();d['rided'+i]=rideSide(L,U,i,4).cv();d['rideu'+i]=rideSide(L,U,i,-4).cv()}for(let i=0;i<2;i++){d['ridef'+i]=rideFB(L,U,'front',i).cv();d['rideb'+i]=rideFB(L,U,'back',i).cv()}d.bike=parked(U)}return d}
+function makeDoll(L,U){const d={};for(const v of['front','side','back'])for(let i=0;i<3;i++)d[v+i]=figure(L,v,i).cv();d.shut=figure(L,'front',0,1).cv();if(U){for(let i=0;i<8;i++){d['ride'+i]=rideSide(L,U,i).cv();d['rided'+i]=rideSide(L,U,i,3).cv();d['rideu'+i]=rideSide(L,U,i,-3).cv()}for(let i=0;i<4;i++){d['ridef'+i]=rideFB(L,U,'front',i).cv();d['rideb'+i]=rideFB(L,U,'back',i).cv()}d.bike=parked(U)}return d}

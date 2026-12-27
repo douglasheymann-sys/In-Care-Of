@@ -221,7 +221,7 @@ for v in('front','side','back'):
                 if al and brown(r,g,b) and lum((r,g,b))<260:a[y,x,:3]=rgb('skin')
     P[v]=a
 for v,a in P.items():S[f'you_{v}']=a
-who=['you','marit','dell','june','ansel','roz','teo','priya','hollis','linh','graham']
+who=['you','marit','dell','june','ansel','roz','teo','priya','hollis','linh','graham','oona','rafael','bea','tomasz','kit','celeste','omar','vivian','jonah','imani']
 def steps(a):
     h,w=a.shape[:2];o=[a]
     for side in(0,1):

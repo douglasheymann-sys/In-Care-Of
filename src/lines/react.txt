@@ -141,32 +141,32 @@ joke-|Ha. | Yes. Rather.
 2|You say you always read the names on mailboxes, and make up who they are.
 2|You admit that you wave at trains. You've never stopped. Nobody told you when you were meant to.
 2|You say you're good at arriving. It's the bit after that you're learning.
-2|You tell about the job with the desk, and the window that didn't open.
+2|You tell about a window that didn't open, and how long you looked out of it.
 2|You say you keep every note anybody's left you. Even "back door please."
 2|You say you've got a rule about never going back for a thing you forgot. You've broken it twice, both times for the same person.
 2|You say you sleep better in the tent than you ever did in a room. You hadn't known it till you said it.
-3|You say you moved four times the year you were nine, and you learned to be funny by lunchtime on the first day.
-3|You tell about the bike you learned on. Your grandfather let go of the seat and didn't say so.
-3|You say your mother sends you the weather for where you are, as though you might not have looked up.
-3|You say there was a house with a yellow kitchen. You ride past ones like it, sometimes, slower.
+3|You say you learned to be funny by lunchtime on a first day, any first day.
+3|You say you learned to ride late, on a hill, from somebody who let go of the seat and didn't say so.
+3|You say you still read the weather for the last place you lived, as though you might have to dress for it.
+3|You say you ride past lit kitchens slower than you need to.
 3|You tell about a friend you stopped calling. There wasn't a fight. It was only that every week it got a week harder.
 3|You say you once rode all night to be at somebody's door, and then stood there, and rode home.
 3|You say you were always picked to carry things. You thought that was the same as being picked.
-3|You tell about the dog that slept across your feet, and how you still leave room for him.
+3|You say there was a dog once that used to wait at a corner for you. It wasn't yours. It just waited.
 4|You say you left so nobody would have to ask you to. You've never said it in that order before.
-4|You say your father was sick for a long time, and you got very good at being cheerful in corridors.
-4|You tell about the voicemail you've never deleted, and never played.
+4|You say you got very good, once, at being cheerful in places where nobody was.
+4|You say there are things you know roughly, and you've been living in the "roughly."
 4|You say what frightens you isn't the dark or the road. It's getting there and finding the light's off.
-4|You say you've been leaving one bag packed since you were seventeen. It isn't a holiday bag.
+4|You say that wherever you've lived, you've always known where your shoes were.
 4|You say you're scared that you're easier to like when you're on your way somewhere.
-4|You tell the whole of it, the ride home, the phone in your hand, the hill you couldn't get up. You haven't told anybody the hill.
+4|You say there's a hill you've never told anybody about. You tell about the hill.
 4|You say that some nights you lie there and count the people who'd know where to look for you.
 5|You say you've unpacked the bag.
 5|You say you'd like to be here when it snows. You're surprised by how much that costs to say.
-5|You say that you played the voicemail. You say it was mostly about soup.
+5|You say you've stopped working out how you'd leave.
 5|You say you've stopped listening for the door.
 5|You tell about the first time you saw this face, and what you nearly did, and how you went and checked your tires instead.
-5|You say that you called that friend. You talked for two hours, and mostly about this.
+5|You say you rang somebody you hadn't rung in years. You talked for two hours, and mostly about this.
 5|You say, "I keep looking up to tell you things, and you're already there."
 5|You say you were wrong about being easier to like on the way somewhere. You say it's nice to be wrong.
 ## sign

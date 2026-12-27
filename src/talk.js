@@ -20,6 +20,7 @@ const SHARE_L=['Tell a small thing back','Tell something about yourself','Tell o
 async function mineT(id,t){const r=st0(id),u=S_.me.told??={},k='u'+t,l=REACT.you[t],s=u[id+k]??=[];let i=l.findIndex((_,j)=>!s.includes(j));if(i<0){s.length=0;i=0}s.push(i);await act(l[i],'warm')}
 async function chat(id,auto){const r=st0(id),n=nextThread(id);r.tl=(r.tl||[]).filter(t=>now_()-t<180);r.tl.push(now_());
  if(!n){await act(REACT.silence.all[(S_.day+r.n)%3],'warm');T_(id,.4);await go(()=>{S_.min+=20;rest_(4)});return}
+ if(await askPast(id))return;
  const[t,i,c]=n,e=t===4?'down':t===3?'away':t===5?'grin':r.n%3?'warm':'';const before=tierOf(id);S_.min+=6+t*2;await speak(id,c.l,e);r.ht[t].push(i);r.cl+=.08*t;
  const kinds=['share','quiet','joke'];let opts=[],f=[];if(c.q){opts.push(c.q);f.push('q')}
  if(c.q||t>=3||hash(r.n+i,t)<(t===1?.35:.55)){const a=kinds.filter(k=>k!=='joke'||t<5||id!=='linh');const drop=c.q?hash(i,r.n+t)*3|0:-1;a.forEach((k,j)=>{if(j===drop)return;opts.push({share:SHARE_L,quiet:QUIET_L,joke:JOKE_L}[k][t-1]);f.push(k)})}
