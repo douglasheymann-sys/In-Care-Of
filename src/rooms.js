@@ -24,10 +24,18 @@ const ROOMS={
  spokes:{t:'Spokes',w:9,h:7,fl:'conc',wall:'#c0785c',win:[7],it:[['i_bike',2,2.7,{s:0}],['i_bike',4.6,2.7,{s:0}],['i_parts',6.4,3],['i_wheel',2,5],['i_glass',6.6,5.2],['i_bench',3.8,6.8]],shop:'spokes',keep:{seed:56,x:6.6,y:4.3}},
  court:{t:'Courthouse lobby',w:12,h:8,fl:'check',wall:'#c8c4b8',win:[2,10],it:[['i_desk',6,4],['i_books',3.6,3],['i_books',8.4,3],['i_plant',1,3.4],['i_plant',11,3.4],['i_sofa',2.4,6.8],['i_sofa',9.6,6.8]],keep:{seed:59,x:6,y:3.1,say:['courtk']}},
  nature:{t:'Wetlands center',w:12,h:8,fl:'wood',wall:'#9cb090',win:[1.6,10.4],it:[['i_nest',4,4.2,{id:'nest'}],['i_books',7.4,3],['i_desk',8.6,5.4],['i_case',2.4,6.8],['i_plant',11.2,7.4]]},
- hangar:{t:'Graham Aero',w:14,h:9,fl:'conc',wall:'#8c9cb4',win:[3,11],it:[['plane',5,6.4],['i_engine',9.4,5.4],['i_tools',12.4,3],['i_tools',10.2,3],['i_bench',11.8,6.6],['i_radio',11.4,5.7,{s:0}],['i_stove',1.2,3.4],['i_chair',2.6,3.8]]}
+ hangar:{t:'Graham Aero',w:14,h:9,fl:'conc',wall:'#8c9cb4',win:[3,11],it:[['plane',5,6.4],['i_engine',9.4,5.4],['i_tools',12.4,3],['i_tools',10.2,3],['i_bench',11.8,6.6],['i_radio',11.4,5.7,{s:0}],['i_stove',1.2,3.4],['i_chair',2.6,3.8]]},
+ ranger:{t:'Ranger station',w:12,h:8,fl:'wood',wall:'#7a9068',win:[2,10],it:[['i_hearth',6,3.1,{id:'hearth'}],['i_map',3.6,2.8,{s:0,id:'pmap'}],['i_books',8.4,3],['i_desk',8.8,5.4],['i_table',2.4,5.4],['i_chair',2.4,6.4],['i_rug2',6,5.8,{s:0,fl:1}],['i_radio',9.4,4.7,{s:0}],['i_plant',11.2,7.4]]},
+ gate:{t:'Gatehouse Coffee',w:10,h:8,fl:'wood',wall:'#4a6a58',win:[2,8],it:[['i_books',4.4,3],['i_glass',7.2,5],['i_counter',5.7,5],['i_counter',8.7,5],['i_tablec',2,4.8],['i_chair',2,5.8],['i_tablec',3.6,7.2],['i_sofa',7.8,7.6],['i_plant',.7,3.4]],shop:'gate',keep:{seed:63,x:7.2,y:4.1}},
+ ridge:{t:'Ridge Store',w:11,h:8,fl:'wood',wall:'#c8a878',win:[9],it:[['i_cans',2,3],['i_cans',4.2,3],['i_fridge',6.2,3],['i_glass',8,5.2],['i_counter',6.5,5.2],['i_bread',2.2,5.8],['i_tools',4.6,5.8],['pumpkin',10,7.6]],shop:'ridge',keep:{seed:66,x:8,y:4.3}},
+ shed:{t:'The drying shed',w:11,h:8,fl:'wood',wall:'#5c4a34',win:[9],it:[['i_racks',2.2,3.2],['i_racks',5,3.2],['i_stove',7.4,3],['i_desk',8.6,5.6],['i_racks',2.2,6.2],['i_table',5,6.2],['i_jars',9.6,2.9,{s:0}]]},
+ hut:{t:'The listening hut',w:9,h:7,fl:'wood',wall:'#48506c',win:[4.5],it:[['i_reel',2.2,3],['i_desk',4.8,3.6],['i_vinyl',7.2,3],['i_sofa',6.4,6.2],['i_rug1',4,5.6,{s:0,fl:1}]]},
+ yard:{t:'Stonework',w:13,h:9,fl:'conc',wall:'#8c8880',win:[2,11],it:[['i_tools',2,3],['i_tools',4.4,3],['i_slab',5,5.4],['i_slab',9.4,5.4],['rock1',11.4,4.2],['rock1',12,7.8],['i_stove',7.4,3],['i_bench',9.8,3.2],['rock0',1.2,7.8],['rock1',2.4,8.2]]},
+ slip:{t:'The Slip',w:9,h:7,fl:'tile',wall:'#5c84a8',win:[2,7.4],it:[['i_glass',6.2,4.6],['i_counter',4.7,4.6],['i_counter',7.7,4.6],['i_tablec',1.8,4.6],['i_tablec',1.8,6.4],['i_fridge',8.3,3]],shop:'slip',keep:{seed:69,x:6.2,y:3.7}}
 };
 // what each shop sells: [item or upgrade, price]
 const SHOPS={
+ gate:['coffee:3','bun:3','tea:3','water:1'],slip:['stewcup:6','coffee:3','soup:4','bun:2'],ridge:['apple:1','soup:4','butter:3','cheese:3','water:1','kit:5','lube:4','batt:3','candle:2','socks:8','plaster:2'],
  june:['loaf:3','bun:2','butter:3'],coffee:['coffee:3','bun:2','water:1'],market:['apple:1','soup:4','butter:3','water:1','kit:5','socks:8','tea:3','honey:4','orange:1','cheese:3','plaster:2'],hard:['kit:5','lube:4','u:light:18','c:lantern:12','cedar:3','bulb:6','rope:3','tarp:7','batt:3','candle:2','duct:3','wood:2'],
  bcafe:['stewcup:6','coffee:3','bun:2'],taco:['taco:4','horchata:3'],rec:['tape:9','rosin:7'],owl:['coffee:3','bun:3','tea:3','orange:1','honey:4'],
  marit:['u:light:16','u:fend:14','u:rack:18','u:basket:12','u:tires:28','u:gear:24','u:bell:6','kit:4','lube:3'],spokes:['u:light:20','u:fend:16','u:tires:30','u:gear:26','col:wat2:10','col:t3:10','col:gold:10','col:vio:10','kit:5','lube:4','duct:3','batt:3','plaster:2'],

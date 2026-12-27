@@ -1,6 +1,6 @@
 # In Care Of
 
-A small open-world bike delivery game in pixel art, set in Vernonia and Hillsboro, Oregon. Made for a phone held in one hand.
+A small open-world bike delivery game in pixel art, set in Vernonia, Hillsboro and Forest Park, Oregon. Made for a phone held in one hand.
 
 **To play on an iPhone:** open the game's GitHub Pages link in Safari, tap Share, then Add to Home Screen. It opens full screen and saves on that phone.
 

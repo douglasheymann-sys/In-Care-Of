@@ -12,6 +12,8 @@ C=dict(ink='0c1020',navy='0b1a3a',navy2='1d2f5c',t0='12323c',t1='1a4a48',t2='2c6
  plum='6c3a4c',grey='9a9aa8',grey2='6d7086',white='fbf8ee',glass='23385f',lit='ffd76a',lit2='fff0b0',skin='fdbb80',skin2='f0945a')
 def rgb(n):
     h=C.get(n,n);return tuple(int(h[i:i+2],16) for i in(0,2,4))
+def shade(c,f):
+    r=rgb(c);return '%02x%02x%02x'%tuple(max(0,min(255,int(v*f))) for v in r)
 class A:
     def __init__(s,w,h,bg=None):
         s.i=Image.new('RGBA',(w,h),(0,0,0,0) if bg is None else rgb(bg)+(255,));s.d=ImageDraw.Draw(s.i);s.w,s.h=w,h
@@ -27,6 +29,21 @@ def outline(im,c='ink'):
     a=np.asarray(im.i if isinstance(im,A) else im);a=np.pad(a,((1,1),(1,1),(0,0)));m=a[...,3]>0
     n=np.zeros_like(m);n[1:]|=m[:-1];n[:-1]|=m[1:];n[:,1:]|=m[:,:-1];n[:,:-1]|=m[:,1:]
     o=a.copy();o[n&~m]=rgb(c)+(255,);return o
+# THE RULER. People stand 29 to 35 px, so 17 px is a metre. Nothing below is drawn by eye:
+# doors 36 (2.1 m), a storey 46 (2.7 m), a table 13, a bench seat 8, a car roof 25, lamp posts 52.
+# Trees and big buildings are squeezed, evenly, so that a town still fits on a phone. See art-guide.md.
+class K(A):
+    '''Same drawing calls, coordinates multiplied by k. The pixels themselves stay one size.'''
+    def __init__(s,w,h,k):
+        s.k=k;super().__init__(round(w*k),round(h*k));s.d0=s.d;q=lambda v:round(v*k)
+        class D:
+            def ellipse(_,b,**o):s.d0.ellipse(tuple(q(v) for v in b),**o)
+            def pieslice(_,b,a,c,**o):s.d0.pieslice(tuple(q(v) for v in b),a,c,**o)
+        s.d=D()
+    def r(s,x,y,w,h,c):
+        q=lambda v:round(v*s.k);a,b=q(x),q(y);w,h=max(1,q(x+w)-a),max(1,q(y+h)-b);s.d0.rectangle((a,b,a+w-1,b+h-1),fill=rgb(c)+(255,))
+    def l(s,x0,y0,x1,y1,c,w=1):s.d0.line(tuple(round(v*s.k) for v in(x0,y0,x1,y1)),fill=rgb(c)+(255,),width=w)
+    def poly(s,pts,c):s.d0.polygon([(round(x*s.k),round(y*s.k)) for x,y in pts],fill=rgb(c)+(255,))
 T={}
 # ---------- ground tiles ----------
 def speck(base,cols,n,seed,blade=False):
@@ -60,21 +77,23 @@ for x,y in((3,2),(10,7),(6,12)):t.r(x,y,3,1,'wood')
 T['deck']=t
 # ---------- trees ----------
 def fir(h,seed,tone=0):
-    r=np.random.default_rng(seed);w=int(h*.62)|1;c=w//2;t=A(w,h);tiers=max(4,h//8);trunk=max(3,h//11)
-    ramp=['t0','t1','t2','t3','t4'];L=[]
-    for y in range(h-trunk):
-        f=y/(h-trunk);q=f*tiers;k=q-int(q);half=(.12+.88*f)*(.62+.38*k)*c+r.uniform(-.8,.8);L.append((half,k))
-        for x in range(int(c-half),int(c+half)+1):
-            u=(x-c)/max(1,half);v=.95+u*.35+(.55-k)*2.2+r.uniform(-.75,.75)
-            v=int(np.clip(v+tone,0,4 if r.random()<.55 else 3))
-            if k>.82:v=0
-            t.p(x,y,ramp[v])
-    t.r(c-1,h-trunk,3,trunk,'wood');t.r(c-1,h-trunk,1,trunk,'wood2')
+    """A conifer is a stack of drooping skirts: light on each shoulder, dark underneath, ragged at the hem."""
+    r=np.random.default_rng(seed);w=int(h*.5)|1;c=w//2;t=A(w,h);trunk=max(4,h//11);tiers=max(5,h//9);ramp=['t0','t1','t2','t3','t4']
+    t.r(c-1,h-trunk-3,4,trunk+3,'wood2');t.r(c-1,h-trunk-3,2,trunk+3,'wood')
+    H_=h-trunk
+    for i in range(tiers-1,-1,-1):
+        top=int(H_*(i/tiers)**.94*.93);bot=int(H_*((i+1)/tiers)**.94)+3;hw=(.17+.83*((i+1)/tiers))*c;lean=r.uniform(-1,1)
+        for x in range(-int(hw),int(hw)+1):
+            a=abs(x)/hw;y0=top+int((bot-top)*a**1.25*.9);y1=min(H_,bot-int((a**2)*2)+int(r.integers(-1,2))-(1 if (x+i)%3==0 else 0))
+            for y in range(y0,y1):
+                k=(y-y0)/max(1,y1-y0);v=2.7-x/hw*1.15-k*1.9+r.uniform(-.5,.5)-(1-i/tiers)*-.25
+                if y>=y1-1:v=0
+                t.p(c+x+int(lean*a),y,ramp[int(np.clip(v+tone,0,4 if r.random()<.5 else 3))])
     return outline(t)
-T['fir0'],T['fir1'],T['fir2']=fir(54,1),fir(44,2),fir(34,3)
+T['fir0'],T['fir1'],T['fir2']=fir(82,1),fir(66,2),fir(48,3)
 def maple(w,h,seed,ramp=('brick2','rust','orange','gold')):
     r=np.random.default_rng(seed);t=A(w,h);th=int(h*.68);
-    t.r(w//2-2,th-6,4,h-th+6,'wood');t.r(w//2-2,th-6,1,h-th+6,'wood2');t.l(w//2,th,w//2+6,th-9,'wood2')
+    t.r(w//2-3,th-8,6,h-th+8,'wood');t.r(w//2+1,th-8,2,h-th+8,'wood2');t.r(w//2-4,h-3,8,3,'wood');t.l(w//2,th,w//2+8,th-11,'wood2',2)
     bl=[(w*.5,th*.42,w*.34),(w*.28,th*.6,w*.24),(w*.73,th*.58,w*.25),(w*.5,th*.72,w*.27)]
     for y in range(th+2):
         for x in range(w):
@@ -82,36 +101,20 @@ def maple(w,h,seed,ramp=('brick2','rust','orange','gold')):
             if b[0]>.03+r.uniform(0,.1):
                 v=1.5+b[1]*1.5+r.uniform(-.9,.9);t.p(x,y,ramp[int(np.clip(v,0,3))])
     return outline(t)
-T['maple0'],T['maple1']=maple(42,50,11),maple(34,40,12,('rust','orange','gold','lit2'))
+T['maple0'],T['maple1']=maple(56,70,11),maple(46,56,12,('rust','orange','gold','lit2'))
 def bush(seed,w=20,h=13):
     r=np.random.default_rng(seed);t=A(w,h)
     for y in range(h):
         for x in range(w):
             if ((x-w/2+.5)/(w/2))**2+((y-h*.6)/(h*.62))**2<1-r.uniform(0,.12):t.p(x,y,['t0','t1','t2','t3','t4'][int(np.clip(2.6-(y-h*.4)/h*4+r.uniform(-1,1),0,4))])
     return outline(t)
-T['bush0'],T['bush1']=bush(3),bush(4,15,11)
+T['bush0'],T['bush1']=bush(3,24,17),bush(4,18,13)
 # ---------- buildings ----------
 def window(t,x,y,w=9,h=9,lit=True):
     t.r(x-1,y-1,w+2,h+2,'ink');t.r(x,y,w,h,'cream');t.r(x+1,y+1,w-2,h-2,'lit' if lit else 'glass')
     if lit:t.r(x+1,y+1,w-2,2,'lit2')
     else:t.l(x+2,y+h-3,x+w-3,y+2,'slate')
     t.r(x+w//2,y,1,h,'cream');t.r(x,y+h//2,w,1,'cream')
-def house(w,wall,wall2,roof,roof2,lit=(1,1),door=.5,rh=24,wh=30,siding='h',doorc='brick2'):
-    t=A(w+8,rh+wh);X=4
-    t.r(X,rh,w,wh,wall)
-    if siding=='h':
-        for y in range(rh+3,rh+wh,4):t.r(X,y,w,1,wall2)
-    else:
-        for x in range(X+4,X+w,5):t.r(x,rh,1,wh,wall2)
-    t.r(X,rh,w,3,wall2);t.r(X,rh+wh-3,w,3,'grey2')
-    for y in range(rh):
-        ins=max(0,int((rh-1-y)*.42));t.r(ins,y,w+8-2*ins,1,roof if (y//2)%2 else roof2)
-        for x in range(ins+(y//4%2)*3,w+8-ins,6):t.p(x,y,roof2)
-    t.r(int(rh*.42),0,w+8-2*int(rh*.42),1,'cream' if False else roof);t.r(0,rh-2,w+8,2,roof2)
-    dx=X+int(w*door)-6;t.r(dx-1,rh+8,14,wh-8,'ink');t.r(dx,rh+9,12,wh-9,doorc);t.r(dx+2,rh+11,8,7,'lit' if lit[0] else 'glass');t.p(dx+9,rh+21,'gold')
-    for k,x in enumerate((X+5,X+w-15)):
-        if abs(x+4-(dx+6))>11:window(t,x,rh+9,10,10,lit[min(k,len(lit)-1)])
-    return t
 def sign(t,x,y,w,kind):
     t.r(x-1,y-1,w+2,11,'ink');t.r(x,y,w,9,'cream')
     if kind=='bike':
@@ -124,21 +127,8 @@ def sign(t,x,y,w,kind):
     if kind=='saw':
         for q in range(0,14,2):t.p(x+w//2-7+q,y+7,'grey2')
         t.r(x+w//2-7,y+3,14,4,'grey');t.r(x+w//2+5,y+2,4,5,'wood')
-h=house(64,'wood3','wood','slate','slate2',(1,1),.32,22,32,'v','wood2')
-# open workshop front
-h.r(38,31,27,23,'ink');h.r(39,32,25,22,'wood2');h.r(39,32,25,9,'orange');h.r(39,32,25,4,'lit');h.r(39,50,25,4,'wood')
-for cx in(46,57):h.d.ellipse((cx-4,35,cx+4,43),outline=rgb('navy')+(255,))
-h.r(41,46,21,2,'wood3');sign(h,20,8,22,'bike');T['shed']=outline(h)
-h=house(66,'cream','tan','brick','brick2',(1,1),.5,24,32,'h','brick2')
-for x in range(4,70):h.r(x,24,1,6,'red' if (x//5)%2 else 'white')
-h.r(4,30,66,1,'brick2');sign(h,27,12,20,'bread')
-h.r(58,0,8,10,'brick2');h.r(57,0,10,2,'ink');T['bakery']=outline(h)
-h=house(58,'brick','brick2','roof','roof2',(0,0),.5,24,30,'h','navy2');sign(h,24,12,18,'saw');T['dell']=outline(h)
-T['house0']=outline(house(54,'tan','wood3','roof','roof2',(1,0),.7))
-T['house1']=outline(house(50,'slate','slate2','plum','roof2',(0,1),.3,22,28,'h','gold'))
-T['house2']=outline(house(56,'g2','g0','slate','slate2',(1,1),.5,22,28,'v','cream'))
 # water tower
-t=A(46,92);
+t=K(46,92,1.35);
 for x,y in((7,46),(37,46)):
     t.l(x,y,x+(-3 if x<20 else 3),91,'ink',4);t.l(x,y,x+(-3 if x<20 else 3),91,'white',2)
 t.r(21,46,4,46,'ink');t.r(22,46,2,46,'grey')
@@ -149,8 +139,8 @@ t.poly([(12,38),(18,30),(22,34),(28,27),(36,38)],'t2')
 t.poly([(1,17),(45,17),(36,8),(23,2),(10,8)],'slate');t.poly([(23,2),(45,17),(30,17)],'slate2')
 T['tower']=outline(t)
 # props
-t=A(9,34);t.r(3,6,2,28,'navy2');t.r(1,32,6,2,'navy2');t.r(1,0,6,7,'ink');t.r(2,1,4,5,'lit2');T['lamp']=outline(t)
-t=A(26,14);t.r(1,1,24,3,'wood3');t.r(1,5,24,3,'wood3');t.r(0,8,26,3,'wood');t.r(3,11,2,3,'ink');t.r(21,11,2,3,'ink');T['bench']=outline(t)
+t=A(13,52);t.r(5,12,3,40,'navy2');t.r(5,12,1,40,'slate2');t.r(3,46,7,6,'navy2');t.r(2,50,9,2,'ink');t.r(1,2,11,11,'ink');t.r(2,3,9,9,'lit2');t.r(6,3,1,9,'gold');t.r(3,0,7,3,'navy2');T['lamp']=outline(t)
+t=A(30,18);t.r(2,10,2,8,'ink');t.r(26,10,2,8,'ink');t.r(1,0,28,3,'wood3');t.r(1,0,28,1,'tan');t.r(1,4,28,3,'wood3');t.r(1,4,28,1,'tan');t.r(0,9,30,4,'wood3');t.r(0,9,30,1,'tan');t.r(0,13,30,1,'wood2');T['bench']=outline(t)
 t=A(16,15);
 for x in(2,12):t.r(x,1,3,14,'wood')
 t.r(0,3,16,2,'wood3');t.r(0,8,16,2,'wood3');T['fence']=t
@@ -173,22 +163,34 @@ T['garden']=t
 t=A(16,16);t.r(0,2,16,13,'ink');t.r(1,3,14,11,'wood3');t.r(1,8,14,1,'wood');t.r(7,3,2,11,'wood');T['crate']=t
 t=A(13,18);t.r(0,0,13,12,'ink');t.r(1,1,11,10,'navy2');t.r(2,2,4,3,'cream');t.r(7,2,4,5,'gold');t.r(2,6,4,4,'orange');t.r(7,8,4,2,'cream');t.r(5,12,3,6,'wood2');T['board']=t
 t=A(7,12);t.r(3,5,1,7,'wood2');t.r(0,0,7,5,'red');t.r(0,0,7,1,'orange');T['mailbox']=outline(t)
-def vehicle(w,h,body,body2,cab=None,front=True,logs=False):
-    t=A(w,h);t.r(1,3,w-2,h-7,body)
+def vehicle(w,h,body,body2,front=True,logs=False):
+    """A car from the same high camera as everything else: bonnet, glass, roof, glass, boot. 1.8 m wide is 31 px."""
+    t=A(w,h);hi=shade(body,1.18);lo=shade(body,.72)
+    t.r(2,h-5,6,5,'ink');t.r(w-8,h-5,6,5,'ink')
     if logs:
-        for i in range(3):t.r(3+i*((w-6)//3),0,(w-6)//3-1,h-26,'wood3');t.r(3+i*((w-6)//3),0,1,h-26,'wood');t.r(3+i*((w-6)//3),h-28,(w-6)//3-1,2,'tan')
-        t.r(1,h-26,w-2,20,body)
-    y=h-24 if logs else 0
-    t.r(2,y+1,w-4,9,body2);t.r(4,y+6,w-8,7,'glass');t.l(6,y+11,10,y+7,'slate')
-    t.r(1,h-9,w-2,4,body2);t.r(3,h-9,4,3,'lit2' if front else 'red');t.r(w-7,h-9,4,3,'lit2' if front else 'red')
-    t.r(2,h-4,5,4,'ink');t.r(w-7,h-4,5,4,'ink');return outline(t)
-T['car_d']=vehicle(24,28,'wat2','wat');T['car_u']=vehicle(24,28,'gold','orange',front=False)
+        q=h-46
+        for i in range(4):x=3+i*((w-6)//4);t.r(x,0,(w-6)//4-1,q+4,'wood3');t.r(x,0,2,q+4,'tan');t.r(x+(w-6)//4-2,0,1,q+4,'wood')
+        for y in(10,q-10):t.r(1,y,w-2,2,'ink')
+    y=h-46
+    t.r(3,y+1,w-6,14,body2);t.r(4,y,w-8,2,shade(body2,1.2));t.r(3,y+2,1,12,shade(body2,1.2));t.r(w-4,y+2,1,12,shade(body2,.75))# roof
+    t.poly([(4,y+15),(w-5,y+15),(w-3,y+24),(2,y+24)],'glass');t.r(3,y+15,1,9,body);t.r(w-4,y+15,1,9,lo);t.l(8,y+22,14,y+16,'slate',2);t.l(15,y+22,20,y+17,'slate')
+    t.r(1,y+24,w-2,14,body);t.r(2,y+24,w-4,1,hi);t.r(6,y+26,1,10,hi);t.r(w-7,y+26,1,10,lo);t.r(1,y+36,w-2,6,lo)# bonnet and nose
+    t.r(3,y+36,6,4,'lit2' if front else 'red');t.r(w-9,y+36,6,4,'lit2' if front else 'red')
+    if front:t.r(11,y+37,w-22,3,'ink')
+    else:t.r(w//2-5,y+37,10,4,'white')
+    t.r(1,y+41,w-2,2,'grey');t.r(0,y+18,2,4,body);t.r(w-2,y+18,2,4,lo)
+    return outline(t)
+T['car_d']=vehicle(31,46,'wat2','wat');T['car_u']=vehicle(31,46,'gold','orange',front=False)
 for _i,(_a,_b)in enumerate((('red','brick2'),('wat2','wat'),('cream','tan'))):
-    t=A(36,18);t.r(0,7,36,7,_a);t.r(6,1,21,7,_b);t.r(7,0,19,1,_b);t.r(8,2,8,5,'glass');t.r(18,2,8,5,'glass');t.r(9,2,2,1,'wat3');t.r(0,11,36,3,_b);t.r(34,8,2,3,'lit2');t.r(0,8,2,3,'red');t.r(17,8,1,5,'ink');t.r(19,9,3,1,'ink')
-    for _x in(5,25):t.r(_x,12,6,5,'ink');t.r(_x+1,11,4,7,'ink');t.r(_x+2,13,2,3,'grey')
+    # side on: wheels a fifth of its length, cabin set back, sill, one light from above
+    t=A(56,25);lo=shade(_a,.72);hi=shade(_a,1.2)
+    t.poly([(14,1),(33,1),(41,10),(9,10)],_b);t.r(14,0,20,2,shade(_b,1.2));t.poly([(16,3),(23,3),(23,10),(12,10)],'glass');t.poly([(26,3),(32,3),(38,10),(26,10)],'glass');t.l(14,9,18,4,'slate');t.l(28,9,31,4,'slate')
+    t.r(1,10,54,6,_a);t.r(2,10,52,1,hi);t.r(0,12,56,6,_a);t.r(0,16,56,4,lo);t.r(24,10,1,8,lo);t.r(27,12,4,1,'ink');t.r(53,11,3,4,'lit2');t.r(0,11,3,4,'red');t.r(0,18,56,2,'grey2')
+    for _x in(12,43):
+        t.d.ellipse((_x-7,11,_x+7,25),fill=rgb('ink')+(255,));t.d.ellipse((_x-5,14,_x+5,24),fill=rgb('navy2')+(255,));t.d.ellipse((_x-3,16,_x+3,22),fill=rgb('grey')+(255,));t.r(_x-1,18,2,2,'ink')
     T['carside%d'%_i]=outline(t)
-T['truck_d']=vehicle(28,58,'red','brick2',logs=True)
-t=A(44,26);t.r(0,6,27,13,'grey2');t.r(0,4,27,3,'grey');t.r(28,3,14,16,'red');t.r(31,5,10,6,'glass');t.r(41,12,3,7,'brick2')
+T['truck_d']=vehicle(35,96,'red','brick2',logs=True)
+t=K(44,26,1.7);t.r(0,6,27,13,'grey2');t.r(0,4,27,3,'grey');t.r(28,3,14,16,'red');t.r(31,5,10,6,'glass');t.r(41,12,3,7,'brick2')
 for x in(4,17,32):t.d.ellipse((x,16,x+8,24),fill=rgb('ink')+(255,));t.r(x+3,19,3,3,'grey')
 T['roztruck']=outline(t)
 t=A(22,8)
@@ -401,67 +403,98 @@ def tx(t,x,y,s,c='ink'):
 def tw(s):return sum(len(GL[c][0])+1 if c in GL else 3 for c in s)-1
 C.update(yel='e8c25c',yel2='c99a3c',barn='9c3a30',barn2='7a2a28',conc='a8a49c',conc2='86837e',conc3='c4c0b4',pink='d8788c',mag='b8446c',vio='7a5a9c',
  moss='5c7a3c',straw='e0c070',snow='f4f6fb',snow2='c8d4ec',rk='6c7ca8',rk2='505e8c',hz='8ea6cc')
-def shade(c,f):
-    r=rgb(c);return '%02x%02x%02x'%tuple(max(0,min(255,int(v*f))) for v in r)
-def bld(name,w,wh=32,rh=22,wall='cream',roof='slate',siding='h',door=.5,doorc='brick2',style='gable',awn=None,sg=None,sgc=('cream','ink'),floors=1,porch=None,extra=None,ww=10):
-    wall2=shade(wall,.84);roof2=shade(roof,.78)
+WS=1.15;DH,DW=36,14
+X_=lambda x:round(x*WS)
+def pane(t,x,y,w,h,lit,wares=None,seed=0):
+    """Shop glass: one big sheet, a reflection, and something behind it."""
+    t.r(x-1,y-1,w+2,h+2,'ink');t.r(x,y,w,h,'cream');t.r(x+1,y+1,w-2,h-2,'lit' if lit else 'glass')
+    r=np.random.default_rng(seed+w);q=x+2
+    while q<x+w-5:
+        a=int(r.integers(3,6));b=int(r.integers(4,h//2));t.r(q,y+h-1-b,min(a,x+w-2-q),b,('tan','red','wat2','t3','gold','cream')[int(r.integers(6))] if lit else ('slate2','navy2','wood2','slate')[int(r.integers(4))]);q+=a+1
+    if lit:t.r(x+1,y+1,w-2,3,'lit2')
+    else:
+        for k in range(h-4):
+            for o in(0,1,4):
+                a=x+w-4-k//2-o
+                if x+1<=a<x+w-1:t.p(a,y+2+k,'slate')
+    if w>=22:t.r(x+w//2,y,1,h,'cream')
+def bld(name,w,wh=32,rh=22,wall='cream',roof='slate',siding='h',door=.5,doorc='brick2',style='gable',awn=None,sg=None,sgc=('cream','ink'),floors=1,porch=None,extra=None,ww=13,hh=None):
+    """Every building in the game. Storeys, doors and sills come off the ruler; the caller only picks width, colour and character."""
+    w=X_(w);wall2=shade(wall,.86);wall3=shade(wall,.68);roof2=shade(roof,.76);roof3=shade(roof,1.22);flat=style!='gable'
+    shop=bool(awn or sg);wh=hh or ((60 if sg else 48)+42*(floors-1));rh=9 if flat else round(rh*1.35)
     for lit in(0,1):
-        t=A(w+8,rh+wh);X=4;W=[]
-        if style=='gable':
-            t.r(X,rh,w,wh,wall)
-            for y in range(rh):
-                ins=max(0,int((rh-1-y)*.42));t.r(ins,y,w+8-2*ins,1,roof if (y//2)%2 else roof2)
-                for x in range(ins+(y//4%2)*3,w+8-ins,6):t.p(x,y,roof2)
-            t.r(0,rh-2,w+8,2,roof2);top=rh
-        else:
-            t.r(X,4,w,rh+wh-4,wall);top=rh if floors==1 else 10
-            t.r(X-2,2,w+4,4,roof);t.r(X-2,6,w+4,1,roof2);t.r(X-1,0,w+2,2,shade(roof,1.15))
-        y0=8 if style!='gable' else rh
+        t=A(w+8,rh+wh);X=4;W=[];B=rh+wh
+        t.r(X,rh,w,wh,wall)
         if siding=='h':
-            for y in range(y0+3,rh+wh,4):t.r(X,y,w,1,wall2)
+            for y in range(rh+4,B,4):t.r(X,y,w,1,wall2)
         elif siding=='v':
-            for x in range(X+4,X+w,5):t.r(x,y0,1,rh+wh-y0,wall2)
+            for x in range(X+5,X+w,6):t.r(x,rh,1,wh,wall2)
         elif siding=='b':
-            for y in range(y0,rh+wh,3):
+            for y in range(rh+1,B,4):
                 t.r(X,y,w,1,wall2)
-                for x in range(X+(y//3%2)*3,X+w,6):t.p(x,y+1,wall2)
-        t.r(X,rh+wh-3,w,3,'grey2');t.r(X,y0,2,rh+wh-y0-3,shade(wall,1.08));t.r(X+w-2,y0,2,rh+wh-y0-3,wall2)
-        dx=X+int(w*door)-6;dy=rh+wh-23;t.r(dx-1,dy-1,14,24,'ink');t.r(dx,dy,12,23,doorc);t.r(dx+2,dy+2,8,8,'lit' if lit else 'glass');t.r(dx+2,dy+13,8,7,shade(doorc,.8));t.p(dx+9,dy+12,'gold')
-        def win(x,y,a,b):
-            window(t,x,y,a,b,bool(lit));W.append([x+a//2+1,y+b//2+1])
-        n=max(1,(w-14)//2//(ww+5))
+                for x in range(X+(y//4%2)*4,X+w,8):t.r(x,y+1,1,3,wall2)
+        t.r(X,rh,2,wh,shade(wall,1.1));t.r(X+w-4,rh,4,wh,wall2);t.r(X+w-1,rh,1,wh,wall3)
+        t.r(X,B-4,w,4,'conc2');t.r(X,B-4,w,1,'conc')
+        if not flat:
+            for y in range(rh):
+                ins=int((rh-1-y)*.42);t.r(ins,y,w+8-2*ins,1,roof)
+                if y%5==4:t.r(ins,y,w+8-2*ins,1,roof2)
+                else:
+                    for x in range(ins+(y//5%2)*4,w+8-ins,8):t.p(x,y,roof2)
+                t.r(w+8-ins-5,y,5,1,roof2)
+            i0=int((rh-1)*.42);t.r(i0,0,w+8-2*i0,2,roof3);t.r(0,rh-3,w+8,1,roof3);t.r(0,rh-2,w+8,2,roof2)
+        else:
+            t.r(X-3,2,w+6,6,roof);t.r(X-3,2,w+6,1,roof3);t.r(X-3,8,w+6,1,roof2);t.r(X-1,0,w+2,2,roof3)
+        t.r(X,rh,w,3,wall3)# the shadow under the eave does more for a wall than any amount of siding
+        dx=X+int(w*door)-DW//2;dy=B-DH;t.r(dx-2,dy-2,DW+4,DH+2,'ink');t.r(dx-1,dy-1,DW+2,DH+1,'cream' if wall not in('cream','white','conc3') else wall3);t.r(dx,dy,DW,DH,doorc)
+        gh=20 if shop else 10;t.r(dx+3,dy+4,DW-6,gh,'lit' if lit else 'glass')
+        if lit:t.r(dx+3,dy+4,DW-6,2,'lit2')
+        else:t.l(dx+4,dy+3+gh-2,dx+DW-5,dy+6,'slate')
+        t.r(dx+3,dy+gh+7,DW-6,DH-gh-10,shade(doorc,.8));t.r(dx+DW-3,dy+DH//2+2,2,2,'gold');t.r(dx-2,B-2,DW+4,2,'conc3')
+        def win(x,y,a=ww,b=16):
+            window(t,x,y,a,b,bool(lit));t.r(x-2,y+b+1,a+4,2,shade(wall,1.15) if wall!='white' else 'conc3');t.r(x-2,y+b+3,a+4,1,wall3);W.append([x+a//2+1,y+b//2+1])
         for side in(0,1):
-            a,b=(X+3,dx-3) if side==0 else (dx+15,X+w-3);k=(b-a+3)//(ww+5)
-            if k>0:
-                gap=(b-a-k*ww)/(k+1)
-                for i in range(k):win(int(a+gap+(ww+gap)*i),rh+wh-22,ww,11)
+            a,b=(X+4,dx-5) if side==0 else (dx+DW+5,X+w-5);sp=b-a
+            if sp<9:continue
+            if shop:
+                n=max(1,round(sp/38));g_=4;p=(sp-g_*(n-1))//n
+                for i in range(n):
+                    x=a+i*(p+g_);pane(t,x,B-34,p,21,lit,seed=i*3+side+len(name));t.r(x-1,B-12,p+2,7,wall3);t.r(x,B-11,p,5,wall2);W.append([x+p//2+1,B-22])
+            else:
+                n=max(1,sp//(ww+7));gap=(sp-n*ww)/(n+1)
+                for i in range(n):win(int(a+gap+(ww+gap)*i),B-34)
         for f in range(1,floors):
-            k=w//(ww+8);gap=(w-k*ww)/(k+1)
-            for i in range(k):win(int(X+gap+(ww+gap)*i),rh+wh-22-20*f,ww,11)
+            n=max(1,w//(ww+11));gap=(w-n*ww)/(n+1);y=B-(62 if sg else 50)-16-42*(f-1)+(0 if sg else 4)
+            for i in range(n):win(int(X+gap+(ww+gap)*i),y)
         if awn:
-            ay=rh+wh-28
-            for x in range(X-1,X+w+1):
-                q=awn[(x//5)%2];t.r(x,ay,1,5,q);t.p(x,ay+5,shade(q,.75))
-        if sg:
-            ww_=tw(sg)+6;sx=(w+8-ww_)//2;sy=(rh+wh-41 if style!='gable' else max(3,rh-14))
-            t.r(sx-1,sy-1,ww_+2,13,'ink');t.r(sx,sy,ww_,11,sgc[0]);tx(t,sx+3,sy+2,sg,sgc[1])
+            ay=B-43
+            for x in range(X-2,X+w+2):
+                q=awn[(x//6)%2];t.r(x,ay,1,6,q);t.p(x,ay,shade(q,1.12));t.r(x,ay+6,1,1+(x%6 not in(0,5)),shade(q,.78));
+            t.r(X,ay+8,w,2,wall3)
         if porch:
-            py=rh+wh-3;t.r(X-3,rh-1,w+6,5,roof);t.r(X-3,rh+4,w+6,1,roof2)
-            for x in(X-1,X+w//3,X+2*w//3,X+w-2):t.r(x,rh+4,2,wh-4,porch)
-            t.r(X-2,py-6,dx-X-1,1,porch);t.r(dx+14,py-6,X+w-dx-13,1,porch)
+            t.r(X-4,rh-1,w+8,5,roof);t.r(X-4,rh-1,w+8,1,roof3);t.r(X-4,rh+4,w+8,2,roof2);t.r(X,rh+6,w,2,wall3)
+            for x in sorted({X-2,X+w-1,dx-8,dx+DW+5}):t.r(x,rh+5,3,wh-5,porch);t.r(x+2,rh+5,1,wh-5,shade(porch,.75))
+            for a,b in((X,dx-8),(dx+DW+7,X+w)):
+                t.r(a,B-16,b-a,2,porch);
+                for x in range(a+3,b-1,4):t.r(x,B-14,1,12,porch)
+            t.r(X-3,B-3,w+6,3,shade(porch,.85))
+        if sg:
+            ww_=tw(sg)+8;sx=(w+8-ww_)//2;sy=B-57-(6 if porch else 0);t.r(sx-1,sy-1,ww_+2,14,'ink');t.r(sx,sy,ww_,12,sgc[0]);t.r(sx,sy,ww_,1,shade(sgc[0],1.2));tx(t,sx+4,sy+3,sg,sgc[1])
         if extra:extra(t,lit,rh,wh)
         T[name+('_n' if lit else '')]=outline(t)
-    META['d'][name]=dx+7;META['w'][name]=W
+    META['d'][name]=dx+DW//2+1;META['w'][name]=W
 def chim(x):
-    def f(t,lit,rh,wh):t.r(x,0,7,11,'brick2');t.r(x-1,0,9,2,'ink')
+    def f(t,lit,rh,wh):
+        a=X_(x);t.r(a,0,9,16,'brick2');t.r(a,0,3,16,'brick');t.r(a-1,0,11,3,'ink')
+        for y in(6,10,14):t.r(a,y,9,1,'roof2')
     return f
 # Vernonia
 bld('v_june',68,34,22,'cream','brick','h',.5,'brick2','gable',('red','white'),"JUNE'S BREAD",extra=chim(60))
 def shedx(t,lit,rh,wh):
-    t.r(44,31,26,23,'ink');t.r(45,32,24,22,'wood2');t.r(45,32,24,9,'orange' if lit else 'wood');t.r(45,32,24,3,'lit' if lit else 'wood3');t.r(45,50,24,4,'wood')
-    for cx in(51,62):t.d.ellipse((cx-4,35,cx+4,43),outline=rgb('navy')+(255,))
-    t.r(47,46,20,2,'wood3')
-bld('v_marit',68,32,22,'wood3','slate','v',.22,'wood2','gable',None,'BIKES',extra=shedx);META['w']['v_marit']=[[58,42]]
+    x=X_(40);B=rh+wh;w=t.w-x-9;t.r(x-1,B-39,w+2,38,'ink');t.r(x,B-38,w,36,'wood2');t.r(x,B-38,w,14,'orange' if lit else 'wood');t.r(x,B-38,w,4,'lit' if lit else 'wood3')
+    for c in(x+9,x+25):t.d.ellipse((c-6,B-16,c+6,B-4),outline=rgb('ink')+(255,));t.d.ellipse((c-5,B-15,c+5,B-5),outline=rgb('grey')+(255,))
+    t.l(x+9,B-10,x+14,B-19,'red',2);t.l(x+14,B-19,x+23,B-19,'red',2);t.l(x+14,B-18,x+17,B-10,'red',2);t.l(x+17,B-10,x+23,B-18,'red',2);t.l(x+22,B-22,x+25,B-10,'red',2);t.r(x+11,B-22,6,2,'ink');t.r(x+20,B-24,6,2,'ink');t.r(x,B-3,w,2,'conc')
+bld('v_marit',72,32,22,'wood3','slate','v',.2,'wood2','gable',None,'BIKES',extra=shedx);META['w']['v_marit']=[[62,62]]
 bld('v_hard',74,34,20,'brick','roof2','b',.5,'navy2','flat',('t2','cream'),'HARDWARE',('t1','cream'))
 bld('v_coffee',58,34,20,'t2','roof','h',.32,'wood3','flat',None,'LITTLE BEAR',('ink','gold'))
 bld('v_thrift',66,34,20,'pink','plum','h',.66,'cream','flat',('gold','cream'),'SECOND WIND',('cream','mag'))
@@ -472,18 +505,19 @@ bld('v_museum',88,30,30,'yel','moss','h',.5,'brick2','gable',None,None,porch='cr
 bld('v_school',118,54,16,'brick','roof2','b',.5,'gold','flat',None,None,floors=2)
 bld('v_cabin',56,30,26,'wood','moss','h',.35,'t2','gable',None,None,porch='wood2',extra=chim(46))
 for i,(wl,rf,sd,dr) in enumerate((('tan','roof','h',.7),('slate','plum','h',.3),('g2','slate','v',.5),('cream','brick2','h',.35),('hz','slate2','h',.6),('barn','roof2','v',.45),('white','t1','h',.5),('yel2','slate2','h',.3))):
-    bld(f'home{i}',48+(i*7)%13,28+(i%3)*2,22+(i%2)*4,wl,rf,sd,dr,('brick2','gold','cream','navy2')[i%4],extra=chim(38) if i%2 else None)
+    bld(f'home{i}',48+(i*7)%13,28+(i%3)*2,22+(i%2)*4,wl,rf,sd,dr,('brick2','gold','cream','navy2')[i%4],extra=chim(38) if i%2 else None,floors=2 if i in(4,6) else 1)
 # mill fuel shed: roofless concrete, painted all over
-t=A(104,64);t.r(0,8,104,56,'conc');t.r(0,8,104,3,'conc3')
+t=A(120,84);t.r(0,8,120,76,'conc');t.r(0,8,120,3,'conc3')
+for y in range(18,84,11):t.r(0,y,120,1,'conc2')
 r=np.random.default_rng(5)
-for x in range(104):
+for x in range(120):
     q=int(4+3*math.sin(x*.21)+r.integers(0,3));t.d.rectangle((x,0,x,q+3),fill=(0,0,0,0))
-for x in(8,34,60,86):t.r(x,24,11,24,'ink');t.r(x+1,25,9,23,'t0')
-for _ in range(260):t.p(r.integers(0,104),r.integers(12,64),('conc2','conc3')[r.integers(2)])
-for (x,y,w_,h_,c) in((1,40,7,14,'mag'),(20,30,12,12,'wat2'),(46,34,13,18,'gold'),(72,28,13,14,'vio'),(98,30,6,20,'orange')):
+for x in(10,39,69,99):t.r(x,26,14,34,'ink');t.r(x+1,27,12,33,'t0')
+for _ in range(420):t.p(r.integers(0,120),r.integers(12,84),('conc2','conc3')[r.integers(2)])
+for (x,y,w_,h_,c) in((1,48,8,20,'mag'),(25,38,13,18,'wat2'),(54,42,14,24,'gold'),(84,36,14,20,'vio'),(114,40,6,26,'orange')):
     for k in range(h_):t.r(x+(k%3),y+k,w_-(k%2)*2,1,c if (k//3)%2 else shade(c,1.25))
-tx(t,20,50,'STILL','pink');tx(t,48,40,'HERE','ink');tx(t,72,52,'1924','cream')
-for x in range(0,104,5):t.r(x,61-(x*7)%4,2,3+(x*7)%4,'t3')
+tx(t,22,66,'STILL','pink');tx(t,55,52,'HERE','ink');tx(t,84,68,'1924','cream')
+for x in range(0,120,5):t.r(x,81-(x*7)%4,2,3+(x*7)%4,'t3')
 for x,y in((12,10),(50,11),(80,9)):
     for k in range(10):t.r(x+(k%3)-1,y+k,3,1,('t2','t3')[k%2])
 T['fuelshed']=outline(t)
@@ -492,43 +526,45 @@ bld('b_cafe',62,34,20,'hz','brick2','h',.5,'wood2','flat',('wat','cream'),'TRAIL
 bld('b_store',70,34,20,'cream','t1','h',.5,'t2','flat',('t2','cream'),'GROCERY',('t1','cream'))
 def barn(name,wall,big=1):
     for lit in(0,1):
-        w,h=(96,84) if big else (70,64);t=A(w,h);rf=int(h*.5);w2=shade(wall,.8)
+        w,h=(116,112) if big else (84,80);t=A(w,h);rf=int(h*.5);w2=shade(wall,.8)
         for y in range(rf):
             k=y/rf;half=(w*.24+(w*.18)*(k/.45)) if k<.45 else w*.42+(w*.08)*((k-.45)/.55);t.r(int(w/2-half),y,int(half*2),1,'slate2' if y%3 else 'slate')
         t.r(5,rf-14,w-10,h-rf+14,wall)
         for y in range(rf-14):
             half=(w*.42)*(y/(rf-14))*.98;t.r(int(w/2-half)+3,y+3,max(0,int(half*2)-6),1,wall)
-        for x in range(8,w-5,5):t.r(x,12,1,h-12,w2)
-        a=22 if big else 16;t.r(w//2-a-1,h-34,a*2+2,34,'white');t.r(w//2-a+1,h-32,a*2-2,32,('lit' if lit else 'wood2') if big else w2)
-        if big and lit:t.r(w//2-a+1,h-32,a*2-2,6,'lit2');t.r(w//2-a+1,h-10,a*2-2,10,'wood3')
+        for x in range(8,w-5,6):
+            y=int(max(4,abs(x-w/2)/(w*.41)*(rf-14))+4);t.r(x,y,1,h-y,w2)
+        a,q_=(26,48) if big else (19,40);t.r(w//2-a-1,h-q_-2,a*2+2,q_+2,'white');t.r(w//2-a+1,h-q_,a*2-2,q_,('lit' if lit else 'wood2') if big else w2)
+        if big and lit:t.r(w//2-a+1,h-q_,a*2-2,8,'lit2');t.r(w//2-a+1,h-12,a*2-2,12,'wood3')
         if big and not lit:
-            for q in(w//2-a+1,):t.l(q,h-32,q+a*2-3,h-1,'white');t.l(q+a*2-3,h-32,q,h-1,'white')
-        t.r(w//2-5,16,10,10,'white');t.r(w//2-4,17,8,8,'lit' if lit else 'ink')
-        T[name+('_n' if lit else '')]=outline(t);META['d'][name]=w//2+1;META['w'][name]=[[w//2,h-16],[w//2,22]]
+            for q in(w//2-a+1,):t.l(q,h-q_,q+a*2-3,h-1,'white',2);t.l(q+a*2-3,h-q_,q,h-1,'white',2)
+        t.r(w//2-7,18,14,14,'white');t.r(w//2-6,19,12,12,'lit' if lit else 'ink')
+        T[name+('_n' if lit else '')]=outline(t);META['d'][name]=w//2+1;META['w'][name]=[[w//2,h-20],[w//2,25]]
 barn('barn0','barn');barn('barn1','wood',0)
-t=A(24,70);t.r(0,12,24,58,'conc3');t.d.ellipse((0,0,23,24),fill=rgb('conc')+(255,));t.r(0,12,5,58,'white');t.r(18,12,6,58,'conc')
+t=K(24,70,1.4);t.r(0,12,24,58,'conc3');t.d.ellipse((0,0,23,24),fill=rgb('conc')+(255,));t.r(0,12,5,58,'white');t.r(18,12,6,58,'conc')
 for y in range(18,70,8):t.r(0,y,24,1,'conc2')
 T['silo']=outline(t)
 for lit in(0,1):
-    t=A(76,40);t.r(0,10,76,30,'wat3');t.d.pieslice((0,0,75,30),180,360,fill=rgb('snow2')+(255,))
+    t=K(76,40,1.3);t.r(0,10,76,30,'wat3');t.d.pieslice((0,0,75,30),180,360,fill=rgb('snow2')+(255,))
     for x in range(0,76,9):t.r(x,4,1,36,'white')
     t.r(0,24,76,1,'white');t.r(2,30,72,9,'t3')
-    for x in range(3,72,4):t.p(x,30,('pink','gold','red','cream')[x%4]);t.p(x+1,31,'t4')
+    t=t if True else t
+    for x in range(4,92,4):t.p(x,39,('pink','gold','red','cream')[x%4]);t.p(x+1,41,'t4')
     if lit:t.r(2,16,72,8,'lit2')
-    t.r(33,18,11,22,'ink');t.r(34,19,9,21,'snow2');T['green'+('_n' if lit else '')]=outline(t)
-META['d']['green']=39;META['w']['green']=[[20,22],[56,22]]
+    t.r(32,12,12,28,'ink');t.r(33,13,10,27,'snow2');t.r(34,14,8,16,'lit' if lit else 'glass');T['green'+('_n' if lit else '')]=outline(t)
+META['d']['green']=50;META['w']['green']=[[26,28],[73,28]]
 # Hillsboro
 def courts(t,lit,rh,wh):
-    cx=t.w//2;t.poly([(cx-34,18),(cx+34,18),(cx,2)],'white');t.poly([(cx-26,16),(cx+26,16),(cx,5)],'conc3');t.r(cx-34,18,68,4,'white')
-    for x in(-30,-18,-9,6,15,27):t.r(cx+x,22,4,rh+wh-28,'white');t.r(cx+x+3,22,1,rh+wh-28,'conc3')
-    t.r(cx-36,rh+wh-6,72,3,'conc3');t.r(cx-39,rh+wh-3,78,3,'white')
+    cx=t.w//2;t.poly([(cx-44,30),(cx+44,30),(cx,6)],'white');t.poly([(cx-34,27),(cx+34,27),(cx,11)],'conc3');t.r(cx-44,30,88,5,'white');t.r(cx-44,35,88,2,'conc2')
+    for x in(-40,-24,-13,9,20,36):t.r(cx+x,37,5,rh+wh-43,'white');t.r(cx+x+4,37,2,rh+wh-43,'conc2')
+    t.r(cx-46,rh+wh-7,92,3,'conc3');t.r(cx-49,rh+wh-4,98,4,'white')
 bld('h_court',138,58,26,'conc3','conc2','b',.5,'wood2','flat',None,None,floors=3,extra=courts)
 def marq(t,lit,rh,wh):
-    t.r(8,rh+4,t.w-16,14,'ink');t.r(9,rh+5,t.w-18,12,'cream');tx(t,(t.w-tw('BARN DANCE SAT'))//2,rh+7,'BARN DANCE SAT','red')
-    for x in range(9,t.w-9,4):t.p(x,rh+4,'lit2' if lit else 'gold');t.p(x,rh+17,'lit2' if lit else 'gold')
-    t.r(t.w//2-7,-2,14,rh+4,'mag');t.r(t.w//2-6,0,12,rh+1,'red')
-    for k,ch in enumerate('VEN'):tx(t,t.w//2-2,1+k*8,ch,'lit2')
-bld('h_theatre',92,40,28,'tan','brick2','b',.5,'gold','flat',None,None,extra=marq)
+    y=rh+wh-58;t.r(6,y,t.w-12,17,'ink');t.r(7,y+1,t.w-14,15,'cream');tx(t,(t.w-tw('BARN DANCE SAT'))//2,y+5,'BARN DANCE SAT','red')
+    for x in range(7,t.w-7,4):t.p(x,y,'lit2' if lit else 'gold');t.p(x,y+16,'lit2' if lit else 'gold')
+    t.r(6,y+17,t.w-12,2,shade('tan',.6));t.r(t.w//2-9,0,18,y-3,'mag');t.r(t.w//2-7,1,14,y-6,'red')
+    for k,ch in enumerate('VEN'):tx(t,t.w//2-2,8+k*10,ch,'lit2')
+bld('h_theatre',92,40,28,'tan','brick2','b',.5,'gold','flat',None,None,extra=marq,hh=92)
 bld('h_bike',62,36,24,'brick','slate2','b',.3,'t2','flat',('wat2','white'),'SPOKES',('cream','navy'),2)
 bld('h_out',70,36,24,'conc3','t1','b',.5,'orange','flat',('t2','t3'),'OUTFITTER',('t0','cream'),2)
 bld('h_taco',56,34,20,'orange','wat','h',.6,'wat2','flat',('pink','gold'),'TAQUERIA',('wat2','cream'))
@@ -536,34 +572,38 @@ bld('h_salon',52,36,24,'vio','navy2','b',.35,'gold','flat',None,'PARLOR',('ink',
 bld('h_rec',58,36,24,'slate2','ink','b',.6,'red','flat',('ink','grey'),'RECORDS',('gold','ink'),2)
 bld('h_brick',66,38,24,'brick2','roof2','b',.4,'wood2','flat',('gold','brick'),None,('cream','ink'),2)
 def steep(t,lit,rh,wh):
-    cx=t.w//2;t.r(cx-10,0,20,rh+8,'conc2')
-    for y in range(4,rh+8,5):t.r(cx-10,y,20,1,'conc')
-    t.poly([(cx-12,6),(cx+12,6),(cx,-6)],'slate2');t.d.ellipse((cx-5,12,cx+5,22),fill=rgb('lit' if lit else 'wat2')+(255,),outline=rgb('ink')+(255,));t.l(cx,12,cx,22,'ink');t.l(cx-5,17,cx+5,17,'ink')
+    cx=t.w//2;t.r(cx-14,14,28,rh-6,'conc2');t.r(cx-14,14,3,rh-6,'conc');t.r(cx+10,14,4,rh-6,shade('conc2',.8))
+    for y in range(18,rh+8,6):t.r(cx-14,y,28,1,'conc')
+    t.r(cx-14,rh+8,28,2,'ink');t.r(0,0,cx-16,0,'ink');t.poly([(cx-18,15),(cx+18,15),(cx,0)],'plum');t.l(cx,0,cx-18,15,shade('plum',1.3));t.d.ellipse((cx-8,19,cx+8,35),fill=rgb('lit' if lit else 'wat2')+(255,),outline=rgb('ink')+(255,));t.l(cx,19,cx,35,'ink');t.l(cx-8,27,cx+8,27,'ink')
 bld('h_arts',84,36,34,'conc','slate2','b',.5,'brick2','gable',None,None,extra=steep)
 bld('h_nature',86,32,20,'wood3','t1','v',.5,'cream','flat',None,'WETLANDS',('t1','cream'),porch=None)
 def hang(t,lit,rh,wh):
-    t.r(14,rh-2,t.w-28,wh+2,'ink');t.r(16,rh,t.w-32,wh,'lit' if lit else 'slate2');t.r(16,rh+wh-9,t.w-32,9,'conc')
-    t.r(30,rh+12,46,7,'white');t.r(48,rh+8,10,20,'red');t.r(52,rh+4,3,10,'wat2')
-bld('h_hangar',110,38,24,'hz','slate','v',.12,'gold','gable',None,'GRAHAM AERO',('white','navy'),extra=hang)
-t=A(34,74);t.r(10,24,14,50,'conc3');t.r(10,24,4,50,'white');t.poly([(2,8),(32,8),(27,26),(7,26)],'wat2');t.r(1,4,32,5,'slate2');t.r(12,0,2,6,'grey');t.r(4,14,26,1,'white')
+    a,b=X_(20),t.w-X_(8);B=rh+wh;t.r(a-1,B-57,b-a+2,56,'ink');t.r(a,B-56,b-a,55,'lit' if lit else 'slate2');t.r(a,B-10,b-a,9,'conc');c=(a+b)//2
+    t.r(c-42,B-38,84,8,'white');t.r(c-42,B-31,84,1,'grey');t.d.ellipse((c-9,B-44,c+9,B-14),fill=rgb('red')+(255,));t.r(c-7,B-42,14,8,'wat3');t.r(c-1,B-34,2,14,'grey');t.r(c-14,B-14,3,8,'ink');t.r(c+12,B-14,3,8,'ink')
+bld('h_hangar',128,38,24,'hz','slate','v',.075,'gold','gable',None,None,('white','navy'),extra=hang,hh=64)
+for q in('','_n'):
+    im=Image.fromarray(T['h_hangar'+q]);t=A(im.width,im.height);t.i.paste(im,(0,0),im);k=tw('GRAHAM AERO')+10;x=(t.w-k)//2;t.r(x-1,8,k+2,16,'ink');t.r(x,9,k,14,'white');tx(t,x+5,13,'GRAHAM AERO','navy');T['h_hangar'+q]=np.asarray(t.i)
+t=K(34,74,1.7);t.r(10,24,14,50,'conc3');t.r(10,24,4,50,'white');t.poly([(2,8),(32,8),(27,26),(7,26)],'wat2');t.r(1,4,32,5,'slate2');t.r(12,0,2,6,'grey');t.r(4,14,26,1,'white')
 for x in(12,20):t.l(x,9,x,25,'white')
 T['ctower']=outline(t)
 for lit in(0,1):
-    t=A(190,70);t.r(0,12,190,58,'snow2');t.r(0,12,190,3,'white');t.r(0,28,190,3,'wat2')
-    for x in range(6,184,12):
-        for y in(36,50):t.r(x,y,8,6,('lit' if (x*y)%5 else 'wat3') if lit else 'glass')
-    for x in(20,60,100,150):t.r(x,2,12,11,'grey');t.r(x+3,0,6,3,'grey2')
-    t.r(88,46,16,24,'ink');t.r(89,47,14,23,'lit2' if lit else 'wat3');tx(t,120,17,'CHIPWORKS','navy');T['h_plant'+('_n' if lit else '')]=outline(t)
-META['d']['h_plant']=97;META['w']['h_plant']=[[30,45],[70,45],[120,45],[160,45]]
+    t=A(210,104);t.r(0,12,210,92,'snow2');t.r(0,12,210,4,'white');t.r(0,30,210,4,'wat2');t.r(0,34,210,2,shade('snow2',.8));t.r(204,16,6,88,shade('snow2',.85));t.r(0,100,210,4,'conc2')
+    for x in range(8,200,16):
+        for y in(42,70):t.r(x-1,y-1,13,16,'ink');t.r(x,y,11,14,('lit' if (x*y)%5 else 'wat3') if lit else 'glass');lit or t.l(x+2,y+11,x+8,y+3,'slate')
+    for x in(24,70,118,170):t.r(x,2,16,11,'grey');t.r(x+4,0,8,3,'grey2')
+    t.r(93,64,26,40,'ink');t.r(94,65,24,37,'lit2' if lit else 'wat3');t.r(105,65,2,37,'ink');t.r(90,60,32,4,'wat');tx(t,140,18,'CHIPWORKS','navy');T['h_plant'+('_n' if lit else '')]=outline(t)
+META['d']['h_plant']=107;META['w']['h_plant']=[[30,60],[75,60],[135,60],[180,60]]
 # MAX train and station
-t=A(120,34);t.r(0,4,120,24,'white');t.r(0,20,120,6,'wat');t.r(0,17,120,3,'orange');t.r(4,7,112,9,'glass')
-for x in(20,56,92):t.r(x,7,10,19,'snow2');t.r(x+1,8,3,14,'glass');t.r(x+6,8,3,14,'glass')
-t.r(58,2,4,28,'ink');t.r(0,28,120,3,'ink');t.r(40,0,12,4,'grey2')
-for x in(12,44,72,104):t.r(x,28,8,4,'grey2')
+t=A(168,62);t.r(2,8,164,44,'white');t.r(2,8,164,3,shade('white',.9));t.r(2,38,164,10,'wat');t.r(2,35,164,3,'orange');t.r(2,48,164,4,'wat2');t.r(4,14,160,17,'glass');t.r(4,14,160,2,'navy')
+for x in range(8,164,13):t.l(x,29,x+6,17,'slate')
+for x in(26,56,102,132):
+    t.r(x-1,12,16,40,'ink');t.r(x,13,14,38,'snow2');t.r(x+1,15,5,34,'glass');t.r(x+8,15,5,34,'glass');t.r(x+1,15,5,2,'wat3');t.r(x+8,15,5,2,'wat3')
+t.r(81,6,6,48,'ink');t.r(82,6,1,48,'grey2');t.r(0,52,168,4,'ink');t.r(54,2,16,6,'grey2');t.r(58,0,8,2,'grey');t.r(100,3,26,5,'grey2');t.r(2,8,2,44,'conc3');t.r(164,8,2,44,'conc3');t.r(3,40,4,4,'lit2');t.r(161,40,4,4,'lit2')
+for x in(16,58,96,138):t.r(x,56,14,5,'grey2');t.r(x+2,57,3,4,'ink');t.r(x+9,57,3,4,'ink')
 T['max']=outline(t)
-t=A(70,34);t.r(0,0,70,6,'t1');t.r(0,6,70,2,'t0')
+t=K(70,34,1.35);t.r(0,0,70,6,'t1');t.r(0,6,70,2,'t0')
 for x in(6,60):t.r(x,8,3,26,'grey2')
-t.r(16,24,34,4,'wood3');t.r(18,28,2,6,'ink');t.r(46,28,2,6,'ink');t.r(20,10,28,11,'wat');tx(t,24,12,'MAX','white');T['station']=outline(t)
+t.r(16,24,34,4,'wood3');t.r(18,28,2,6,'ink');t.r(46,28,2,6,'ink');t.r(20,10,28,11,'wat');tx(t,39,17,'MAX','white');T['station']=outline(t)
 # trees with names
 def giant(name,w,h,seed,ramp):
     r=np.random.default_rng(seed);t=A(w,h);c=w/2;th=int(h*.2)
@@ -576,8 +616,8 @@ def giant(name,w,h,seed,ramp):
         for x in range(int(c-half),int(c+half)):
             u=(x-c)/max(1,half);v=2.1-u*-.7-.9*((f*9)%1)+r.uniform(-.8,.8);t.p(x,y,ramp[int(np.clip(v,0,4))])
     T[name]=outline(t)
-giant('sequoia',46,112,3,['t0','t1','t2','moss','t3']);giant('redwood',40,96,8,['t0','t0','t1','t2','t3'])
-giant('oak',54,58,5,['t1','moss','g1','yel2','gold']);giant('hazel',26,28,6,['t1','t2','g1','g2','g3'])
+giant('sequoia',56,150,3,['t0','t1','t2','moss','t3']);giant('redwood',46,130,8,['t0','t0','t1','t2','t3'])
+T['oak']=maple(70,74,15,('t2','moss','g1','t4'));T['hazel']=maple(34,40,16,('t1','t2','g1','g3'))
 # Mount Hood, drawn from the banner's blue peak
 def peak(w,h,seed):
     r=np.random.default_rng(seed);t=A(w,h);cx=w*.47;L=[]
@@ -601,7 +641,7 @@ def rdg(w,h,seed,c,c2):
     return t
 T['rdg0']=rdg(195,40,1,'8a9cc0','9cacd0');T['rdg1']=rdg(195,46,2,'54749c','6484a8');T['rdg2']=rdg(195,60,3,'2f5a66','3c6a70')
 # outdoors props
-t=A(30,24);t.poly([(15,0),(0,23),(29,23)],'orange');t.poly([(15,0),(29,23),(20,23)],'rust');t.poly([(14,6),(9,23),(19,23)],'ink');t.poly([(14,6),(14,23),(19,23)],'wood2');t.l(15,0,15,3,'cream');T['tent']=outline(t)
+t=A(42,30);t.poly([(14,2),(0,29),(27,29)],'orange');t.poly([(14,2),(33,0),(41,25),(27,29)],'rust');t.poly([(14,2),(33,0),(36,8),(18,11)],'orange');t.poly([(14,8),(7,29),(20,29)],'ink');t.poly([(14,8),(14,29),(18,29)],'wood2');t.l(14,2,0,29,'gold');t.l(14,2,33,0,'gold');t.l(20,12,27,29,'brick2');T['tent']=outline(t)
 t=A(44,34);t.r(0,0,44,34,'orange');t.r(2,2,40,30,'gold');t.r(4,4,36,26,'rust');T['tentin']=t
 for i in range(3):
     t=A(20,20)
@@ -617,19 +657,19 @@ t=A(20,20)
 for a in range(0,360,45):t.r(round(9+math.cos(math.radians(a))*8),round(14+math.sin(math.radians(a))*4),3,3,'grey2')
 t.l(5,16,15,13,'ink',2);T['firepit']=outline(t)
 t=A(12,10);t.r(1,5,10,4,'grey2');t.r(0,3,12,2,'grey');t.r(3,0,6,3,'red');T['stove']=outline(t)
-t=A(12,14);t.r(1,6,10,3,'wat2');t.r(1,0,10,6,'wat');t.l(1,9,3,13,'grey2');t.l(10,9,8,13,'grey2');T['campchair']=outline(t)
+t=A(14,18);t.l(2,9,11,17,'grey2');t.l(11,9,2,17,'grey2');t.r(1,0,12,8,'wat');t.r(1,0,12,1,'wat3');t.r(1,8,12,4,'wat2');t.r(1,8,12,1,'wat3');t.r(0,6,2,3,'grey');t.r(12,6,2,3,'grey');T['campchair']=outline(t)
 t=A(7,11);t.r(1,3,5,6,'lit');t.r(2,4,2,3,'lit2');t.r(0,9,7,2,'ink');t.r(1,2,5,1,'ink');t.r(2,0,3,1,'grey');T['lantern']=outline(t)
-t=A(34,20);t.r(2,0,30,7,'wood3');t.r(2,7,30,2,'wood');t.r(0,12,34,3,'wood3');t.r(7,9,2,10,'wood2');t.r(25,9,2,10,'wood2');T['picnic']=outline(t)
-t=A(28,30);t.r(2,8,3,22,'wood2');t.r(23,8,3,22,'wood2');t.r(3,8,22,15,'cream');t.r(0,0,28,6,'t1');t.r(2,5,24,3,'t2')
+t=A(40,26);t.r(6,8,3,16,'wood2');t.r(31,8,3,16,'wood2');t.r(3,0,34,9,'wood3');t.r(3,0,34,1,'tan');t.r(3,3,34,1,'wood');t.r(3,6,34,1,'wood');t.r(3,9,34,2,'wood');t.r(0,14,40,4,'wood3');t.r(0,14,40,1,'tan');t.r(0,18,40,2,'wood2');T['picnic']=outline(t)
+t=K(28,30,1.3);t.r(2,8,3,22,'wood2');t.r(23,8,3,22,'wood2');t.r(3,8,22,15,'cream');t.r(0,0,28,6,'t1');t.r(2,5,24,3,'t2')
 for x,y,c in((5,10,'gold'),(12,10,'pink'),(18,11,'wat3'),(6,16,'white'),(13,17,'orange'),(19,17,'gold')):t.r(x,y,5,5,c);t.r(x+1,y+2,3,1,'ink')
 T['kiosk']=outline(t)
-t=A(18,28);t.r(8,4,3,24,'wat2');t.r(2,2,14,4,'wat2');t.r(1,5,3,5,'grey');t.r(14,5,3,5,'grey');t.r(4,26,11,2,'wat');t.r(11,12,5,8,'orange');T['fixit']=outline(t)
+t=K(18,28,1.2);t.r(8,4,3,24,'wat2');t.r(2,2,14,4,'wat2');t.r(1,5,3,5,'grey');t.r(14,5,3,5,'grey');t.r(4,26,11,2,'wat');t.r(11,12,5,8,'orange');T['fixit']=outline(t)
 t=A(12,20);t.r(3,6,6,14,'conc');t.r(1,3,10,5,'conc3');t.r(3,4,6,2,'wat3');t.p(8,2,'grey');T['tap']=outline(t)
-t=A(38,28);t.r(2,12,34,14,'conc');t.d.ellipse((0,14,37,27),fill=rgb('conc')+(255,));t.d.ellipse((3,15,34,24),fill=rgb('wat2')+(255,));t.r(17,4,4,14,'conc3')
-for k in range(-7,8,2):t.r(19+k,int(4+k*k*.22),1,int(12-k*k*.18),'wat3')
+t=K(38,28,1.3);t.r(2,12,34,14,'conc');t.d.ellipse((0,14,37,27),fill=rgb('conc')+(255,));t.d.ellipse((3,15,34,24),fill=rgb('wat2')+(255,));t.r(17,4,4,14,'conc3')
+for k in range(-7,8,2):t.r(19+k,int(4+k*k*.22),.7,int(12-k*k*.18),'wat3')
 T['fount']=outline(t)
 for i,c in enumerate(('red','wat2','t3','gold')):
-    t=A(40,34);t.r(3,8,2,26,'wood2');t.r(35,8,2,26,'wood2');t.r(2,20,36,10,'wood3');t.r(2,28,36,6,'wood')
+    t=K(40,34,1.3);t.r(3,8,2,26,'wood2');t.r(35,8,2,26,'wood2');t.r(2,20,36,10,'wood3');t.r(2,28,36,6,'wood')
     for x in range(40):t.r(x,2+(0 if 3<x<36 else 2),1,8,c if (x//5)%2 else 'white');t.p(x,10,shade(c,.7) if (x//5)%2 else 'conc3')
     for x in range(4,36,4):
         q=(('orange','gold','red'),('cream','tan','wood3'),('t3','red','vio'),('pink','gold','mag'))[i][x//4%3];t.r(x,18,3,4,q);t.p(x,17,shade(q,1.2))
@@ -678,9 +718,9 @@ for i in range(2):
     T[f'fern{i}']=t
 t=A(20,8);t.l(1,5,18,3,'wood',4);t.r(0,3,3,5,'tan');t.r(6,2,8,1,'t3');T['log']=outline(t)
 t=A(12,10);t.r(1,3,10,7,'wood');t.d.ellipse((0,0,11,5),fill=rgb('tan')+(255,));t.p(5,2,'wood');T['stump']=outline(t)
-t=A(50,18);t.r(0,4,50,14,'white');t.r(20,0,10,18,'white');t.r(22,1,6,9,'glass');t.r(0,8,50,2,'red');t.r(46,2,4,8,'red');t.r(30,10,14,2,'grey');T['planeside']=outline(t)
-t=A(46,42);t.r(20,4,7,34,'white');t.r(2,14,42,8,'white');t.r(2,14,42,2,'red');t.r(14,34,19,4,'white');t.r(21,8,5,6,'glass');t.r(17,2,13,2,'grey');T['plane']=outline(t)
-t=A(40,34);t.r(2,12,36,20,'wood3')
+t=K(50,18,1.6);t.r(0,4,50,14,'white');t.r(20,0,10,18,'white');t.r(22,1,6,9,'glass');t.r(0,8,50,2,'red');t.r(46,2,4,8,'red');t.r(30,10,14,2,'grey');T['planeside']=outline(t)
+t=K(46,42,1.75);t.r(20,4,7,34,'white');t.r(2,14,42,8,'white');t.r(2,14,42,2,'red');t.r(14,34,19,4,'white');t.r(21,8,5,6,'glass');t.r(17,2,13,2,'grey');T['plane']=outline(t)
+t=K(40,34,1.35);t.r(2,12,36,20,'wood3')
 for x in range(2,38,4):t.r(x,12,1,20,'wood')
 t.r(6,17,28,4,'ink');t.r(0,8,40,5,'moss');t.r(2,4,36,5,'t1');T['blind']=outline(t)
 t=A(30,22);t.r(13,8,4,14,'wood');t.r(0,0,30,11,'wood3');t.r(1,1,28,9,'wood');T['signb']=outline(t)
@@ -696,8 +736,19 @@ def beast(name,w,h,parts):
             if len(p_)>5:x+=p_[5]*i;y+=(p_[6] if len(p_)>6 else 0)*i
             t.r(x,y,a,b,c)
         T[f'{name}{i}']=outline(t)
-beast('elk',26,24,[(6,9,14,7,'path2'),(6,9,14,2,'tan'),(4,10,3,3,'cream'),(19,5,4,8,'wood',0,2),(20,3,5,4,'wood2',0,3),(7,16,2,8,'wood2'),(17,16,2,8,'wood2'),(11,16,2,7,'wood2',1),(19,0,1,4,'cream',0,3),(24,0,1,4,'cream',0,3)])
-beast('deer',18,18,[(4,7,9,5,'tan'),(3,7,2,2,'white'),(12,3,3,6,'tan',0,3),(13,2,4,3,'path2',0,4),(5,12,1,6,'wood'),(11,12,1,6,'wood')])
+def cervid(name,k,coat,mane,rump,horn):
+    for i in range(2):
+        w,h=round(38*k),round(40*k);t=A(w+2,h+2);q=lambda *v:tuple(round(z*k) for z in v);dn=9*i# head up, head down to graze
+        legs=((9,24),(13,24),(25,24),(28,24))
+        for j,(x,y) in enumerate(legs):
+            a,b=q(x+(1 if (i and j%2) else 0),y);t.r(a,b,max(2,round(2.6*k)),h-b,shade(mane,.8 if j%2 else 1))
+        t.d.ellipse(q(5,13,32,27),fill=rgb(coat)+(255,));t.d.ellipse(q(5,13,30,20),fill=rgb(shade(coat,1.14))+(255,));t.d.ellipse(q(7,16,31,26),fill=rgb(coat)+(255,));t.d.ellipse(q(4,14,10,23),fill=rgb(rump)+(255,))
+        t.poly([q(24,15),q(31,20),q(34,9+dn*1.3),q(30,7+dn*1.3)],mane);t.poly([q(29,6+dn*1.5),q(33,5+dn*1.5),q(38,10+dn*1.5),q(36,12+dn*1.5),q(30,11+dn*1.5)],shade(coat,.95));t.p(*q(33,8+dn*1.5),'ink');t.r(*q(28,4+dn*1.5),max(1,round(3*k)),max(1,round(1.6*k)),mane)
+        if horn:
+            y=5+dn*1.5
+            for a,b,c,d in((31,y,27,y-6),(27,y-6,29,y-13),(28,y-8,33,y-11),(28,y-4,33,y-7),(29,y-13,33,y-15)):t.l(*q(a,b+3,c,d+3),'cream',1)
+        T[f'{name}{i}']=outline(t)
+cervid('elk',1.12,'path2','wood','cream',True);cervid('deer',.78,'tan','path2','white',False)
 beast('heron',12,20,[(3,7,6,5,'slate'),(3,7,6,1,'hz'),(8,2,2,6,'hz',0,1),(8,1,3,2,'white',0,1),(10,2,2,1,'gold',0,1),(5,12,1,8,'wood3'),(7,12,1,8,'wood3')])
 beast('duck',10,7,[(1,3,7,3,'path2'),(6,1,3,3,'t2'),(9,2,1,1,'gold'),(2,4,4,1,'wood',1)])
 beast('cat',12,10,[(2,4,6,4,'orange'),(7,2,4,4,'orange'),(7,1,1,1,'orange'),(10,1,1,1,'orange'),(1,1,1,5,'rust',-1),(3,8,1,2,'rust'),(6,8,1,2,'rust')])
@@ -710,7 +761,7 @@ def it(name,w,h,ps,ol=True):
         if callable(p_):p_(t)
         else:t.r(*p_)
     T[name]=outline(t) if ol else t;return t
-it('i_counter',16,22,[(0,0,16,9,'wood3'),(0,8,16,1,'tan'),(0,9,16,13,'wood'),(2,12,12,8,'wood2')],False)
+it('i_counter',16,24,[(0,0,16,8,'wood3'),(0,0,16,1,'tan'),(0,7,16,2,'tan'),(0,9,16,1,'wood2'),(0,10,16,14,'wood'),(1,12,14,10,'wood2'),(2,13,12,8,'wood'),(0,23,16,1,'ink')],False)
 it('i_glass',32,26,[(0,0,32,26,'wood2'),(1,1,30,6,'snow2'),(1,7,30,12,'glass')]+[(3+i*7,9,5,3,'tan') for i in range(4)]+[(3+i*7,14,5,3,('wood3','gold','rust','cream')[i]) for i in range(4)])
 it('i_oven',40,40,[(0,0,40,40,'brick'),(0,0,40,3,'brick2'),(8,16,24,16,'ink'),(10,20,20,11,'orange'),(12,25,16,6,'gold'),(6,13,28,3,'conc'),(14,0,12,4,'conc2')]+[(x+(y//4%2)*4,y,1,4,'brick2') for y in range(3,40,4) for x in range(0,40,8) if y<12 or y>32])
 def shelf(name,cs,w=32,h=36,wood='wood'):
@@ -723,9 +774,10 @@ def shelf(name,cs,w=32,h=36,wood='wood'):
     it(name,w,h,ps)
 shelf('i_bread',['tan','wood3','gold','rust','cream']);shelf('i_books',['red','wat2','t2','gold','plum','cream']);shelf('i_tools',['grey','red','grey2','orange','wat2']);shelf('i_cans',['red','gold','t3','wat2','cream','orange']);shelf('i_vinyl',['ink','mag','gold','wat2','slate','red']);shelf('i_parts',['grey','ink','grey2','red'],32,36,'slate2')
 it('i_rack',34,34,[(1,3,32,2,'grey'),(2,3,2,31,'grey2'),(30,3,2,31,'grey2')]+[(5+i*5,5,4,17+(i%2)*4,('red','wat2','gold','t2','pink')[i]) for i in range(5)])
-it('i_table',26,20,[(0,0,26,11,'wood3'),(0,11,26,2,'wood'),(3,13,3,7,'wood2'),(20,13,3,7,'wood2')])
-it('i_tablec',26,20,[(0,0,26,11,'wood3'),(0,11,26,2,'wood'),(3,13,3,7,'wood2'),(20,13,3,7,'wood2'),(6,2,4,4,'white'),(7,3,2,2,'wood2'),(16,3,6,4,'cream')])
-it('i_chair',11,15,[(1,0,9,7,'wood'),(1,7,9,3,'wood3'),(1,10,2,5,'wood2'),(8,10,2,5,'wood2')])
+TB=[(3,12,3,12,'wood2'),(22,12,3,12,'wood2'),(4,10,2,8,'roof2'),(22,10,2,8,'roof2'),(0,0,28,10,'wood3'),(0,0,28,1,'tan'),(1,3,26,1,'wood'),(1,6,26,1,'wood'),(0,10,28,3,'wood'),(0,13,28,1,'wood2')]
+it('i_table',28,24,TB)
+it('i_tablec',28,24,TB+[(6,3,5,4,'white'),(7,4,3,1,'wood2'),(11,4,1,2,'white'),(16,2,8,5,'cream'),(18,3,4,3,'tan')])
+it('i_chair',12,18,[(1,0,2,18,'wood2'),(9,0,2,18,'wood2'),(1,1,10,2,'wood3'),(1,4,10,2,'wood3'),(0,8,12,5,'wood3'),(0,8,12,1,'tan'),(0,13,12,1,'wood2'),(0,13,2,5,'wood'),(10,13,2,5,'wood')])
 it('i_bench',44,26,[(0,0,44,10,'wood3'),(0,10,44,2,'wood'),(2,12,4,14,'wood2'),(38,12,4,14,'wood2'),(5,2,8,3,'grey'),(17,1,3,7,'red'),(24,3,10,3,'orange'),(37,2,4,4,'grey2')])
 def wh2(t):wheel(t,12,12,10,1)
 it('i_wheel',25,34,[(11,20,3,14,'t2'),(5,31,15,3,'t2'),wh2])
@@ -735,14 +787,14 @@ it('i_bike',38,26,[hb])
 it('i_saw',36,26,[(0,4,36,12,'grey'),(0,16,36,3,'grey2'),(3,19,4,7,'ink'),(29,19,4,7,'ink'),(17,0,3,8,'white'),(8,6,22,1,'grey2')])
 it('i_barber',18,24,[(2,0,14,11,'red'),(1,10,16,5,'red'),(1,14,16,2,'brick2'),(7,16,4,5,'grey'),(3,21,12,3,'grey2'),(0,8,3,5,'grey')])
 it('i_mirror',22,26,[(0,0,22,26,'gold'),(2,2,18,22,'wat3'),(4,4,3,12,'white')])
-it('i_piano',40,30,[(0,0,40,14,'ink'),(0,14,40,5,'white'),(0,19,40,11,'navy')]+[(x,14,1,3,'ink') for x in range(3,40,4)])
-it('i_bed',28,40,[(0,0,28,6,'wood'),(1,6,26,30,'cream'),(1,16,26,20,'wat2'),(1,16,26,3,'wat3'),(3,8,10,6,'white'),(15,8,10,6,'white'),(0,36,28,4,'wood')])
+it('i_piano',44,36,[(0,0,44,5,'wood'),(0,0,44,1,'wood3'),(0,5,44,12,'wood2'),(4,7,16,8,'roof2'),(24,7,16,8,'roof2'),(16,4,12,8,'cream'),(17,6,10,1,'ink'),(17,9,10,1,'ink'),(0,17,44,7,'ink'),(2,18,40,5,'white'),(0,24,44,10,'wood2'),(2,24,40,8,'roof2'),(0,24,3,12,'wood'),(41,24,3,12,'wood'),(19,31,2,3,'gold'),(23,31,2,3,'gold')]+[(x,18,2,3,'ink') for x in range(4,41,4)]+[(x,18,1,5,'conc') for x in range(3,42,3)])
+it('i_bed',28,44,[(0,0,28,10,'wood'),(0,0,28,2,'wood3'),(2,3,24,6,'wood2'),(1,9,26,27,'cream'),(2,10,11,7,'white'),(15,10,11,7,'white'),(2,16,11,1,'conc3'),(15,16,11,1,'conc3'),(1,19,26,17,'wat2'),(1,19,26,4,'wat3'),(1,23,26,1,'wat'),(8,24,1,12,'wat'),(19,24,1,12,'wat'),(1,34,26,4,'wat'),(0,37,28,7,'wood'),(0,37,28,1,'wood3')])
 it('i_stove',22,30,[(0,8,22,18,'ink'),(3,12,16,9,'orange'),(5,15,12,6,'gold'),(8,0,5,9,'grey2'),(2,26,4,4,'ink'),(16,26,4,4,'ink')])
 it('i_plant',14,24,[(3,16,8,8,'rust'),(1,6,5,10,'t2'),(8,4,5,12,'t3'),(5,0,4,16,'t2'),(2,3,3,5,'t4')])
 it('i_case',34,26,[(0,0,34,14,'snow2'),(1,1,32,12,'hz'),(4,5,8,5,'wood'),(16,3,3,8,'grey'),(23,6,7,4,'gold'),(0,14,34,12,'wood2')])
-it('i_desk',40,24,[(0,4,40,9,'wood3'),(0,13,40,11,'wood'),(5,0,8,6,'cream'),(20,0,4,8,'t2'),(18,0,8,3,'t3'),(28,5,8,4,'white')])
+it('i_desk',42,28,[(0,5,42,9,'wood3'),(0,5,42,1,'tan'),(0,14,42,2,'wood'),(0,16,42,12,'wood2'),(2,17,11,4,'wood'),(2,22,11,5,'wood'),(29,17,11,4,'wood'),(29,22,11,5,'wood'),(7,18,2,1,'gold'),(7,24,2,1,'gold'),(34,18,2,1,'gold'),(34,24,2,1,'gold'),(15,17,12,11,'ink'),(5,3,9,7,'cream'),(6,5,7,1,'grey'),(6,7,5,1,'grey'),(20,0,2,8,'t1'),(17,0,8,3,'t3'),(29,7,9,5,'white')])
 it('i_screen',34,28,[(0,14,34,14,'slate2'),(3,0,13,12,'ink'),(18,0,13,12,'ink'),(4,1,11,10,'t2'),(19,1,11,10,'wat'),(5,3,7,1,'t4'),(5,6,5,1,'t4'),(20,4,8,1,'wat3')])
-it('i_sofa',40,22,[(0,0,40,10,'t2'),(0,10,40,7,'t3'),(0,6,5,14,'t2'),(35,6,5,14,'t2'),(3,19,3,3,'wood2'),(34,19,3,3,'wood2')])
+it('i_sofa',44,26,[(3,0,38,12,'t2'),(3,0,38,2,'t3'),(21,2,1,9,'t1'),(3,11,38,6,'t3'),(3,11,38,1,'t4'),(21,11,1,6,'t2'),(3,17,38,5,'t1'),(0,5,6,17,'t2'),(0,5,6,3,'t3'),(38,5,6,17,'t2'),(38,5,6,3,'t3'),(2,22,3,3,'wood2'),(39,22,3,3,'wood2')])
 it('i_hay',26,18,[(0,0,26,18,'straw'),(0,5,26,1,'yel2'),(0,12,26,1,'yel2'),(8,0,1,18,'wood3'),(17,0,1,18,'wood3')])
 it('i_mic',10,28,[(4,4,2,22,'grey2'),(1,25,8,2,'ink'),(3,0,4,5,'ink')])
 it('i_nest',60,34,[(4,10,52,20,'wood'),(0,15,60,12,'wood2')]+[(x,8+(x*5)%16,9,1,('wood3','tan','wood')[x%3]) for x in range(2,52,3)])
@@ -796,6 +848,67 @@ def patch(ok):
     return f
 bld('cabr',58,28,28,'wood2','moss','h',.36,'wood','gable',None,None,porch='wood2',extra=patch(0))
 bld('cabh',58,28,28,'wood','moss','h',.36,'wat','gable',None,None,porch='wood3',extra=patch(1))
+
+# ---------- Forest Park and Linnton ----------
+def mossy(x0,x1,seed=4):
+    def f(t,lit,rh,wh):
+        r=np.random.default_rng(seed)
+        for _ in range(60):
+            x=int(r.integers(x0,x1));y=int(r.integers(1,rh-2));t.r(x,y,int(r.integers(2,5)),1,('t2','t3','moss')[int(r.integers(3))])
+        chim(x1-6)(t,lit,rh,wh)
+    return f
+bld('f_gate',60,34,20,'wood3','t1','v',.3,'gold','flat',('t2','cream'),'GATEHOUSE',('ink','cream'),porch=None)
+bld('f_ranger',72,32,28,'g2','roof','h',.5,'wood2','gable',None,'RANGER',('t1','gold'),porch='wood3',extra=chim(60))
+bld('f_shed',66,30,30,'wood2','moss','v',.35,'gold','gable',None,None,porch='wood',extra=mossy(6,60))
+def mast(t,lit,rh,wh):
+    t.r(46,0,1,rh,'grey');t.d.ellipse((40,2,52,14),fill=rgb('conc3')+(255,),outline=rgb('ink')+(255,));t.d.ellipse((44,6,48,10),fill=rgb('grey2')+(255,));t.r(8,0,1,rh-6,'grey');t.r(4,3,9,1,'grey');t.r(5,6,7,1,'grey')
+bld('f_hut',54,32,24,'slate','t0','v',.4,'t3','flat',None,None,extra=mast)
+def slabs(t,lit,rh,wh):
+    for i,(x,h_) in enumerate(((5,12),(13,9),(19,14))):stones(t,x,rh+wh-h_-2,7,h_,3+i)
+bld('f_yard',90,36,24,'conc2','slate2','b',.55,'wat2','flat',None,'STONEWORK',('cream','ink'),extra=slabs)
+bld('f_slip',58,34,20,'wat2','brick2','h',.5,'cream','flat',('white','wat3'),'THE SLIP',('cream','navy'))
+bld('f_store',68,34,20,'brick','t0','h',.5,'cream','flat',('gold','cream'),'RIDGE STORE',('cream','brick'))
+bld('f_hall',70,36,26,'white','navy2','h',.5,'red','gable',None,'LINNTON',('navy2','cream'))
+t=K(62,38,1.15);t.r(2,8,56,22,'orange');t.r(2,8,56,9,'cream');t.r(4,4,40,4,'cream');t.r(8,2,30,2,'grey')
+t.r(46,10,10,8,'glass');t.r(8,10,12,8,'glass');t.r(24,10,18,20,'ink');t.r(25,11,16,19,'wood2');t.r(26,20,14,6,'red');t.r(26,18,6,3,'cream');t.r(54,24,6,5,'grey');t.r(58,19,2,3,'lit2')
+for x in(8,44):t.d.ellipse((x,25,x+11,36),fill=rgb('ink')+(255,));t.d.ellipse((x+3,28,x+8,33),fill=rgb('grey')+(255,))
+t.r(23,30,20,2,'grey2');T['van']=outline(t)
+# the stone house: two storeys of moss, no roof since 1962
+t=A(78,66);stones(t,4,8,70,58,11)
+r=np.random.default_rng(8)
+for x in range(78):
+    q=int(3+4*math.sin(x*.17)+r.integers(0,3));t.d.rectangle((x,0,x,q+6),fill=(0,0,0,0))
+for x,y,w_,h_ in((12,18,10,12),(34,16,10,12),(56,18,10,12),(12,40,10,13)):t.r(x,y,w_,h_,'ink');t.r(x+1,y+1,w_-2,h_-2,'t0')
+t.d.pieslice((33,34,51,54),180,360,fill=rgb('ink')+(255,));t.r(33,44,19,22,'ink')
+for _ in range(170):
+    x=int(r.integers(4,72));y=int(r.integers(6,62));
+    if t.i.getpixel((x,y))[3] and t.i.getpixel((x,y))[:3]!=rgb('ink'):t.r(x,y,int(r.integers(1,5)),1+int(r.integers(0,2)),('moss','t2','t3')[int(r.integers(3))])
+for x in range(54,72,3):t.r(x,56-(x-54)//2,3,10+(x-54)//2,'conc2')
+T['stonehouse']=outline(t)
+t=A(44,24);t.r(2,4,4,20,'conc');t.r(38,4,4,20,'conc');t.r(4,9,36,3,'gold');t.r(4,16,36,2,'gold');t.l(6,17,37,10,'gold');t.r(18,6,9,8,'white');t.r(20,8,5,4,'t2');T['lgate']=outline(t)
+t=A(30,34);t.r(3,10,3,24,'wood');t.r(24,10,3,24,'wood');t.r(4,9,22,16,'path3');t.poly([(0,9),(15,0),(29,9)],'wood2');t.r(6,12,18,1,'ink');t.r(6,15,14,1,'ink');t.r(6,18,17,1,'ink');t.r(6,21,10,1,'ink');T['lboard']=outline(t)
+t=A(9,20);t.r(1,2,7,18,'conc3');t.r(2,0,5,3,'conc3');t.r(1,16,7,4,'conc');T['milep']=outline(t)
+# St Johns Bridge: two green towers with pointed arches
+t=A(46,120);c='t3';c2='t2'
+for x in(4,32):t.r(x,18,10,102,c);t.r(x+7,18,3,102,c2);t.r(x,18,2,102,'t4');t.poly([(x+1,18),(x+9,18),(x+5,0)],c);t.r(x+4,0,2,18,c2)
+for y in(28,62,92):
+    t.r(14,y,18,5,c);t.r(14,y+5,18,2,c2)
+    for k in range(9):t.r(14,y+7+k,max(0,9-k-1),1,c2);t.r(32-max(0,9-k-1),y+7+k,max(0,9-k-1),1,c2)
+t.r(0,82,46,5,'conc');t.r(0,82,46,1,'conc3');t.r(20,6,6,3,'red');T['brtower']=outline(t)
+t=K(58,40,1.5);t.d.ellipse((0,0,57,16),fill=rgb('conc3')+(255,));t.r(0,8,58,24,'white');t.d.ellipse((0,24,57,39),fill=rgb('white')+(255,));t.d.ellipse((2,1,55,14),fill=rgb('snow2')+(255,));t.r(8,14,1,20,'grey')
+for y in range(15,34,3):t.r(6,y,5,1,'grey')
+T['tank']=outline(t)
+for nm,s1,s2 in(('sg_leif','LEIF ERIKSON','DRIVE'),('sg_wild','WILDWOOD','ON FOOT'),('sg_germ','GERMANTOWN','ROAD'),('sg_sky','SKYLINE','BLVD'),('sg_linn','LINNTON','POP. FEW'),('sg_salt','SALTZMAN','TO THE RIVER'),('sg_lane3','FIRELANE 3','TO SKYLINE'),('sg_corn','CORNELL RD','HILLSBORO'),('sg_scap','SCAPPOOSE RD','VERNONIA')):
+    w=max(tw(s1),tw(s2))+8;t=A(w,34);t.r(4,22,3,99,'wood2');t.r(w-7,22,3,99,'wood2');t.r(0,0,w,22,'wood');t.r(1,1,w-2,20,'t1' if nm!='sg_wild' else 'red');tx(t,(w-tw(s1))//2,3,s1,'cream');tx(t,(w-tw(s2))//2,12,s2,'gold');T[nm]=outline(t)
+it('i_racks',40,38,[(0,0,40,38,'wood2'),(2,2,36,34,'ink')]+[(2,8+i*8,36,1,'grey') for i in range(4)]+[(3+k*5,5+i*8,4,3,('gold','tan','cream','orange','path3')[(k+i)%5]) for i in range(4) for k in range(7)])
+def reel(t):
+    t.r(0,0,40,30,'grey2');t.r(1,1,38,28,'slate')
+    for x in(3,22):t.d.ellipse((x,3,x+14,17),fill=rgb('cream')+(255,),outline=rgb('ink')+(255,));t.d.ellipse((x+5,8,x+9,12),fill=rgb('red')+(255,))
+    t.r(8,18,24,2,'wood');t.r(4,22,10,5,'lit2');t.r(9,22,1,4,'red');t.r(20,23,3,3,'red');t.r(26,23,3,3,'t3');t.r(32,23,3,3,'gold')
+it('i_reel',40,30,[reel])
+it('i_slab',44,26,[(0,4,44,10,'conc3'),(0,14,44,3,'conc'),(3,17,6,9,'wood2'),(35,17,6,9,'wood2'),(8,2,10,5,'conc'),(24,0,3,8,'wood3'),(22,0,7,3,'grey2'),(34,5,6,3,'cream')])
+it('i_map',44,32,[(0,0,44,32,'wood'),(2,2,40,28,'path3'),(20,2,4,28,'t3'),(24,2,6,28,'t2'),(32,2,6,28,'wat2'),(22,8,1,18,'red'),(8,12,8,1,'ink'),(6,20,10,1,'ink')])
+it('i_shoes',36,22,[(0,0,36,3,'wood'),(0,10,36,3,'wood'),(0,19,36,3,'wood')]+[(2+i*7,5+(i//5)*9,6,4,('orange','wat2','red','t3','vio')[i%5]) for i in range(5)]+[(2+i*7,14,6,4,('gold','grey','pink','cream','wat3')[i%5]) for i in range(5)])
 # item icons, 12x12
 def ic(n,ps):it('it_'+n,12,12,ps)
 ic('loaf',[(1,4,10,6,'tan'),(2,3,8,2,'gold'),(3,5,1,3,'wood3'),(6,5,1,3,'wood3')]);ic('parcel',[(1,2,10,9,'path2'),(1,2,10,2,'path3'),(5,2,2,9,'red'),(1,6,10,1,'red')]);ic('odd',[(1,2,10,9,'cream'),(5,2,2,9,'wat'),(1,6,10,1,'wat')])

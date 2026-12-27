@@ -36,6 +36,8 @@ why1|It's a good frame. | Somebody hit it once. Somebody fixed it.
 why2|Hands do that. | Mine did it at the river, for years. I'd stand there with a cup, and I couldn't fill it.
 why3|You keep looking at the road like it owes you a face. | It's all right. I look at that river the same way. | We can look at both.
 night1|I sleep with the radio on. | So.
+night1.2|I noticed you never take your coat right off. | It's all right. The hook's there.
+night1.3|Tire'd go flat. I'd notice that. | …I'd notice you, is what I'm saying.
 night2|I heard the radio stop, that night. I thought, I'll see to it in the morning. | I was twelve.
 night3|If you stopped. | I'd notice by about four. You're usually here by four. | *She goes back to the chain. Her ears are red.
 back.before|I saw {k} on the television. | I turned it off. I don't know why I'm telling you.
@@ -78,6 +80,7 @@ early|Oh. | Okay. Wow. Do you want a, I've got a sandwich. That's not an answer.
 early|Oh, hey. Hey. | *He pats your arm four times, and then once more. | I'm really glad you said it. I've got no idea what to say.
 late|That thing you told me, that one time, and I gave you a sandwich. | I've been wanting another go at it.
 before1|Oh, that makes sense! | You've got the walk. There's a walk.
+before1.3|Oh, that's why! | You say "how can I help" like you've, like there's a cord.
 before2|I bet you were really good, though. | I bet you were good at it right up to the day, and nobody saw the day.
 before3|You know I've got forty kids in that shop, and I've missed stuff. I've missed big stuff. | I lie there. I go, that one. That one, on that day. | You can come and lie there too, if you want. It's a big floor.
 home1|That's the best thing I've ever heard. | I want to go there. Can we go there?
@@ -90,6 +93,8 @@ why1|It's got a good heart, that bike. | Can you say that about a bike? I'm sayi
 why2|That's not stupid. | I can't use the band saw if there's anybody behind me. I just can't. I make 'em wave from the door.
 why3|You know what I'd do, if it was a kid of mine? | I'd say, who looked after you? | Did anybody? Okay. Well. Sit there a minute.
 night1|Yeah. I do that. | I count screws.
+night1.2|You're good at it? | I'm awful at it. I've said goodbye at a door for forty minutes.
+night1.3|I'd notice! I'd, there'd be no bell. I listen for the bell. | That's not weird. It's a bit weird.
 night2|See, I'd have done that. | I'd have done exactly that, and made it a funny story by lunch. You didn't make it funny.
 night3|I'd notice! | I'd notice in about an hour, and I'd ring everybody, and I'd ring the bakery, and I'd get in the truck, and I'm scared of the truck.
 back.before|I told the kids about {k}. I didn't say it was you. | They had a lot of questions.
@@ -144,6 +149,8 @@ why1|I love that. | I do. I like a thing that got left behind and got on with it
 why2|I can't do lifts. | It's the doors. I say I like the stairs. I've been saying I like the stairs for nine years.
 why3|Oh, no. No, come here. | Everybody in that story was so frightened, and everybody was so NICE. | That's the worst sort. There's nobody to shout at.
 night1|I sing to it. | The dark. It's got terrible taste.
+night1.2|A ROUTINE? | Right. Well, you can practice it on me, and I'll be terrible, and I'll keep handing you things.
+night1.3|I'd notice. I'd have a loaf left over. | I'd stand there holding it, going, "Well, where are they?"
 night2|You just didn't know which one it was. | You never do. They don't ring any different.
 night3|I'd know by ten to eight. | I put yours aside at half seven, and I look at the door like a dog. | I've not told anyone that. I've told Dell. I've told everyone, actually.
 back.before|I had a dream with {k} in it, and you were in charge. | You were very fair.
@@ -186,6 +193,8 @@ early|*He looks at the trees for some time. | That's big timber. | I'd want to w
 early|I heard you. | I'm slow. Don't take it for no.
 late|What you said, back in the spring of things. | I've walked round it. I think I've got the lean of it now.
 before1|Huh. | I'd have been scared of you.
+before1.1|Huh. | You've got a quiet walk. I'd wondered.
+before1.2|Huh. | I'd have been the one looking out of the window.
 before2|I was good at a thing. Put it down one lunchtime. | Nobody asked me why. I'd have liked it if somebody had asked.
 before3|You see one you missed, you see it every day. | There's a tree up past the switchback like that. I marked it wrong. I go by and say hello. | I'll take you.
 home1|That sounds all right. | Sounds like you'd know where everybody was.
@@ -198,6 +207,8 @@ why1|Fits you better than it did. | You can see where.
 why2|I can't start a saw. | I carry one. I sharpen it. People think I'm patient.
 why3|There's a slope up there took a whole crew's trucks, and nobody hurt. | They still won't park there. Twenty years. | You can go the long way round, and still be going somewhere.
 night1|I go and stand outside. | It's bigger. It helps.
+night1.2|I've seen you check the road before you sit. | You can check it. It'll be there.
+night1.3|I'd see there weren't any tracks. | I look at tracks. It's the first thing I do.
 night2|You can't hear the one that matters. | Not over the rest. That isn't a fault in your ears.
 night3|I know your bell from the footbridge. | I put my tools down for it. | I've been putting them down since about October.
 back.before|There's a stump up there. Looks just like {k}. | I put my hat on it for a while.
@@ -240,6 +251,8 @@ early|Whoa, whoa. Downhill. Low gear. | I heard you, baby. I just want to get us
 early|Well, now. | You don't owe me that on the first cup. But I've got it. It's strapped down.
 late|That load you dropped on me, back when I didn't know your last name. | I've been hauling it round. I've got something to say about it now.
 before1|Ha! I'd have hung up on you, or kissed you. | One or the other.
+before1.1|I knew a girl who worked nights at one. | She could sleep standing up, like a horse, and she'd still say "morning, hon."
+before1.2|Fourth grade. Lord. | I'd rather take a rig down Cabbage Hill in the ice.
 before2|You did your miles. | There's a limit on how many, in my line. They make you write it down. Somebody should've made you write it down.
 before3|I was in Redding, with a load of pipe, when they put my mother in the ground. | I made the delivery on time. | You and me, we were on time for the wrong thing. You can be sorry for it, and still be somebody I'd ride with.
 home1|Oh, I like that. | I'd have stopped there. I'd have got the pie.
@@ -252,6 +265,8 @@ why1|She's a good rig. | A little light in the back.
 why2|I've known men with a million miles who woke up one day and couldn't back out of the drive. | They weren't cowards. They'd just finally looked.
 why3|Come here. | Everybody I ever loved got hurt on a road, and I still love a road. | It never was the road's fault. It isn't yours, either. It was Tuesday, and it was raining, or it wasn't.
 night1|I call in to the late show. | I'm "Rosalind from the coast."
+night1.2|Oh, I had one of those. A routine. Mine had a wave in it. | You ever notice nobody claps?
+night1.3|Leave it on, then. | I've driven toward worse than one little light in a tent, sugar.
 night2|I had a voice on the CB, once, asking who was out there. | I was eating a sandwich. I figured somebody else had it. | I think about that sandwich.
 night3|I'd notice. | I'd be on that radio so fast. "Anybody got eyes on a bicycle with a mailbag." | I'd have eleven trucks out before you'd finished being sad.
 back.before|I heard one on the radio about {k}. | I turned it up for you.
@@ -306,6 +321,8 @@ why1|I like that it's got a before. | I don't trust new ones.
 why2|I couldn't go in the greenhouse. After. | I'd get as far as the handle. Everything in there needed me, and I'd stand there with my hand on the handle.
 why3|They came to find you, to tell you it was all right. | You could let it be all right for one afternoon. | You don't have to keep it. Just see how it does in the light.
 night1|I talk to the beans. | We don't grow beans.
+night1.2|I say goodbye to each bench, when I lock up. | So I'm the other kind. I hope that's not a nuisance.
+night1.3|I can see it from the bridge, your light. I didn't know if I should say. | I look for it.
 night2|I think everybody's got one that they let go past. | I think that's most of what flowers are for.
 night3|I keep the round ones back until you've been. | If you don't come, I'm left with six round ones. | I'd be standing there with them. I'd look so stupid. I'd notice.
 back.before|A lady was telling me about {k}. | I gave her extra. I didn't tell her what for.
@@ -348,6 +365,7 @@ early|Oh, wow. Okay. Hi. | I've only slept four hours, and I want to be good at 
 early|*She puts her sandwich down. She doesn't put her sandwich down. | That's really big. Can I have it for a bit and come back to you?
 late|So you told me that thing, at like the second hello, and I said, "Oh, wow." | "Oh, wow." I've been so embarrassed. Can I go again?
 before1|Oh, you'd have been SO good. | No, wait. You'd have been too good. That's how they get you.
+before1.3|Oh, you'd have been SO good. | I'd have bought it. I'd have bought two. I don't even have a phone plan I understand.
 before2|Nobody tells you it runs out. | They say, "How are you coping?" And you say, "Ha ha!" And they write down that you're coping.
 before3|I passed a bad wafer once, at 5 a.m., because I wanted to go home. | It was probably a toaster. It might not have been a toaster. | I think you can't be awake for everybody. I'm trying to believe that. Will you believe it with me? It'd go faster.
 home1|That's so nice. That's a whole film. | I'd fall asleep in it. That's a compliment.
@@ -360,6 +378,8 @@ why1|It's cute. It's got a face. | Has nobody told you it's got a face?
 why2|Bodies are so rude. | Mine does it in elevators. Going up. I'm fine going down.
 why3|Okay. I don't have a smart thing. | I had one, and it was about statistics, and I'm not going to say it. | I'm just going to sit on this wall next to you. I've got six minutes, and you can have all of them.
 night1|Same! | We should have a club. We'd never meet.
+night1.2|Wait, you're GOOD at them? | I left a party by saying "you too" to a coat stand.
+night1.3|I'd notice. I'm awake. I'm always awake, it's basically my only skill. | You'd be the first thing on the list.
 night2|I've got four hundred unread messages, and every single one of them's in my chest. | So, yeah. No, I get it. I get it so much.
 night3|I'd notice at 6:40. | You go past with the light on, and I go, "There they are," out loud. In front of people. In a clean room. | I've got a suit on, and nobody can see my face, but I say it.
 back.before|There was a thing about {k} in the break room. | I went, "I know somebody," and then I didn't say who. I kept you.
@@ -414,6 +434,8 @@ why1|She's got rhythm. | It's in three, but nobody's perfect.
 why2|I can't go up on the stage in the old hall. I call from the floor. | I tell people it's for the acoustics. | It's where he sat down.
 why3|You've been doing that same eight bars, haven't you. Over and over. | You came in right. You did. It's just that somebody else fell. | I'd like to dance you out of it. It might take a year. I'm free.
 night1|I count ceiling. | It's ticking in seven.
+night1.2|With a routine? Is there a bow? | There should be a bow. I'd still not clap, mind. I'd sit there till you came back on.
+night1.3|I'd be a dancer short. | It throws everything out, that. You'd have eight people turning to an empty bit of floor.
 night2|I once let a phone ring because I was looking for a rhyme for "orange." | There isn't one. I knew there wasn't one.
 night3|If you stopped? The whole left side of the room'd fall over. | I can't do numbers, but I can do who's missing. | It's the only thing I'm actually good at. I'd come to a dead halt, and I'd say, "Where are they?"
 back.before|I've been trying to rhyme {k}. | It's going badly. It's going to be your birthday present.
@@ -456,6 +478,8 @@ early|*She closes the notebook. | I don't think I'm qualified for that yet. | I'
 early|That's not a first-week observation. | I've written down the date. Only the date.
 late|You said something to me before there was any data. | I've had time with it now. May I?
 before1|That's consistent. | With the shoes.
+before1.1|That's consistent. | You move over before people ask you to.
+before1.2|That's consistent. | You count us, when we all walk somewhere. You do it with your thumb.
 before2|It's called observer fatigue. | You stop seeing the common ones. It isn't that you stopped caring for sparrows.
 before3|I had the count, that October. He'd stopped writing. I saw the handwriting change, for three weeks. | I recorded it. | That's all I did. I recorded it, very accurately. So I know the shape of that. You aren't alone in it. There are at least two.
 home1|I grew up under coats. | It was also warm. It also shook.
@@ -468,6 +492,8 @@ why1|It's older than it looks. | It's been well kept.
 why2|There's a bend in the boardwalk that I go around. | The route's four minutes longer. I put the extra time under "weather."
 why3|A bird hit the blind, once. I'd left a window up. | I sat with it. It got its breath, and it went. | It never came back to say that it was all right. Yours did. I'd have given a great deal for that.
 night1|I count breaths. | Someone else's, ideally.
+night1.2|You face the door when you eat. | It isn't a criticism. I've started leaving it open a little.
+night1.3|I write down when you come past. | I should have mentioned that. It's only the time, and whether you rang.
 night2|I didn't answer a message. It said, "Are you up?" | I was up. I thought, it'll keep until the morning count.
 night3|You pass at 7:52. | On Thursdays it's 8:10. There's a hill, or a bun. | I have eleven weeks. If there were a gap, I'd see it. I'd be in it, looking.
 back.before|I saw something that resembled {k}. | It wasn't. But I looked for longer than I usually would.
@@ -510,6 +536,7 @@ early|Ah. | *He takes off his cap. He isn't sure what to do with it. | I'm rathe
 early|My dear. Hm. | I'll put the kettle on. That's not an answer. It's where I go while I look for one.
 late|You were good enough to tell me something once, and I made tea. | I've been composing a reply. It's taken me some weeks. I've had to throw away several.
 before1|Splendid. | I should think you were a great comfort, or a great nuisance. Both have their uses.
+before1.3|Good Lord. On the telephone. | I'd have been on to you for an hour. I'd have told you about my knee.
 before2|They ground you, you know, after so many hours. We used to complain bitterly. | It never occurred to us that it was a kindness.
 before3|I signed off an engine, in '81. It was a cold morning, and I wanted my breakfast. | He got her down. In a field. He sent me a bottle. | I've still got it. I couldn't open it. You and I might open it one evening, I think. It's probably dreadful by now.
 home1|I should have liked that enormously. | We had a clock shop. One learned to breathe quietly.
@@ -522,6 +549,8 @@ why1|She'll see us both out. | They don't build them to be sentimental, and yet.
 why2|I went up again the next day, after the turnips. They make you. | I've never been sure it was good advice. I shook for a month. I shook very politely.
 why3|He came to see that you were all right. | He'd have been lying there thinking of your face, you see. As you've been, of his. | I shouldn't wonder if you've been keeping each other company all this time.
 night1|I do the crossword. | I leave one blank. It's something to get up for.
+night1.2|One does get awfully smooth at a departure. | It's the other thing that wants practice. Coming in, and staying in.
+night1.3|My dear, I've a chair at the window for that very purpose. | I tell people that it's for the aircraft.
 night2|She called me from the other room, once, and I said, "In a minute." | It was only about a bird. | I never saw the bird.
 night3|Good Lord. I've your arrival in the log. | I've had you down every day since you first came. "Carrier. On time." "Carrier. Wet." | If there were ever a blank, I believe I'd have the airfield lights on before I'd found my other shoe.
 back.before|There was a clue, this morning, to do with {k}. | I got it at once. I thought, "I know somebody."
