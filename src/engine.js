@@ -58,7 +58,7 @@ function talkDraw(){const d=dlg,w=W-12,bot=H-SB;let oh=0;const ol=d.ch?d.ch.map(
   if(d.k==='you')cvs(mine(d.e,sp),W/2-PW,ty-PH*s+br*2+2,1,s);
   else{const e=d.ch?((T-d.t0)%5>3.4&&d.e!=='flat'?'away':d.e):d.e,turn=e==='away'||e==='cold';face_(n,e,W/2-f[2],ty-f[3]*s+br*2+(e==='down'?4:0),turn,s,d.k==='say'&&sp,T%3.7<.12)}g.restore()}
  else if(!bed&&!d.with&&d.k==='say'&&F[d.who+'_port']){const f=F[d.who+'_port'];g.save();g.beginPath();g.rect(0,0,W,ty+2);g.clip();box(10,ty-f[3]-2,f[2]+8,f[3]+10,'navy2','slate');face_(d.who,d.e,14,ty-f[3]+2,0,1,sp,T%3.7<.12);g.restore()}
- if(bed)bed(ty);
+ if(bed){bed(ty);rect(0,ty+4,W,H-ty,'#0b1024')}
  const you_=d.k==='you';box(6,ty,w,TH2,you_?'t1':'navy');if((d.k==='say'&&d.who)||you_){text(you_?'You':NAME(d.who),14,ty+7,'gold');let k=d.n,y=ty+20;for(const l of wrap(d.s,w-18)){text(l.slice(0,Math.max(0,k)),14,y);k-=l.length+1;y+=11}}else{let k=d.n??999,y=ty+9;for(const l of wrap(d.s,w-18)){text(l.slice(0,Math.max(0,k)),14,y,'wat3');k-=l.length+1;y+=11}}
  if(!d.ch){if(d.n>=d.s.length&&(T*2|0)%2)rect(W-20,ty+TH2-9,5,3,'gold')}
  else{let y=ty+TH2+3;ol.forEach((l,i)=>{const h=l.length*11+10;if(btn(6,y,w,h,l,{left:1,off:T-d.t0<.2})){const r=d.r;d.ch=null;d.s='';d.n=0;d.k='act';r(i)}y+=h+3});P.tap=null}}

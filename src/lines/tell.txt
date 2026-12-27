@@ -55,10 +55,10 @@ warm|There's no heat in the barn. They're dancing on the spot, and it isn't for 
 dry|There's a tea tray on the piano, catching a drip in B flat.
 mend|There's a string gone on the fiddle. They're playing around the hole.
 ## linh
-food|There's a boiled egg in her pocket. She takes it out, and looks at it, and a duck flies up, and she puts it back.
+food|There's a boiled egg in her pocket. She takes it out, and looks at it, and remembers something she has to write down, and puts it back.
 water|Her lips are cracked. She's got the flask. She's forgotten that it's for her.
 rest|She's written the same number three times.
-warm|She's standing very still. It isn't the usual still. You look at her boots. They're underwater.
+warm|She's standing very still. It isn't the usual still. You look at her boots. There's water coming out of the lace holes.
 dry|She's holding the log inside her coat. The coat's on the log more than it's on her.
 mend|One of the lenses in her binoculars has fogged on the inside. She's just using the other eye.
 ## graham
