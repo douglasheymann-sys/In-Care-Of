@@ -14,7 +14,7 @@ const fonts={};function fontImg(col){if(fonts[col])return fonts[col];const c=doc
  // keep only the letters, so each colour costs little to draw from
  return fonts[col]=c}
 // the few letters the font sheet lacks are a plain letter with a mark over it
-const ACC={233:101,237:105,225:97,241:110};for(const k in ACC)G[k]=G[ACC[k]];
+const ACC={233:101,237:105,225:97,241:110,243:111,324:110};for(const k in ACC)G[k]=G[ACC[k]];
 // quarters and halves, for a road that measures itself
 const FRA={188:['X.....X...','XX...X....','.X..X.....','.X.X..X.X.','...X..X.X.','..X...XXX.','.X......X.'],189:['X.....X...','XX...X....','.X..X.....','.X.X..XX..','...X....X.','..X....X..','.X....XXX.'],190:['XXX...X...','.XX..X....','..X.X.....','XX.X..X.X.','...X..X.X.','..X...XXX.','.X......X.']};for(const k in FRA)G[k]=10;
 const tw=s=>{let a=0;for(const c of s)a+=G[c.codePointAt(0)]||3;return a};
