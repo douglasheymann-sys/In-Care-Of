@@ -40,8 +40,8 @@ for l in lines('summit.txt'):
 J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
 js='const ATLAS='+(s/'atlas.json').read_text()+';const ATLAS_IMG="data:image/png;base64,'+base64.b64encode((s/'atlas.png').read_bytes()).decode()+'";\n'
 for nn,j,p in [('PARTS','parts.json','parts.png'),('FACEP','faces.json','faces.png')]:js+='const '+nn+'='+(s/j).read_text()+';const '+{'PARTS':'PARTS_IMG','FACEP':'FACES_IMG'}[nn]+'="data:image/png;base64,'+base64.b64encode((s/p).read_bytes()).decode()+'";\n'
-js+='const THREADS='+J(TH)+';\nconst NEIGH='+J(TOWN)+';\nconst AROUND='+J(AR)+';\nconst REACT='+J(RE)+';\nconst CARE_RAW='+J(CARE)+';\nconst CARE_RE='+J(CR)+';\nconst CLIMBL='+J(CLB)+';\nconst STYLE='+J(sect('style.txt'))+';\nconst SUMMIT='+J(SUM)+';\nconst TELL='+J(sect('tell.txt'))+';\n'
-for f in ['audio','engine','world','doll','wear','rooms','forest','life','story','people','talk','care','hills','style','bond','game','main']:
+js+='const THREADS='+J(TH)+';\nconst NEIGH='+J(TOWN)+';\nconst AROUND='+J(AR)+';\nconst REACT='+J(RE)+';\nconst CARE_RAW='+J(CARE)+';\nconst CARE_RE='+J(CR)+';\nconst CLIMBL='+J(CLB)+';\nconst STYLE='+J(sect('style.txt'))+';\nconst SUMMIT='+J(SUM)+';\nconst TELL='+J(sect('tell.txt'))+';\nconst COFFEE='+J(sect('coffee.txt'))+';\n'
+for f in ['audio','engine','world','doll','wear','rooms','forest','life','story','people','talk','care','hills','style','brew','hearth','bond','game','main']:
     p=s/(f+'.js')
     if p.exists():js+='// ---- '+f+'\n'+p.read_text()+'\n'
 (d/'index.html').write_text((s/'page.html').read_text().replace('/*CODE*/',js));print(len(js)//1024,'KB',{w:sum(map(len,TH[w])) for w in WHO})

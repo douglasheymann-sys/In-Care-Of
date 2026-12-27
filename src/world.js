@@ -50,6 +50,8 @@ ml([[103,172],[112,170.5],[122,173.5],[131,176],[141,175.5],[147,175.5]],1.5,2,'
 ml([[122,210],[120.5,218],[125,227.5],[132,225.5],[134.5,219]],1.3,3,'under');
 ml([[162,253.6],[168,252],[176,250],[186,247],[188.5,243.5],[185,240],[179.5,237],[180,232.5],[186,230],[190.5,226.5],[188,222],[182,219],[182.5,214.5],[187,212],[192,211]],1.8,3,'ridge');mb(192,210,5,3.6,14);mb(105,169,3.4,2.6,14,.12,[2,3,4]);
 ml([[61,93],[50,95],[38,96]],1.2,2);ml([[84,150],[92,142],[96,132],[104,124]],1.2,2);ml([[70,140],[58,136],[48,128]],1.2,2);mb(48,127,5,4,14);mb(105,122,6,5,14);
+// the camping cabins at Stub Stewart, and the last carrier's cabin
+mb(115,181.5,8.5,6,0,.08,[2]);mb(48,126.5,7.5,5.4,14,.08,[2]);
 // impassable thickets around the overlook and the edges of the map
 mr(124,134,160,151,19);mr(122,151,130.5,170,19);mr(152,151,160,179,19);mr(130,178.8,152,182,19);mr(130,150,152,173,12);
 mr(0,0,TW,2,19);mr(0,TH-3,TW,TH,19);mr(0,0,2,44,19);mr(0,49,2,TH,19);mr(TW-1,0,TW,TH,19);
@@ -99,7 +101,7 @@ add('kiosk',57.2,69.4,{sh:6,id:'board1'});add('fixit',63.2,69.6,{sh:4,id:'fix'})
 add('sg_vern',55.5,92,{sh:4});add('sg_ander',53.5,71.5,{sh:4});add('sg_lake',95,51,{sh:4});add('sg_hawk',75.8,43.4,{sh:4});add('sg_stub',109,181.2,{sh:4});add('sg_hood',106.4,173.4,{sh:4});add('sg_bux',120,204.6,{sh:4});add('sg_banks',131.6,247.6,{sh:4});add('sg_hill',148.6,290.8,{sh:4});add('sg_nobike',144.6,340,{sh:4});add('sg_wet',137,335.6,{sh:4});add('sg_teo',163.6,287,{sh:4});
 add('roztruck',77.5,56.6,{sh:10});add('bench',75.3,53.4,{sh:6});add('bench',141,174.7,{sh:5,id:'overlook'});add('bench',109,75.4,{sh:5});add('bench',35,47.95+1.6,{sh:4});add('bench',160,318.9,{sh:4});add('bench',116,49.6,{sh:5});
 add('firepit',71.5,77,{sh:6,id:'parkfire'});add('log',69.6,77.4,{sh:4});add('log',73.6,77.2,{sh:4});add('log',71.5,79.2,{sh:4});
-add('railcar',98,131,{sh:14,id:'railcar'});add('logs',76.6,110.4);add('stump',83,113.5);add('branch',79,107.5,{s:0,id:'limb'});add('logs',47,125);add('crate',69.4,57.4);add('board',46.9,44.2,{sh:3});add('crate',42,44.1);
+add('railcar',98,131,{sh:14,id:'railcar'});add('logs',76.6,110.4);add('stump',83,113.5);add('branch',79,107.5,{s:0,id:'limb'});add('logs',42.6,127.6);add('crate',69.4,57.4);add('board',46.9,44.2,{sh:3});add('crate',42,44.1);
 add('dahl0',168.5,281.2,{s:0});add('dahl1',171.8,281.2,{s:0});add('dahl2',175,281.2,{s:0});add('dahl1',168.5,283,{s:0});add('dahl2',171.8,283,{s:0});add('dahl0',175,283,{s:0});add('dahl0',168.5,284.8,{s:0});add('dahlx',171.5,284.9,{s:0,id:'dahlx'});
 for(let y=274;y<279;y+=1.1)for(let x=113.5;x<136;x+=3)add('corn',x,y,{s:0});
 for(let i=0;i<26;i++)add('pumpkin',115+hash(i,1)*22,259+hash(i,2)*10.6,{s:0});for(let i=0;i<6;i++)add('bale',159+hash(i,3)*26,262+(i%3)*3,{sh:6});
@@ -114,8 +116,13 @@ for(let i=0;i<90;i++){const x=116+hash(i,31)*60,y=342+hash(i,32)*15,c=cellAt(x*1
 for(const[k,x,y]of[[0,42,44],[1,48,44],[2,53.4,44],[1,59.4,44],[0,31,57],[2,37,57],[1,75,57],[0,131.6,252],[2,139,252],[1,119,305],[0,161.6,305],[2,168,305],[0,136,306],[1,146,306],[2,97.6,44.2],[0,92,44.2],[1,116,331],[2,146,331],[0,159,331],[1,72,30],[0,43,30],[2,57,30]])add('flowers'+k,x,y,{s:0});
 for(const[x,y]of[[34,33.4],[56,33.4],[74,60.6],[36,60.8],[140,297.6],[160,298],[118,297.4]])add('garden',x,y,{s:0});
 for(const[x,y,a,b]of[[42,112,26,14],[124,126,10,8],[80,184,28,12],[56,160,6,6],[112,106,40,18]])solids.push([x*16-a/2,y*16-b,a,b]);
+build('cab',112.6,180.6,{room:'stub1'});build('cab',118.6,182.6,{room:'stub2'});build('cabr',47.6,125.4,{room:'home',id:'home'});
+for(const[x,y]of[[115.6,184],[190,211.4],[38,100],[51.6,128.4],[131.4,223.6],[104.6,56]])add('firepit',x,y,{sh:6});add('log',113.4,184.8,{sh:4});add('log',117.9,185,{sh:4});add('stump',53.8,128.8);
 // things you can pick up. they come back after a night.
 const pick=[];[['berry',86,54],['berry',66,79.6],['berry',118,48.9],['berry',58,98],['berry',76,128],['berry',100,182],['berry',152,214],['berry',112,262],['berry',152,336],['chant',48,130],['chant',52,126.4],['chant',101,121],['chant',108,125.4],['chant',74,17],['chant',131,214],['chant',90,140],['chant',119,176]].forEach(([k,x,y],i)=>pick.push(add(k,x,y,{s:k==='berry'?1:0,sh:5,pick:k,i})));
+// firewood: windfall, a little way off the path. What's lying there depends on what grows there.
+{const drop=(L,n,set,seed,lo=2.4,hi=7)=>{for(let k=0;k<n;k++){const p=L[(hash(k,seed)*L.length)|0],s=hash(k,seed+1)<.5?-1:1,r=lo+hash(k,seed+2)*(hi-lo),x=p[0]+s*r,y=p[1]+(hash(k,seed+3)-.5)*4,c=cellAt(x*16,y*16);if(c!==1&&c!==14&&c!==0||cellAt(x*16-10,y*16)===6||cellAt(x*16+10,y*16)===6)continue;const w=set[(hash(k,seed+4)*set.length)|0];pick.push(add('stk_'+w,x,y,{s:0,pick:'w',wood:w,i:pick.length,big:hash(k,seed+5)<.4?1:0}))}};
+drop(lines.trail,54,['fir','fir','hem','alder','maple'],41);drop(lines.ridge,9,['oak','fir','mad'],47);drop(lines.over,6,['fir','hem'],53);drop(lines.under,6,['alder','maple'],59);drop([[48,127],[44,128],[52,125]],7,['fir','maple','alder'],61,4,9);drop([[115,182],[108,184]],7,['fir','hem','alder'],67,5,10);drop([[62,62],[100,66],[30,60]],5,['alder','maple'],71,2,8);drop([[130,262],[110,284],[145,340]],8,['oak','oak','alder'],73,2,9)}
 // ---- trees: thick in the woods, a few in town, never on a path
 const nearT=(x,y,r,f)=>{for(let j=-r;j<=r;j+=8)for(let i=-r;i<=r;i+=8)if(f(cellAt(x+i,y+j)))return true;return false};
 const bx=objs.filter(o=>o.b||o.w>26&&!o.n.startsWith('sg_'));

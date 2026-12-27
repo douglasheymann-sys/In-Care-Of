@@ -62,7 +62,7 @@ function talkDraw(){const d=dlg,w=W-12,bot=H-SB;let oh=0;const ol=d.ch?d.ch.map(
  else{let y=ty+TH2+3;ol.forEach((l,i)=>{const h=l.length*11+10;if(btn(6,y,w,h,l,{left:1,off:T-d.t0<.2})){const r=d.r;d.ch=null;d.s='';d.n=0;d.k='act';r(i)}y+=h+3});P.tap=null}}
 // small message that does not stop play
 let toasts=[];const toast=(s,ic)=>{if(toasts.some(t=>t.s===s))return;toasts.push({s,ic,t:3.6});Snd.pick()};
-function toastDraw(dt){if(bed||dlg)return;let y=menu?H-SB-92:ST+27;for(const t of toasts.slice(0,3)){t.t-=dt;const l=wrap(t.s,W-60),h=l.length*11+9;box(18,y,W-36,h,'navy',t.ic?'gold':'slate');if(t.ic==='phone')phoneIc(23,y+h/2-7);else if(t.ic==='moon')moonIc(23,y+h/2-6);else if(t.ic)spr(t.ic,23,y+h/2-7);l.forEach((q,i)=>text(q,t.ic?40:26,y+6+i*11));y+=h+3}toasts=toasts.filter(t=>t.t>0)}
+function toastDraw(dt){if(bed||dlg||brew||blaze)return;let y=menu?H-SB-92:ST+27;for(const t of toasts.slice(0,3)){t.t-=dt;const l=wrap(t.s,W-60),h=l.length*11+9;box(18,y,W-36,h,'navy',t.ic?'gold':'slate');if(t.ic==='phone')phoneIc(23,y+h/2-7);else if(t.ic==='moon')moonIc(23,y+h/2-6);else if(t.ic)spr(t.ic,23,y+h/2-7);l.forEach((q,i)=>text(q,t.ic?40:26,y+6+i*11));y+=h+3}toasts=toasts.filter(t=>t.t>0)}
 let fade=1,fadeTo=null;const go=f=>new Promise(r=>{fadeTo=()=>{f&&f();r()}});
 function drawFade(dt){if(fadeTo){fade+=dt*4;if(fade>=1.1){const f=fadeTo;fadeTo=null;fade=1;f()}}else if(fade>0)fade-=dt*3;if(fade>0){g.fillStyle=`rgba(8,10,24,${Math.min(1,Math.ceil(fade*4)/4)})`;g.fillRect(0,0,W,H)}}
 // a tiny beat game, used for pumping a tire and for dancing

@@ -1,0 +1,263 @@
+## marit
+take|Milk, if there's milk. | If there isn't, there isn't.
+see|You brought your own pot. | That's sensible.
+see|Handle's loose on that. | Give it here after.
+see|I'll clear the bench. | *She moves one bolt.
+bloom|It's breathing.
+bloom|Don't rush it. You're rushing it.
+bloom|That's the good bit. That smell.
+drip|I like that sound. It's nearly a drip in the roof, but it's not.
+drip|Even. That's an even bed.
+drip|You're frowning. You frown like that at brakes.
+love|*She holds the cup in both hands and doesn't say anything for a while. | That's the kind that stays put.
+love|That's got a floor to it. | I like a thing with a floor.
+love|Hm. | *She drinks it down to the grounds, and then looks into the cup, as if there might be another one behind it.
+like|That's fine. | I mean it's fine. I'm not being polite.
+like|I'd drink that again.
+no|It smells like a wedding. | *She drinks it anyway, in three swallows, like medicine.
+no|There's a flower in this. | Why is there a flower in this?
+bad|It's thin. | So's most things, on a Monday.
+bad|I've had worse. I made it. I make it every morning.
+sip1|I had a boss who put a bolt in the coffee can. | He said it kept the grounds loose. ? Did it work? > No. | We all had a bolt story, though. That's something.
+sip2|I drink it cold most days. | I put it down, and somebody's chain's off, and it's four o'clock.
+sip2|That's my dad's mug you've got. | It's all right. I gave it to you.
+sip3|He made it in a sock. | My dad. A clean one. He said. ? Was it clean? > I never asked him. | I think about that a lot more than I think about the coffee.
+sip4|There was one winter I'd make a cup so there'd be something warm in the room. | I'd not drink it. | I'd just have it there. ? For company? > I suppose that's what you'd call it. | I called it a cup of coffee.
+sip5|I hear you put the pot down on the step and I'm awake before I know why. | It's a good way to be woken. | I'd fix that handle, but then I'd not hear it rattle.
+mine|*There's a second cup on the bench. It's got milk in it, which is how she has hers, so it's how you have yours. | It's bad. I told you. Drink it hot.
+## dell
+take|Black. | I used to take sugar and then a kid told me sugar was for hummingbirds.
+see|Oh, you've got a little, look at that. It folds.
+see|Don't mind me. I'm only watching. | I'm going to say something about your grip. | No. I'm only watching.
+see|Give me a job. I can hold a cup. I'm good at holding a cup.
+bloom|Look at it! It's got a lid on!
+bloom|That's just like glue. When glue's happy.
+bloom|Is it meant to do that? It's meant to do that.
+drip|I could listen to that all day. I've got a class in ten minutes.
+drip|You know who'd love this? Porter. He'd want to time it.
+drip|That's the smell of my granddad's truck. How's that in there?
+love|Oh, that's a shop on a Saturday. | That's the shop on a Saturday, with the doors open.
+love|*He starts to talk, and stops, and has some more, and starts again. | No. It's gone. I had a whole thing. It's just really good.
+love|That tastes brown. | That's a compliment. That's the highest one I've got.
+like|That's nice, that. | That'd go with a sandwich.
+like|I'd have a second. I'm not hinting. I'm hinting.
+no|It's, wow. It's awake, isn't it? | *One of his eyes has shut by itself.
+no|Is that lemon? | I like lemon. I like it in a different place.
+bad|I'm going to finish it. | I want you to know I'm choosing to.
+bad|It's got a bit of a splinter in it. Not a real one. You know.
+sip1|I made a coffee table once. | Took me nine weeks. | I drink my coffee standing up. ? Where's the table now? > At my sister's. | She puts her feet on it. It's a foot table.
+sip2|The kids made me a mug. It says "Mr. Porter" on it. | That's not my name. That's Porter's name. | He made it for himself and then he gave it to me.
+sip2|You ever notice you can't be mad with a hot cup in your hand? | You'd have to put it down first. And by then you've thought about it.
+sip3|My dad had a thermos he never let anyone drink from. | Turned out it was soup. | Every day, for thirty years, it was just soup. ? Why didn't he say? > I think he thought the kids would laugh. | I'd have asked him for some.
+sip4|After Carrie went I kept making two. | Not on purpose. My arm knew how much to scoop. ? How long did that go on? > Till about the spring. | Then one morning it was one, and I stood there. I'd been waiting for that, and I hated it.
+sip5|I scoop for two again. | My arm's very pleased with itself. | It never said I told you so. It's a good arm.
+mine|*He has made you a cup and drawn a level on the side of it, in pencil. | That's how much I spilled. | I thought you'd want to know.
+## june
+take|However it comes. It's three in the morning somewhere in me. | With cinnamon, if I'm allowed.
+see|Somebody else is making something. I'm going to sit down and watch somebody else make something.
+see|Is this a thing we're doing? Oh, I like this thing.
+see|I've got flour on everything. Don't let me touch the filters.
+bloom|It's proofing! That's proofing!
+bloom|Don't poke it. That's what I tell the new kid.
+bloom|Oh, hello.
+drip|I can't remember the last time I waited for something that wasn't in an oven.
+drip|You've got a bit on your nose. No. Other side. It's nice. Leave it.
+drip|Shh, it's nearly done, it's doing its little song.
+love|*She shuts her eyes and leans on the counter, all the way, like it's a person. | That's the bottom of the pan. That's the good bit, off the bottom of the pan.
+love|I want to put this in a bun. | I'm going to put this in a bun.
+love|Oh, that's not fair. | It's four in the morning in there, and everyone's asleep, and I've got the radio on.
+like|That's lovely. That's a hug from somebody's aunt.
+like|I'd drink that. I'm drinking it. Look at me go.
+no|It's a bit, um. I burned a tray on Tuesday. | It's a bit like Tuesday.
+no|That's smoky! | I spend all day trying to get that taste out of my hair.
+bad|It didn't rise. | It's fine. I love the ones that didn't rise.
+bad|I'm going to dunk something in it. Everything can be saved by dunking.
+sip1|I named the coffee machine. | I name everything. | It's called Steve, and it's no good at its job. ? Would you ever get a new one? > And do what with Steve?
+sip2|You can tell when a person's tired by what they order. | Tired people say please twice.
+sip2|I drink it out of a measuring jug. | So I know I've had half a pint. That's the only reason. It's got a handle.
+sip3|My mom ran on it. | She'd have one going in every room, and forget which room. | I'd go round after her and find them all, half full. ? That's sort of sweet. > It is now. | I was the one who washed them.
+sip4|I was so tired last winter I put salt in it, and drank the whole thing. | I didn't notice. | I noticed when I washed the cup. ? Did you tell anybody? > I'm telling you. | You're the first person who's made me sit down long enough.
+sip5|This is what I wanted. | I didn't know it was this. I thought it'd be bigger. | It's just someone putting a cup down next to me without asking me if I'm busy.
+mine|*She pushes a jug at you. It's coffee. There's a cinnamon stick in it and, for some reason, a bun. | Drink the bit at the top. | The rest of it's an experiment.
+## ansel
+take|Black. Out of the lid.
+see|I've got wood. | *He has. He's had it dry in his jacket since this morning.
+see|Upwind. | You'll thank me.
+see|You carry all that? | Good.
+bloom|Smells like the ground, that. After.
+bloom|Leave it. It knows.
+bloom|There's a jay watching you do this.
+drip|*He's listening to it with his head on one side, the way he does for a thrush.
+drip|No hurry.
+drip|My dad did that. Tapped the pot. Twice.
+love|*He looks at the cup, and then at the trees, as if they'd been talking behind his back. | That's here. That tastes like here.
+love|That'd do you till dark.
+love|*He says nothing, but he sits down. He never sits down.
+like|Good. Hot.
+like|I'd carry that.
+no|There's something in it. | *He looks in the cup for the something.
+no|Tastes like a candle shop. | My aunt had a candle shop.
+bad|It's wet. | That's most of the job.
+bad|Bit of a chew to it. | I don't mind a chew.
+sip1|Deer come up when it's on the boil. | They don't want any. | They want to know who it is.
+sip2|I've drunk coffee with a bear watching. | He was over there. I was here. | We both sort of had things to do. ? Were you scared? > After. | I spilled it all down my leg about an hour later.
+sip3|He'd pour a bit on the ground first. Dad. | For the trail. | I do it. I turn my back when there's someone with me. ? You don't have to turn your back. > *He thinks about it. Then he pours a little on the ground, facing you.
+sip4|His thermos still had some in it. | The day after. | I didn't pour it out. I didn't drink it. It sat there till it was something else. ? What did you do with it? > Took it up to the spot. | Then I said all right, and I came down. That's the only thing I said, the whole week.
+sip5|Two lids now. | I drilled a hole in yours and put a string on it. | Not because you lose things. I just like that it's tied to mine.
+mine|*He hands you the lid of a thermos without looking round. It's exactly as hot as you can stand. | Saw you at the bend. Poured it then.
+## roz
+take|Strong enough to sign its own name. | And I'll hear nothing about it.
+see|Well, look at you with your little stove.
+see|I used to do this on an exhaust manifold. | Don't write that down.
+see|You go ahead. I'll sit here and criticize.
+bloom|Would you look at that. It's got opinions.
+bloom|That's more fuss than Eddie at a wedding.
+bloom|Smells like Tillamook, five a.m.
+drip|I've waited on ferries faster than this.
+drip|All right. That's a nice sound. I'll give it that.
+drip|You're a patient sort of a person. It's very annoying.
+love|Now that's a cup of coffee. | That'd get you to Boise.
+love|*She slaps the tailgate, once, with her whole hand. | That's it. That's the one from the scales. Where have you been keeping that?
+love|Oh, that's mean. | I love it. It's got a tattoo.
+like|I won't throw it at you.
+like|That's perfectly good, and I'll deny I said so.
+no|Honey. That's tea. | Somebody told it it was coffee and nobody had the heart.
+no|It smells like Eddie's mother's bathroom. | The upstairs one. The nice one.
+bad|I've drunk worse out of a boot. | It was my boot. It was a long night.
+bad|You could read a newspaper through that.
+sip1|There was a place in Clatskanie that let you pay in lies. | Best one got a free pie. ? Did you ever win? > Every Friday for eleven years. | I weigh about four pies more than I'm meant to.
+sip2|Everybody on the road's got one song and one cup of coffee they're trying to get back to. | I've got the song.
+sip3|Walt always got me one. | He'd get it before I'd parked. He knew my gears. | I used to come down that hill and change down early, just so he'd have time. ? Did he know you did that? > I found out after. He'd told everyone but me.
+sip4|I don't sleep. I tell people it's the coffee. | It isn't the coffee. | I've got thirty-one years of roads in there, and they all start up when I lie down. ? What do you do? > I drive one. In my head. | I pick a short one. Lately I've been picking the one that goes past your tent.
+sip5|I was fifty-two years old before anybody found out how I take it. | You never asked. You just watched me make a face, and you fixed it. | Get over here.
+mine|*Two cups on the tailgate, and one's already half gone. | You're late. I started. I had some of yours, too, to see if it was all right. | It's all right.
+## teo
+take|A little milk, please. | Or not. I like to see what it does by itself.
+see|May I smell the bag? | *He smells it the way he smells a rose, from underneath.
+see|I'll move the buckets. You'll want the light.
+see|You did that very carefully. | I noticed. I'm sorry. I notice hands.
+bloom|It's opening.
+bloom|They call it that? The bloom? | *He's so pleased he has to look at something else.
+bloom|My mother would've wanted to name that.
+drip|I could work to that. It's about the speed of cutting stems.
+drip|You don't have to fill the quiet. It's already full.
+drip|That's a very small rain.
+love|There's a flower in it. | *He looks at you as though you'd put it there. | You're going to tell me nobody put it there.
+love|That's an orchard in June. | I wasn't ready. I was thinking about invoices.
+love|*He drinks it very slowly, and he keeps turning the cup, so as not to miss a side.
+like|That's kind. That's a kind cup of coffee.
+like|I'd have that on a cold day, with the heater on, and no customers.
+no|That's, um. It's very sure of itself.
+no|I can taste the fire. | I had a greenhouse heater do that once. I lost all the begonias.
+bad|It's all right. Some of them come up bent.
+bad|I like it. | *He doesn't like it. He's got the kindest face in Washington County.
+sip1|You can water ferns with cold coffee. | They don't mind. | They're the only ones who'll drink it when I've forgotten it.
+sip2|A man asked me for flowers that said "I'm sorry, but only a little." | I gave him thistles. ? Did it work? > He came back for roses. | So I think so. I think it started a conversation.
+sip3|She drank it standing in the row. | You'd find the cups, after. Weeks after. Upside down on the canes. | I thought she was being careless, and then I saw she'd put them over the little ones when it was going to freeze.
+sip4|I made her a coffee on the Sunday. | She was asleep. I put it by the bed. I didn't want to wake her. | It was the wrong thing. I should have woken her. ? You weren't to know. > No. | I'm nearly able to hear that now. Say it again some time.
+sip5|I pour yours first. I thought it was manners. | It's not manners. | I like the minute when there's one cup and it's yours.
+mine|*There's a cup in the gap where your bike goes. It has a saucer on top to keep the leaves out. | I wasn't sure when. So I just made it, and then I made it again.
+## priya
+take|A lot. | Is that an amount? I'll take a lot.
+see|You're doing it with a KETTLE. We've a machine at work that does it with a barcode.
+see|Can I touch anything? Tell me what I can touch.
+see|I'm not going to say it's like the clean room. It's so like the clean room.
+bloom|Oh my God, it's alive.
+bloom|What's it doing? Is that gas? Don't tell me. It's magic.
+bloom|I'm going to describe this to forty people.
+drip|I could sleep to this. I won't. I could.
+drip|This is the longest I've stood still since August.
+drip|I'm timing it. I'm sorry. I can't not time it.
+love|It's BLUE. | Can a taste be blue? I'm putting it on the wall.
+love|*She makes a very small noise, and then looks round to see who made it. | That's what somebody being awake on purpose tastes like. That's it. That's the whole thing.
+love|Okay, so I'm going to need to sit on the floor.
+like|Yes. Good. Morning. Good morning.
+like|That's a solid eight. I've a spreadsheet. It's an eight.
+no|It tastes like when you fall off your bike and your mouth's open.
+no|It's very... outside.
+bad|It's a prototype! | I love a prototype.
+bad|The yield's a bit low. That's fine. That's what the second wafer's for.
+sip1|There's a vending machine at work that says "enjoy" after every cup. | Somebody's taped over it. Now it says "joy." ? Was it you? > I couldn't possibly say. | It was me. It took two shifts.
+sip2|I've drunk coffee at every hour there is. | Four in the afternoon's the saddest. | Four in the morning's not sad. It's just honest.
+sip3|I used to ring my mom on her coffee break. It was my midnight. | We'd both drink something and not say much. | She'd go, "Is it dark there?" It was the same time zone. It was just dark for me. ? Do you still ring her? > Sundays. | She tells me what the light's like. I think that's where I got it from.
+sip4|I drove home once and I don't remember it. | Not any of it. I remember the coffee, and then I remember my own ceiling. ? Did you tell anyone? > I bought a bike the next day. | I thought, if I fall asleep on that, at least I'll find out.
+sip5|This is my favorite. Not the coffee. | You're half asleep and I'm half asleep, and it's the same half. | We've never had the same half before.
+mine|*There's a cup with a label on it. The label has the bean, the time, the water temperature, and "for you" underlined twice. | I controlled for everything. | It's a bit weak. I controlled for too much.
+## hollis
+take|Whatever's going, and a bit of a story with it.
+see|There's a rhythm to that. Do it again. The grinding.
+see|Swing your partner, mind the kettle.
+see|I'll keep the beat. You keep the water off your shoes.
+bloom|And, bow to your corner.
+bloom|Look at it take a breath. That's a singer's breath.
+bloom|You're on the one. Don't stop. You're right on the one.
+drip|That's in six. Hear that? One two three four five six.
+drip|I'm going to use that. I'll call it "Waiting on the Pot".
+drip|Two drips behind, that one. That's me at every rehearsal.
+love|*They put the cup down so they've got both hands free. | That's a FIDDLE. That's got a high string on it!
+love|Oh, that's quick on its feet!
+love|That goes up at the end. | It's like a question. I'd say yes to it.
+like|I could dance to that. I could dance to most things.
+like|That's a good solid second verse, that is.
+no|It's a bit of a sit-down, that one. | I mean it's nice. It's a nice sit-down.
+no|Peanuts. | I'm getting a baseball game I left early.
+bad|You came in a bar early. | Happens to everyone. Take it from the top.
+bad|That's a brave cup of coffee.
+sip1|We had an urn for the dances, held ninety cups. | One night the tap stuck, and we all just stood around it with our mouths open. ? Like birds? > Exactly like birds. | Best night we ever had.
+sip2|I called a dance once on no coffee. | I sent eight people out the side door. | They kept going. They did the whole reel in the parking lot.
+sip3|Grandpa had a cup on the piano with a ring under it. | I've sanded that piano. I've oiled it. I won't touch the ring. ? Would he laugh at that? > He'd put a cup on it. | He'd say that's what it's for.
+sip4|People say, you must never be lonely, all those dances. | I drive home with the empty urn in the front seat. | I put the seat belt on it. It beeps if I don't. ? What do you say to it? > "Good crowd tonight." | It is always a good crowd.
+sip5|The urn's in the back seat now. | You've got the front. | It's taken it very well.
+mine|*They've made it in the big urn. Ninety cups. There are two of you. | I only know the one recipe.
+## linh
+take|Weak. | I don't like to miss anything.
+see|Do it slowly. There's a wren on the rail.
+see|*She moves her notebook an inch to make room for a cup. It's a great honor, that inch.
+see|You've warmed the cups first. | *She writes it down.
+bloom|*She breathes in when it does.
+bloom|Like mud when the tide goes. I mean that well.
+bloom|Shh.
+drip|Eleven a minute. It'll be ten soon.
+drip|The coots do that. That sound.
+drip|I could sit here a long time. I'm only saying.
+love|It's quiet. | Most of them shout.
+love|*She doesn't open her eyes for some time. | It's like when they all lift off at once, a long way away.
+love|That's rain on a warm path. | I didn't think anybody could make that.
+like|Yes. Thank you.
+like|I'd bring that to the blind.
+no|It's very sweet. | *She holds it a little further away, like something that might jump.
+no|Somebody's been frying something in here.
+bad|It has silt. | I like silt. In its place.
+bad|I think it needed longer. Most things do.
+sip1|Ducks can sleep with one eye open. | The one on the end does it, for the others. ? Do they take turns? > Yes. | I think that's the nicest thing I know.
+sip2|He'd bring a flask and I'd bring the cups. | So neither of us could go alone. | I thought it was just how we packed.
+sip3|The last page he wrote has a ring on it. From the cup. | It goes right through the teal count. | I left it. It's data. ? What does it tell you? > That he put it down to look at something. | He didn't write what.
+sip4|People brought me food. After. Nobody brought me something to drink. | I was so thirsty. | I couldn't think how to say it. I was thirsty for about a month. ? Are you still? > Not at the moment. | *She holds the cup out for more.
+sip5|I've put a second hook by the window. For your cup. | There are three hooks now. | I didn't move the old one.
+mine|*There are two cups on the sill. One's covered with a page torn out of a field guide. | It's only the page for starlings. I know starlings.
+## graham
+take|I'm a tea man, officially. | Unofficially, white, no sugar, and don't tell the kettle.
+see|Is that thing certified? | *He's already holding the other end.
+see|Run me through your checks, then. Kettle. Water. Nerve.
+see|I'll get the good crate.
+bloom|Good Lord, it's taking off.
+bloom|That's fog. That's fog coming up off the strip.
+bloom|You're doing that rather well, you know.
+drip|Holding pattern. Very sensible.
+drip|Anne did the crossword to that sound.
+drip|I make it nine seconds between those. I'll stop.
+love|Oh, that's bright. | That's the first five minutes above cloud. That's precisely what it is.
+love|*He sits down on the crate, and takes his cap off to it.
+love|Marmalade. | I haven't thought about marmalade in years. What have you done to me?
+like|Very decent. Very decent indeed.
+like|I'd be glad of that at four thousand feet.
+no|I've put out engine fires that tasted like that.
+no|Robust. | That's the word we used for landings.
+bad|Any cup you can walk away from.
+bad|It's a bit short of the runway. You'll have it next time.
+sip1|I once flew a man from Astoria to Boise with a coffee on the dash. | He bet me twenty dollars it wouldn't last. ? Did it? > Not a drop, till I taxied into a drain. | He gave me the twenty anyway.
+sip2|The kettle on the stove's from my first job. | It has a dent. Every kettle ought to have a dent. | It shows it's been listened to.
+sip3|We had a rule, nobody talks till the second cup. | Twenty-six years, and I never found out what she wanted to say in the first one. ? Did you ever ask? > I did. She said, "Shut up, Graham." | I was so happy.
+sip4|I made one for her this morning. By mistake. | First time since the spring. | I'd got the cup down, I was getting the milk, and then I stood there like a man who's walked into the wrong house. ? What did you do with it? > Drank it. | You can't waste it. She'd have been furious.
+sip5|I broke the rule today. I talked right through the first cup. | You were only half awake. You said "go on". | Nobody's ever said go on.
+mine|*He brings it out to you on a clipboard, for want of a tray. | Milk's on the left wing, sugar's on the right. | Mind the clip.
