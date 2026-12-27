@@ -21,13 +21,13 @@ function eastGround(){
  ml([[262,236.6],[254,235.6],[247,234.4]],1.4,2,0,[4]);ml([[214,150],[220,149.4]],1.4,2,0,[4]);ml([[212,99],[218,99]],1.4,2,0,[4]);
  // what grows thick stays shut: the corridor that Leif moves about in, the far south, and the edges
  for(const[a,b]of[[66,115],[130,173],[188,229]])mr(230,a,290,b,19);
- mr(217.4,251,TW,TH,19);mr(200,325,TW,TH,19);mr(200,251,217.4,326,1);mr(199,320,211,322.5,13);mr(212,296,217.4,326,19);
+ westGround();
  mr(0,0,TW,2,19);mr(TW-1,0,TW,TH,19);ml(lines.sky.filter(p=>p[1]>250),3.8,4)}
 function eastPaint(){const side=(L,k,n=[3,1])=>L.forEach((p,i)=>{const q=L[Math.min(L.length-1,i+1)],o=L[Math.max(0,i-1)],d=Math.hypot(q[0]-o[0],q[1]-o[1])||1,ax=(q[0]-o[0])/d,ay=(q[1]-o[1])/d,hz=Math.abs(ax)>.7;dc(p[0]-ay*k,p[1]+ax*k,hz?6:2,hz?2:6,'line')}),mid=(L,g_=8)=>L.forEach((p,i)=>{if(i%g_<g_/2){const q=L[Math.min(L.length-1,i+1)],hz=Math.abs(q[0]-p[0])>Math.abs(q[1]-p[1]);dc(p[0],p[1],hz?6:2,hz?2:6,'line')}});
  for(const n of['scapp','sky','germ','corn']){const L=lines[n];mid(L);side(L,1.55);side(L,-1.55)}
  // US 30: wide bike lanes, because the trucks are wide too
  for(let y=56;y<238;y+=2)dc(300.4,y,2,14,'line');for(let y=36;y<240;y+=.5)for(const x of[298.95,301.95])dc(x,y,1,8,'line');for(let y=44;y<236;y+=13){sym(BIKE,298.2*16,y*16,1);sym(BIKE,302.7*16,(y+5)*16,3)}
- for(let x=303.4;x<326;x+=2)dc(x,68.95,14,2,'line');for(const y of[304.6,305.9])decals.push([y*16,2*16,2,242*16,'grey']);for(const y of[320.6,321.7])decals.push([200*16,y*16,11*16,2,'grey']);
+ for(let x=303.4;x<326;x+=2)dc(x,68.95,14,2,'line');for(const y of[304.6,305.9])decals.push([y*16,2*16,2,242*16,'grey']);for(const y of[320.6,321.7])decals.push([200*16,y*16,11*16,2,'grey']);westPaint();
  greenway(284,36,298,39.4,[[285.4,38.2]]);greenway(284,39.4,287.4,52.4)}
 function eastThings(){
  build('f_ranger',269,236.8,{room:'ranger',id:'ranger'});build('f_gate',277.6,236.8,{room:'gate'});build('home3',285,236.8);build('home6',292,236.8);
@@ -47,4 +47,4 @@ function eastThings(){
  for(let i=0;i<40;i++)add('reed'+i%2,307+hash(i,71)*.9,20+hash(i,72)*220,{s:0});
  [['berry',208,72],['berry',207.6,140],['berry',225,186],['berry',294,130],['berry',295,200],['berry',282,57],['chant',223,154],['chant',216.6,146.6],['chant',228,170],['chant',227.6,106],['chant',222,222],['chant',206,176],['chant',190,120],['chant',176,160]].forEach(([k,x,y])=>pick.push(add(k,x,y,{s:k==='berry'?1:0,sh:5,pick:k,i:pick.length})));
  const drop=(L,n,set,seed,lo=2.2,hi=6)=>{for(let k=0;k<n;k++){const p=L[(hash(k,seed)*L.length)|0],s=hash(k,seed+1)<.5?-1:1,r=lo+hash(k,seed+2)*(hi-lo),x=p[0]+s*r,y=p[1]+(hash(k,seed+3)-.5)*4,c=cellAt(x*16,y*16);if(c!==1&&c!==14&&c!==0)continue;const w=set[(hash(k,seed+4)*set.length)|0];pick.push(add('stk_'+w,x,y,{s:0,pick:'w',wood:w,i:pick.length,big:hash(k,seed+5)<.4?1:0}))}};
- drop(lines.sky.filter(p=>p[1]<244),26,['fir','maple','alder','hem'],81,3.4,7);drop(lines.wild,16,['fir','hem','maple'],83);drop(lines.lane3,4,['fir','alder'],85);drop([[256,122],[264,180],[262,234],[250,58]],10,['fir','maple','alder'],87,3,8);drop(lines.scapp,8,['fir','alder'],89,3.4,7)}
+ drop(lines.sky.filter(p=>p[1]<244),26,['fir','maple','alder','hem'],81,3.4,7);drop(lines.wild,16,['fir','hem','maple'],83);drop(lines.lane3,4,['fir','alder'],85);drop([[256,122],[264,180],[262,234],[250,58]],10,['fir','maple','alder'],87,3,8);drop(lines.scapp,8,['fir','alder'],89,3.4,7);for(const[L,n,set,seed]of westThings())drop(L,n,set,seed,2.4,6)}

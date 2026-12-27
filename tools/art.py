@@ -927,6 +927,190 @@ it('i_reel',40,30,[reel])
 it('i_slab',44,26,[(0,4,44,10,'conc3'),(0,14,44,3,'conc'),(3,17,6,9,'wood2'),(35,17,6,9,'wood2'),(8,2,10,5,'conc'),(24,0,3,8,'wood3'),(22,0,7,3,'grey2'),(34,5,6,3,'cream')])
 it('i_map',44,32,[(0,0,44,32,'wood'),(2,2,40,28,'path3'),(20,2,4,28,'t3'),(24,2,6,28,'t2'),(32,2,6,28,'wat2'),(22,8,1,18,'red'),(8,12,8,1,'ink'),(6,20,10,1,'ink')])
 it('i_shoes',36,22,[(0,0,36,3,'wood'),(0,10,36,3,'wood'),(0,19,36,3,'wood')]+[(2+i*7,5+(i//5)*9,6,4,('orange','wat2','red','t3','vio')[i%5]) for i in range(5)]+[(2+i*7,14,6,4,('gold','grey','pink','cream','wat3')[i%5]) for i in range(5)])
+
+# ---------- West Portland ----------
+def bay(xs,c='white'):
+    """Bay windows on the upper floors of the old houses off 23rd."""
+    def f(t,lit,rh,wh):
+        for x in xs:
+            a=X_(x)
+            for y in(rh+wh-78,):
+                t.r(a-1,y-1,24,34,'ink');t.r(a,y,22,32,c);t.r(a+2,y+5,5,18,'lit' if lit else 'glass');t.r(a+9,y+5,5,18,'lit' if lit else 'glass');t.r(a+16,y+5,4,18,'lit' if lit else 'glass');t.r(a,y,22,3,shade(c,1.1));t.r(a,y+27,22,5,shade(c,.8));t.r(a+20,y,2,32,shade(c,.8))
+    return f
+def cornice(c='cream'):
+    def f(t,lit,rh,wh):
+        t.r(2,rh-1,t.w-4,3,c);t.r(2,rh+2,t.w-4,1,shade(c,.7))
+        for x in range(5,t.w-6,7):t.r(x,rh+2,3,3,c)
+    return f
+bld('w_vict0',56,34,30,'wat3','plum','h',.24,'red','gable',None,None,porch='white',extra=bay((27,)),floors=2)
+bld('w_vict1',54,34,30,'pink','slate2','h',.76,'navy2','gable',None,None,porch='cream',extra=bay((9,),'cream'),floors=2)
+bld('w_apt0',66,34,20,'brick','roof2','b',.5,'t1','flat',None,None,floors=3,extra=cornice())
+bld('w_apt1',60,34,20,'yel','slate2','b',.35,'brick2','flat',None,None,floors=3,extra=cornice('white'))
+bld('w_apt2',58,34,20,'conc3','navy2','b',.6,'gold','flat',None,None,floors=2,extra=cornice('conc'))
+bld('w_b84',54,34,20,'white','t1','h',.3,'orange','flat',('orange','cream'),'NUMBER 84',('t1','cream'),2)
+bld('w_market',72,34,20,'g2','brick2','h',.5,'cream','flat',('t2','cream'),'NOB HILL MARKET',('cream','t1'))
+bld('w_donut',54,34,20,'pink','mag','h',.7,'cream','flat',('white','pink'),'NIGHT DOZEN',('mag','white'))
+bld('w_bind',62,34,20,'brick2','ink','b',.3,'wat2','flat',None,'CASE & SPINE',('path3','brick2'),2,extra=cornice('conc'))
+bld('w_shelf',112,34,20,'conc3','brick2','b',.5,'red','flat',('red','white'),'LONG SHELF BOOKS',('ink','white'),3,extra=cornice('red'))
+bld('w_marq',68,34,20,'ink','slate2','b',.68,'gold','flat',None,'MARQUEE COFFEE',('red','lit2'),2)
+def lantern(t,lit,rh,wh):
+    B=rh+wh;t.r(6,B-60,t.w-12,17,'ink');t.r(7,B-59,t.w-14,15,'cream');q='THE LAMPLIGHTERS';tx(t,(t.w-tw(q))//2,B-55,q,'ink')
+    for x in range(7,t.w-7,4):t.p(x,B-60,'lit2' if lit else 'gold');t.p(x,B-44,'lit2' if lit else 'gold')
+    t.r(6,B-43,t.w-12,2,shade('conc',.6));c=t.w//2
+    t.r(c-9,2,18,B-64,'navy2');t.r(c-7,3,14,B-67,'navy')
+    for k,ch in enumerate('LANTERN'):tx(t,c-2,6+k*9,ch,'lit2' if lit else 'gold')
+    for x in(X_(12),t.w-X_(12)-10):
+        for y in(rh+10,):t.r(x-1,y-1,12,40,'ink');t.d.pieslice((x-1,y-7,x+10,y+5),180,360,fill=rgb('ink')+(255,));t.r(x,y,10,38,'lit' if lit else 'glass');t.r(x+4,y,1,38,'ink')
+bld('w_lantern',104,40,28,'conc3','brick2','b',.5,'red','flat',None,None,extra=lantern,hh=132)
+bld('w_second',66,34,20,'vio','ink','b',.5,'gold','flat',('gold','vio'),'SECOND STORY',('cream','plum'),2)
+bld('w_hotel',72,34,20,'path3','brick2','b',.5,'navy2','flat',('navy2','navy2'),None,('cream','ink'),4,extra=cornice('white'))
+bld('w_tower',62,34,20,'slate','slate2','b',.5,'wat3','flat',None,None,floors=5)
+bld('w_pile',74,36,20,'orange','ink','b',.2,'ink','flat',None,'SMALL WHEELS',('ink','orange'),2)
+bld('w_shed',58,30,24,'t2','roof','v',.4,'cream','gable',None,'ROSES',('cream','mag'),extra=chim(46))
+def wipe(t,x0,x1,y0,y1,wall):
+    w2=shade(wall,.86);t.r(x0,y0,x1-x0,y1-y0,wall)
+    for y in range(y0+(1-(y0-1)%4)%4,y1,4):
+        t.r(x0,y,x1-x0,1,w2)
+        for x in range(x0+(y//4%2)*4,x1,8):t.r(x,y+1,1,3,w2)
+def statn(t,lit,rh,wh):
+    c=t.w//2;B=rh+wh;wipe(t,6,c-12,rh+4,B-4,'brick');wipe(t,c+12,t.w-9,rh+4,B-4,'brick');t.r(c-13,0,26,rh+8,'brick');t.r(c+8,0,5,rh+8,'brick2');t.r(c-15,0,30,3,'conc3')
+    t.d.ellipse((c-9,8,c+9,26),fill=rgb('lit' if lit else 'cream')+(255,),outline=rgb('ink')+(255,));t.l(c,17,c,11,'ink');t.l(c,17,c+5,19,'ink')
+    q='GO BY TRAIN';t.r(c-tw(q)//2-4,30,tw(q)+8,13,'navy2');tx(t,c-tw(q)//2,33,q,'lit' if lit else 'gold')
+    for x in(-52,-34,34-12,52-12):t.r(c+x-1,B-46,14,34,'ink');t.d.pieslice((c+x-1,B-53,c+x+12,B-39),180,360,fill=rgb('ink')+(255,));t.r(c+x,B-45,12,32,'lit' if lit else 'glass')
+bld('w_union',118,40,46,'brick','roof','b',.5,'wood2','gable',None,None,extra=statn,hh=66)
+def pitt(t,lit,rh,wh):
+    B=rh+wh;c=t.w//2;wipe(t,40,c-12,rh+4,B-4,'path3');wipe(t,c+12,t.w-40,rh+4,B-4,'path3');wipe(t,c-12,c+12,rh+4,B-40,'path3')
+    for x in(c-34,c-6,c+22):window(t,x,rh+14,13,18,bool(lit));t.r(x-2,rh+33,17,2,'cream')
+    for x in(c-42,c+30):window(t,x,B-34,13,16,bool(lit))
+    for cx in(20,t.w-21):
+        t.d.pieslice((cx-19,rh-24,cx+19,rh+16),180,360,fill=rgb('brick2')+(255,));t.r(cx-18,rh-4,37,wh+4,'path3');t.r(cx+12,rh-4,7,wh+4,shade('path3',.85))
+        for y in(rh+8,rh+50):
+            for x in(cx-13,cx-3,cx+7):t.r(x-1,y-1,9,20,'ink');t.r(x,y,7,18,'lit' if lit else 'glass')
+        t.r(cx-18,rh+34,37,3,'cream');t.r(cx-18,B-4,37,4,'conc2')
+    c=t.w//2;t.r(c-26,B-46,52,5,'cream')
+    for x in(-24,-12,9,21):t.r(c+x,B-41,4,38,'white')
+bld('w_pitt',146,40,40,'path3','brick2','b',.5,'wood2','gable',None,None,extra=pitt,hh=96)
+def elevs(t,lit,rh,wh):
+    B=rh+wh;t.r(8,B-46,t.w-16,42,'glass' if not lit else 'lit');t.r(8,B-46,t.w-16,3,'wat3')
+    for x in range(12,t.w-12,12):t.r(x,B-46,1,42,'grey')
+    c=t.w//2
+    for x in(c-19,c+3):t.r(x-1,B-41,18,38,'ink');t.r(x,B-40,16,37,'grey');t.r(x+7,B-40,2,37,'grey2');t.r(x,B-40,16,2,'white')
+    q='WASHINGTON PARK';t.r(4,B-61,t.w-8,12,'wat');tx(t,(t.w-tw(q))//2,B-58,q,'white')
+bld('w_elev',76,40,14,'conc3','wat','b',.5,'grey','flat',None,None,extra=elevs,hh=70)
+def dock(hi):
+    def f(t,lit,rh,wh):
+        B=rh+wh;t.r(4,B-60,t.w-8,56,'slate2');t.r(4,B-60,t.w-8,3,'grey');t.r(8,B-54,t.w-16,40,'lit' if lit else 'glass')
+        for x in range(8,t.w-8,14):t.r(x,B-54,2,50,'white')
+        t.r(4,B-14,t.w-8,10,'conc3');q='UPPER DECK' if hi else 'TRAM';t.r(t.w//2-tw(q)//2-4,B-75,tw(q)+8,12,'white');tx(t,t.w//2-tw(q)//2,B-72,q,'wat')
+        c=t.w//2;t.r(c-8,B-38,16,34,'ink');t.r(c-7,B-37,14,33,'wat3');t.r(c,B-37,1,33,'ink')
+        t.r(6,2,t.w-12,5,'white');t.r(10,7,3,10,'grey2');t.r(t.w-14,7,3,10,'grey2')
+    return f
+bld('w_tramlo',84,40,18,'white','slate','v',.5,'wat3','flat',None,None,extra=dock(0),hh=86)
+bld('w_tramhi',92,40,18,'white','slate','v',.5,'wat3','flat',None,None,extra=dock(1),hh=86)
+bld('w_hosp',128,34,20,'snow2','wat','h',.5,'wat2','flat',None,None,floors=4)
+# the cabin: about 7.6 m long and 3.4 high, a polished bubble under a hanger
+t=A(130,104);t.r(62,0,6,46,'grey2');t.r(52,2,26,5,'grey');t.d.ellipse((50,0,58,8),fill=rgb('ink')+(255,));t.d.ellipse((72,0,80,8),fill=rgb('ink')+(255,));t.r(56,38,18,8,'slate2')
+t.d.rounded_rectangle((0,44,129,103),18,fill=rgb('grey')+(255,));t.d.rounded_rectangle((2,45,127,66),14,fill=rgb('white')+(255,));t.r(4,60,122,26,'glass');t.r(4,60,122,2,'navy')
+for x in(32,62,94):t.r(x,58,3,30,'grey')
+for x in range(8,122,17):t.l(x,84,x+9,63,'slate')
+t.r(3,88,124,3,'snow2');t.r(10,96,110,3,'grey2');t.r(50,58,14,40,'grey2');t.r(66,58,14,40,'grey2');t.r(52,60,10,30,'glass');t.r(68,60,10,30,'glass');T['tramcar']=outline(t)
+im=Image.fromarray(T['tramcar']).copy();dd=ImageDraw.Draw(im)
+for a,b in((5,33),(36,50),(53,63),(69,79),(82,94),(98,126)):dd.rectangle((a,62,b,86),fill=rgb('lit')+(255,));dd.rectangle((a,62,b,65),fill=rgb('lit2')+(255,))
+T['tramcar_n']=np.asarray(im)
+t=A(48,170);t.poly([(17,16),(30,16),(38,169),(9,169)],'white');t.poly([(26,16),(30,16),(38,169),(29,169)],'snow2');t.r(2,6,44,7,'grey');t.r(2,6,44,2,'white');t.r(20,0,8,16,'white');t.r(5,166,38,4,'conc');T['ttower']=outline(t)
+# the hill over the tunnel mouth, one for each side
+def portal(fl):
+    t=A(96,92);r=np.random.default_rng(12)
+    pts=[(0,91),(0,40),(14,22),(38,8),(66,4),(95,2),(95,91)];t.poly(pts,'t1');t.poly([(0,52),(16,30),(40,18),(70,13),(95,11),(95,20),(60,22),(30,32),(0,60)],'t2')
+    for _ in range(90):
+        x,y=int(r.integers(8,94)),int(r.integers(14,60))
+        if t.i.getpixel((x,y))[3]:t.r(x,y,3,2,('t2','t3','moss')[int(r.integers(3))])
+    t.r(0,26,26,66,'conc3');t.r(0,26,26,3,'white');t.r(22,29,4,63,'conc');t.r(0,32,18,60,'ink');t.r(0,32,18,3,'conc2')
+    for y in range(40,90,12):t.p(16,y,'lit');t.p(17,y,'gold')
+    q='1998';t.r(26,60,3,30,'conc2');a=outline(t);return a[:,::-1] if fl else a
+T['portal_e']=portal(1);T['portal_w']=portal(0)
+# lift bridge: one leaf up
+t=A(62,130);t.r(8,46,46,84,'conc3');t.r(42,46,12,84,'conc');t.r(4,42,54,6,'cream');t.r(4,48,54,2,'conc2');t.poly([(8,42),(54,42),(46,22),(16,22)],'brick2');t.r(16,22,30,2,'brick');t.r(29,6,4,17,'grey2');t.r(26,4,10,4,'red')
+for x in(14,28):t.r(x-1,58,11,20,'ink');t.r(x,59,9,18,'glass')
+t.r(18,92,16,38,'ink');t.r(19,93,14,37,'wood2');T['burnt']=outline(t)
+t=A(60,132);t.poly([(4,131),(0,122),(36,0),(59,6),(28,131)],'t2');t.poly([(8,124),(38,8),(54,12),(24,126)],'asp2')
+for k in range(9):
+    y=16+k*13;x=37-k*3.3;t.l(x,y,x+15,y+4,'line',1)
+T['leaf']=outline(t)
+# Benson bubbler, four bowls
+t=A(24,20);t.r(10,8,4,12,'wood2');t.r(7,18,10,2,'wood2')
+for x,y in((1,4),(17,4),(5,7),(13,7)):t.d.ellipse((x,y,x+6,y+3),fill=rgb('path')+(255,));t.r(x+2,y+3,2,3,'wood2');t.p(x+3,y-1,'wat3');t.p(x+3,y-2,'white')
+T['bubbler']=outline(t)
+t=A(15,26);t.r(6,12,3,14,'wood2');t.r(0,2,15,12,'white');t.r(1,3,13,10,'path3')
+for y in(5,7,9,11):t.r(3,y,(9,7,8,5)[(y-5)//2],1,'ink')
+t.r(0,0,15,2,'t2');T['poem']=outline(t)
+t=A(18,30);t.r(8,16,3,14,'wood2');t.r(1,5,16,12,'red');t.poly([(0,5),(17,5),(9,0)],'wood2');t.r(3,7,12,8,'lit2')
+for i,c in enumerate(('wat2','t3','gold','plum','cream','brick')):t.r(3+i*2,8+(i%2),2,7-(i%2),c)
+T['llib']=outline(t)
+# the elk on his fountain: 2.7 m of bronze on 1.8 m of stone
+el=T['elk0'] if 'elk0' in T else None
+t=A(70,92);t.d.ellipse((2,70,67,91),fill=rgb('conc2')+(255,));t.d.ellipse((4,70,65,87),fill=rgb('wat2')+(255,));t.r(20,46,30,34,'conc3');t.r(44,46,6,34,'conc');t.r(17,44,36,4,'conc3');t.r(24,54,18,8,'conc2')
+_e=np.asarray(T['elk0']).copy();_m=_e[...,3]>0;_l=_e[...,:3].astype(float)@np.array([.3,.59,.11])/255
+_c1,_c2=np.array(rgb('t0')),np.array(rgb('g3'))
+_e[_m,:3]=(_c1+(_c2-_c1)*_l[_m][:,None]).astype(np.uint8);_i=Image.fromarray(_e);t.i.alpha_composite(_i.crop((0,0,min(70,_i.width),_i.height)),(max(0,(70-_i.width)//2),max(0,48-_i.height)));T['elkst']=outline(t)
+t=A(56,46)
+for i in range(17):
+    x=6+(i*13)%40;y=40-(i//4)*9-(i%3);c=('red','gold','wat2','t3','mag','orange','vio')[i%7]
+    t.d.ellipse((x-4,y-4,x+3,y+3),outline=rgb('ink')+(255,));t.d.ellipse((x+4,y-3,x+11,y+4),outline=rgb('ink')+(255,));t.l(x,y,x+7,y,c,2);t.l(x+1,y-5,x+3,y,c)
+t.r(26,0,4,45,'grey');t.r(22,43,12,3,'conc');t.r(24,0,8,3,'gold');T['pyle']=outline(t)
+for q,(c1,c2,s) in enumerate((('red','cream','NOODLE'),('t2','gold','TAMALE'),('wat2','white','PIEROGI'),('gold','red','CURRY'))):
+    t=A(50,52);t.r(1,10,48,36,c1);t.r(1,10,48,3,shade(c1,1.2));t.r(1,40,48,6,shade(c1,.75));t.r(6,19,30,14,'ink');t.r(7,20,28,12,'lit');t.r(7,20,28,2,'lit2');t.r(5,33,32,3,'wood3')
+    for x in range(3,40):t.r(x,14,1,5,(c2 if (x//5)%2 else 'white'))
+    t.r(39,19,8,24,'ink');t.r(40,20,6,23,shade(c1,.85));t.r(4,0,tw(s)+6,10,'ink');tx(t,7,2,s,'lit2')
+    for x in(9,33):t.d.ellipse((x,41,x+9,50),fill=rgb('ink')+(255,));t.d.ellipse((x+3,44,x+6,47),fill=rgb('grey')+(255,))
+    T[f'cart{q}']=outline(t)
+for q,cs in enumerate((('red','mag'),('pink','white'),('gold','orange'),('wood3','t2'))):
+    t=A(46,20);r=np.random.default_rng(30+q);t.r(0,15,46,5,'wood2')
+    for i in range(7):
+        x=3+i*6
+        for k in range(4):t.l(x+1,17,x+int(r.integers(-4,6)),int(r.integers(4,9)),'t1' if q<3 else 'wood')
+        for k in range(5 if q<3 else 0):
+            a,b=x+int(r.integers(-3,4)),int(r.integers(2,12));t.r(a,b,3,3,cs[k%2]);t.p(a,b,shade(cs[k%2],1.25));t.p(a+1,b+3,'t3')
+    T[f'rose{q}']=outline(t)
+t=A(7,12);t.r(3,5,1,7,'grey');t.r(0,0,7,5,'white');t.r(1,2,5,1,'ink');T['tagp']=outline(t)
+# Keller-style fountain: concrete steps you can walk out on, and a lot of water
+t=A(142,84);t.r(0,0,142,84,'conc')
+for x,y,w_,h_ in((0,0,46,30),(46,0,40,20),(86,0,56,36),(8,30,30,16),(100,36,34,14)):
+    t.r(x,y,w_,h_,'conc3');t.r(x,y+h_-7,w_,7,'conc2')
+t.r(0,58,142,26,'wat');t.r(0,58,142,2,'wat3')
+for x0,x1,y0 in((10,40,24),(48,84,14),(92,128,30)):
+    for x in range(x0,x1):t.r(x,y0+(x%3),1,60-y0,('wat3','white','wat3','snow2')[(x*7)%4])
+    t.r(x0-2,56,x1-x0+4,5,'white')
+for x,y in((14,68),(48,72),(84,66),(112,71)):t.r(x,y,16,6,'conc3');t.r(x,y+5,16,2,'conc2')
+T['keller']=outline(t)
+t=A(12,8);t.r(1,3,10,5,'conc2');t.r(2,2,8,4,'t2');t.r(4,0,2,3,'t3');t.p(8,1,'red');t.p(8,2,'white');T['tinypark']=outline(t)
+t=A(15,38);t.r(5,16,6,20,'wood2');t.r(4,14,8,14,'path');t.r(5,9,6,6,'path');t.r(4,34,9,4,'conc');t.l(12,18,12,5,'wood2');t.d.pieslice((0,0,14,12),180,360,fill=rgb('path')+(255,));t.r(4,8,8,2,'wood2');T['umbman']=outline(t)
+t=A(112,66)
+deer=[(16,30),(24,22),(38,19),(54,21),(64,17),(70,9),(74,4),(81,5),(88,9),(86,12),(79,12),(77,18),(75,26),(82,31),(92,33),(97,30),(98,33),(92,37),(80,36),(68,34),(54,34),(42,33),(33,37),(22,43),(10,45),(9,42),(18,38),(24,32),(16,30)]
+for (a,b),(c,d) in zip(deer,deer[1:]):t.l(a,b,c,d,'white')
+for q in(((76,4),(74,0)),((74,2),(70,1)),((79,4),(80,0)),((80,2),(84,1))):t.l(*q[0],*q[1],'white')
+t.r(88,8,3,3,'red');q='PORTLAND';t.r(56-tw(q)//2-5,50,tw(q)+10,13,'ink');tx(t,56-tw(q)//2,53,q,'gold')
+for x in(30,56,82):t.r(x,40,1,10,'grey2')
+T['stagsign']=t
+for q in('','_n'):
+    b=Image.fromarray(T['w_apt1'+q]);o=Image.new('RGBA',(max(b.width,112),b.height+62),(0,0,0,0));o.alpha_composite(b,((o.width-b.width)//2,62));o.alpha_composite(t.i,((o.width-112)//2,0));T['w_stag'+q]=np.asarray(o)
+_o=(max(b.width,112)-b.width)//2;META['d']['w_stag']=META['d']['w_apt1']+_o;META['w']['w_stag']=[[a+_o,c+62] for a,c in META['w']['w_apt1']]
+for nm,s1,s2 in(('sg_burn','BURNSIDE','TO THE RIVER'),('sg_rose','ROSE GARDEN','KEEP TO PATHS'),('sg_pitt','THE MANSION','ALL WELCOME'),('sg_deep','WASHINGTON PK','260 FT DOWN'),('sg_tram','AERIAL TRAM','EVERY 6 MIN'),('sg_pearl','THE PEARL','WALK BIKES'),('sg_naito','WATERFRONT','PATH'),('sg_wild2','WILDWOOD','CARRIES ON'),('sg_24','NW 23RD','SLOW STREET')):
+    w=max(tw(s1),tw(s2))+8;t=A(w,34);t.r(4,22,3,99,'grey2');t.r(w-7,22,3,99,'grey2');t.r(0,0,w,22,'white');t.r(1,1,w-2,20,'wat' if nm not in('sg_wild2','sg_rose') else 't1');tx(t,(w-tw(s1))//2,3,s1,'white');tx(t,(w-tw(s2))//2,12,s2,'gold');T[nm]=outline(t)
+# indoors
+it('i_press',34,38,[(2,34,30,4,'ink'),(4,6,4,30,'slate2'),(26,6,4,30,'slate2'),(2,3,30,6,'slate'),(15,0,4,18,'grey'),(5,1,24,3,'red'),(7,17,20,4,'slate'),(8,21,18,10,'path3'),(8,23,18,1,'brick2'),(8,27,18,1,'wat'),(7,31,20,4,'slate2')])
+it('i_frame',34,30,[(0,14,34,4,'wood3'),(0,18,34,2,'wood'),(2,20,3,10,'wood2'),(29,20,3,10,'wood2'),(3,0,3,14,'wood'),(28,0,3,14,'wood'),(3,1,28,3,'wood3'),(10,4,1,11,'cream'),(15,4,1,11,'cream'),(20,4,1,11,'cream'),(8,10,16,5,'path3'),(8,12,16,1,'path2')])
+it('i_spools',28,30,[(0,0,28,30,'wood'),(1,1,26,28,'wood2')]+[(3+k*6,3+j*9,4,6,('cream','red','wat2','gold','t3','plum','tan','slate')[(k+j*3)%8]) for k in range(4) for j in range(3)])
+it('i_board',46,28,[(0,8,46,8,'slate2'),(1,8,44,1,'grey'),(2,0,14,8,'ink'),(3,1,12,6,'wat3'),(18,1,14,7,'ink'),(19,2,12,5,'t3')]+[(3+k*4,11,2,3,('red','lit2','wat3','gold')[k%4]) for k in range(11)]+[(3,16,3,12,'ink'),(40,16,3,12,'ink')])
+it('i_ghost',12,54,[(5,10,2,40,'grey2'),(1,50,10,3,'ink'),(3,2,6,8,'lit2'),(4,1,4,2,'white'),(2,9,8,2,'grey')])
+it('i_seats',46,22,[(k*15,4,13,12,'red') for k in range(3)]+[(k*15,4,13,3,'mag') for k in range(3)]+[(k*15,14,13,5,'brick2') for k in range(3)]+[(k*15+2,19,2,3,'ink') for k in range(3)])
+it('i_minis',56,30,[(0,26,56,4,'wood2')]+[p for k,c in enumerate(('red','gold','wat2','t3')) for p in((3+k*13,18,2,8,'ink'),(11+k*13,18,2,8,'ink'),(3+k*13,15,10,3,c),(10+k*13,9,2,7,'grey'),(4+k*13,12,5,2,'ink'))])
+it('i_core',66,40,[(0,0,66,40,'conc2')]+[(3+k*6,3,5,34,('path2','brick2','slate','ink','path','slate2','rust','grey2','wood','slate')[k%10]) for k in range(10)]+[(33,8,5,2,'cream')])
+it('i_trainwin',84,46,[(0,0,84,46,'white'),(0,30,84,7,'wat'),(0,28,84,2,'orange'),(3,6,78,18,'lit'),(3,6,78,2,'lit2'),(33,3,20,43,'ink'),(34,4,8,41,'snow2'),(44,4,8,41,'snow2'),(35,6,6,24,'lit'),(45,6,6,24,'lit')])
+it('i_sheave',52,52,[lambda t:(t.d.ellipse((0,0,51,51),fill=rgb('gold')+(255,),outline=rgb('ink')+(255,)),t.d.ellipse((7,7,44,44),fill=rgb('slate2')+(255,),outline=rgb('ink')+(255,)),[t.l(26,26,26+int(20*math.cos(a)),26+int(20*math.sin(a)),'gold',3) for a in(0,1.05,2.1,3.14,4.19,5.24)],t.d.ellipse((20,20,32,32),fill=rgb('ink')+(255,)))])
+it('i_conrol',44,30,[(0,10,44,20,'grey'),(0,10,44,2,'white'),(3,2,16,10,'ink'),(4,3,14,8,'t2'),(22,2,16,10,'ink'),(23,3,14,8,'wat2'),(5,15,4,4,'red'),(12,15,4,4,'t3'),(19,15,4,4,'gold'),(28,14,3,9,'ink'),(27,13,5,3,'red')])
+it('i_pots',40,30,[(0,12,40,3,'wood3'),(0,26,40,3,'wood3'),(1,15,2,15,'wood2'),(37,15,2,15,'wood2')]+[(3+k*9,5,6,7,'rust') for k in range(4)]+[(4+k*9,0,4,5,('t3','t2','t4','t3')[k]) for k in range(4)]+[(5+k*11,18,7,8,'rust') for k in range(3)])
+it('i_donuts',36,28,[(0,14,36,14,'pink'),(0,14,36,2,'white'),(1,2,34,12,'glass')]+[(3+k*8,5,6,4,('mag','path','cream','wood2')[k]) for k in range(4)]+[(3+k*8,10,6,3,('gold','mag','wood2','pink')[k]) for k in range(4)])
 # item icons, 12x12
 def ic(n,ps):it('it_'+n,12,12,ps)
 ic('loaf',[(1,4,10,6,'tan'),(2,3,8,2,'gold'),(3,5,1,3,'wood3'),(6,5,1,3,'wood3')]);ic('parcel',[(1,2,10,9,'path2'),(1,2,10,2,'path3'),(5,2,2,9,'red'),(1,6,10,1,'red')]);ic('odd',[(1,2,10,9,'cream'),(5,2,2,9,'wat'),(1,6,10,1,'wat')])
