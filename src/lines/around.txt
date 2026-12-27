@@ -1,0 +1,64 @@
+rain|You’re soaked. You know that. You don’t need me to tell you that.
+rain|This isn’t rain. This is just the air being honest.
+rain|I’ve got a spare bag. For your head. No? Suit yourself.
+rain|Take the lane by the houses. The big road’s all puddles and opinions.
+rain|If you’re wet through already, you may as well enjoy it.
+rain|My gutters are singing. Come and stand under the porch a minute if you want.
+fog|I can hear you before I can see you. It’s nice. It’s like getting a letter.
+fog|Have you got a light on that thing? I nearly said good morning to a mailbox.
+fog|I walked right past my own house. I’ve lived there thirty years.
+fog|There’s a shape standing by the bridge. It’s been there an hour. It’s probably a post.
+clear|Would you look at that sky. I’m not even going to complain.
+clear|The mountain’s out. You can see it from up on the bench. Go on, it won’t wait.
+clear|I hung the wash out. I feel reckless.
+night|You’re out late. Or is this early?
+night|I’m only out to look at the stars. And to get away from my brother-in-law.
+night|Get some lights on that bike, will you? I’d like to see you again.
+night|Every window’s a little television, this time of night. I try not to watch.
+night|There’s an owl in that fir. She’s been asking the same thing for an hour.
+morn|Morning! I’ve had two coffees. I’m a delight.
+morn|You smell that? That’s bread. That’s the best alarm clock there is.
+morn|I like it before everybody starts. It’s like the town’s still in its pajamas.
+eve|It goes gold about now. I come out for it. I say I’m getting the mail.
+eve|Supper’s on. I can smell mine from here, and I don’t like what it’s saying.
+tired|You look dead on your feet. There’s a bench right there. It’s free.
+tired|Have you slept? In a bed? I’m asking as somebody who’s just met you.
+hungry|I can hear your stomach from here. There’s bread on Bridge Street and tacos on Main.
+hungry|Eat something. You’ve got the look my cousin gets before he starts an argument.
+thirsty|There’s a tap over by the park. You’ve gone a funny color.
+hurt|You’re the one the car hit. I heard it from the porch. You look better than it sounded.
+hurt|Mind that arm. My nephew had one like that. He uses it to predict rain now.
+hurt|Should you be riding? I’m not your mother. Should you, though?
+kiss|You and {A}, hm? About time somebody was happy.
+kiss|I hear {A}’s been whistling. {A} doesn’t whistle.
+stood|{A}’s a friend of mine. I’m just letting you know that.
+stood|You left somebody sitting. It’s a small place. We’ve all got chairs.
+kind|I heard what you did for {A}. People noticed.
+kind|My sister says you’re the one who helped {A}. She’s baking at you. Look out.
+crash|Is it true you flew? Somebody said you flew.
+drop|You’re the one who slept by the road. Next time, ours is the yellow door.
+wood|You went in the trees at night? My mother used to put salt on the sill.
+mend|I heard you went back and said sorry. That’s harder than riding up a hill.
+end|{A}’s all right, you know. Quiet. But all right.
+bike|That’s a loaded bike. You look like you’re leaving and arriving.
+bike|Where’d you get that bell? It’s got a better voice than our choir.
+bike|Do you know your chain’s singing? It’s flat, too.
+carrier|Are you the one who brings things? Did you bring me anything? No. All right.
+carrier|The last one used to stop right there, where you are. Same foot down.
+carrier|You brought my neighbor’s teeth last week. He’s been smiling at everybody.
+carrier|People open the door faster since you started. I don’t know if you’ve noticed that.
+tent|You’re the one in the tent. We can see your light from the kitchen. It’s company.
+tent|Doesn’t the damp get in? It does. I can see that it does.
+lane|They painted those bike lanes and now I walk down them, feeling important.
+lane|I drove behind you Tuesday. Nice and slow. I’d never seen that barn before.
+lane|Nobody cuts down our street now they’ve put the planters in. I’ve met my neighbors. Mixed results.
+any|I’ve forgotten what I came out for. I’ll just walk till I remember.
+any|If anybody asks, you haven’t seen me. It’s a surprise party. It’s mine.
+any|Does this look like a two to you, or a seven? It’s my own handwriting.
+any|You’ve got one of those faces. I keep thinking you’re about to tell me something.
+any|I’m walking off a pie.
+any|I told my wife I’d be ten minutes. In 1988.
+any|Hold this a second. …No, I don’t want it back. I just wanted my hands free.
+any|I’m not lost. I’m between places I know.
+any|Someone’s left a kettle on that wall. Full. Hot. Nobody about.
+any|My knees say Thursday. I don’t know what about Thursday.

@@ -1,0 +1,140 @@
+## marit
+start|Small gear. | Don't show off for the first bit. There isn't anybody here.
+up|Your chain's dry.
+up|I came up here to test a hub. | That's what I said.
+up|Breathe out. The in looks after itself.
+up|Loose stone, on the left.
+up|I can hear your knees.
+steep|This is the bit.
+crack|*She's stopped talking. She'd stopped a while ago. You'd thought that was just her. | …Go on. I'll come.
+wait|You didn't have to wait. | …Hm.
+drop|*She comes over the top with her jaw set. | Nice bike. Goes on its own, does it?
+near|I like this. | Side by side. You can't see my face, and I can't see yours, and we're both here.
+top|*She turns her bike over and spins the wheel. It isn't broken. It's something to look at. | You can see the creek from here. | It looks like it's never done anything to anyone.
+ask|Do you come up to look at it? > Every year. The same week. I stand here and I tell it I'm still cross.|Stand next to her > *After a while, she leans. It's a quarter of an inch. You feel all of it.|We're above it, up here. > …That's why I like it. | I'd never said why.
+## dell
+start|I've got snacks! | I've got a lot of snacks. I might've brought too many snacks.
+up|So my uncle. Has this goat. | Hang on. | I'll tell you. At the. Top.
+up|Is that. The top? | That's not the top.
+up|I'm good! | I'm good. | I'm. Good.
+up|Look at that. Madrone. | I'm not stopping. | I'm just. Looking at it slowly.
+up|You're not even. Breathing. | That's. Rude.
+steep|Who. Put this. HERE.
+crack|*He's off, and he's leaning on the bars, and he's laughing, and then he isn't quite laughing. | I'm okay. I just hate being the slow one.
+wait|You waited. | You can go on, I don't. | …No, that's nice. Hey. That's really nice.
+drop|There you are! | Yeah, no, I was just. I was taking my time. | *He looks at the snacks. He's got two of everything.
+near|I've not told you the goat thing! | …I've forgotten the goat thing. | I don't mind. I'm just happy.
+top|*He lies down flat in the road, with his arms out. He's steaming. | I used to do this with my dad. In the truck. He'd say, "One day you'll do it on your own legs." | I'm forty-one. | He'd have been so annoying about it.
+ask|What would he have said? > "Took you long enough." | *He says it in the voice. He's smiling so hard it's coming out of his eyes.|Lie down next to him > *You look at the same sky for a bit. Your hands are about an inch apart, and then they're not.|You did it, though. > I did. | I did, didn't I? | I didn't even make a joke for the last bit.
+## june
+start|Race you! | *She's gone.
+up|I started. Too fast!
+up|I've got a cramp in my. | I don't know what that is. I'll look it up.
+up|This is just like kneading! | It's NOTHING like kneading!
+up|Sing something! | No, don't. I can't sing AND breathe. Who can?
+up|I can smell bread. | It's me. | I'm the bread.
+steep|I hate it! I hate it, I love it, I hate it!
+crack|*She's stopped dead. She's looking at the road as if it's said something to her. | I always do this. I go at everything like it's a fire.
+wait|Oh, you're HERE. | I thought you'd be up there looking pretty.
+drop|Well! You've got long legs. | *She's bright about it. She's a bit too bright.
+near|I've never gone this slow at anything. | There's all this STUFF. Look! There's a slug!
+top|*She's got a paper bag. There's one bun in it. It's completely flat. | I sat on it. | It's still good. That's the thing about a bun, you can sit on it.
+ask|You pace yourself fine. > I DON'T. | I did, though. The last bit. I did it at your speed. It turns out there's a whole other speed.|Split the flat bun > *She gives you the bigger half, and then she looks at you eating it for longer than a person needs to look at that.|Next time, I'll go first. > Then I'll just be looking at your back! | …Oh, no, that's fine. Do that.
+## ansel
+start|It's a good one. | It takes its time.
+up|Trillium, there. In the spring.
+up|That one came down in ’62. | It's still going. Look, it's got children.
+up|*He whistles two notes. Something in the trees whistles them back.
+up|You're riding it well. | You're not fighting it.
+up|I cleared that bend. | It wasn't on the list. I just wanted to see round it.
+steep|Look at your front wheel. | Just that. There isn't any hill. There's just that bit.
+crack|*He's got off to look at a fern. He looks at it for a long time. His shoulders are going up and down. | …It's a good fern.
+wait|You waited for me. | People don't, generally. They think I've stopped to do something.
+drop|*He comes up out of the trees, and nods to you. | I'd have shown you the owl tree. It's all right.
+near|*You ride for a while with the same leg going down at the same time. Neither of you mentions it.
+top|*He's got his hand on the trunk of the last big fir. He does it as you'd touch a doorframe in your own house. | My mom brought me up here. | She'd say, "Now shout." I never would. She'd do it. You could hear it come back from three places.
+ask|Shout > *It comes back from three places. He's looking at you like you've handed him something. | …That's right. That's what it sounded like.|What did she shout? > Just "Hello." | She said you never know who's in.|Wait with him > *He takes a breath, quite a big one. He doesn't shout it. He says it. "Hello." You hear it, though. You're standing right there.
+## roz
+start|Honey, I've got one good hip and a bad attitude. | Let's go.
+up|In a truck, this is where you'd lose your coffee.
+up|I'm in my granny gear. | I've earned it.
+up|Don't you look at me like that. | I've been passed by a logging truck in reverse.
+up|There's a fella used to sell peaches on this corner. | I'd stop for the peaches. | It wasn't for the peaches.
+up|Keep talking. | I'll grunt.
+steep|Oh, you son of a. | *The next word's lost, and it's just as well.
+crack|*She's got both feet down. She's got her hand pressed into her side. | Nope. I'm just admiring it. Give me a minute to admire it.
+wait|Well, aren't you a gentleman. Or whatever you are. | *She's holding on to your shoulder. She doesn't let go when she doesn't need it anymore.
+drop|I drove alone for thirty years. | I know what the back end of somebody looks like.
+near|You're riding on the outside. | You've put yourself on the outside the whole way up. I saw that.
+top|*She lowers herself onto the bench in three stages. | I've been over this hill nine hundred times. | I never once saw it. I was always looking at my mirrors.
+ask|What were you watching for? > Whoever was behind me. | There generally wasn't anybody. You keep looking, though.|Rub her hip > *She says a very long, low word. | Honey. If you stop doing that, I'll put you in the ditch.|You made it. > I did. | Somebody write that down. Somebody call Walt.
+## teo
+start|I should tell you, I've only got the one gear. | It's called "slowly."
+up|That's vine maple. | It only goes red like that where it's had a hard time.
+up|You go on, if you like. | …You're not going on. All right.
+up|My mother says you should never pick the first one you see. | There'll be a better one round the corner. | I always pick the first one.
+up|Can you smell that? | It's nothing. It's just October.
+up|I've got a rose at home that climbs like this. | It holds on with its worst bits.
+steep|*He says something in Spanish, to the hill. It's extremely polite.
+crack|*He's stopped, and he's saying sorry, and he's saying it to you, and to the bike. | I'm holding you up. I'm always holding everyone up.
+wait|You don't mind it. Being slow. | I keep looking to see if you mind.
+drop|It's fine! I had the flowers. | *He's got a few in his hand. He'd picked them for the top. He's put them behind his back.
+near|This is how fast I think. | You're the only person who's ever come along at it.
+top|*There's a bunch of something in his bag, wrapped in wet newspaper. It's come through all right. | They're weeds. | I picked them on the way. You looked at each of them, so I picked it.
+ask|You saw me looking? > I'm always. | *He stops. He's got no pockets on his bike shorts. He doesn't know where to put his hands. You've got a good idea.|Put one in your hat > *He reaches over, and he moves it an inch to the left. He's just adjusting it. He's still adjusting it.|They're not weeds. > No. | My mother'd say that. She'd say, "Not once somebody's picked them."
+## priya
+start|I've slept four hours, and I've had two gels. | I'm a GOD.
+up|Did you know your heart's a pump? | Mine's. I can hear mine.
+up|I calculated this. | I calculated it on a FLAT table.
+up|It's DAYLIGHT. | You didn't tell me there'd be so much of it.
+up|I'm going to be sick. | No. I'm going to be brilliant. | It's one of them.
+up|Tell me when it's over, but lie about it first.
+steep|*She's yelling. It isn't words. A cow comes over to see.
+crack|*She's sitting on the verge with her helmet on her knees. | That was all of it. I'd put it all in the first bit. I always think there's more in there.
+wait|You stopped. | You didn't say, "Come on, it's only a bit further." | I'd have killed you. I'd have done it gently.
+drop|You WON! | …I didn't know it was a. I thought we were just. | *She does up her helmet. It was already done up.
+near|We've been going for ages, and I haven't said anything funny. | You haven't noticed. | …It's so relaxing!
+top|*She stands there, squinting, with her hands out from her sides, like somebody drying off. | I look at things that are eleven nanometers wide. All night. | And this has been HERE. The whole TIME.
+ask|Turn her round to see the mountain > *She doesn't say anything at all. You check. She's crying. She's delighted about it.|What does eleven nanometers look like? > Like this. | *She waves at the hills, and the light, and the road going down. | It looks like roads. It looks just like a place somebody might be waiting.|You're awake. > I'm. | …I am. This is what it's LIKE. You get to do this EVERY DAY?
+## hollis
+start|Ladies and gentlemen, on my left, a HILL. | And on my right, a fool.
+up|One, two, three. | One, two, three. | It's a waltz! It's a horrible waltz!
+up|And the band. | Takes. | A short break.
+up|If I die, tell everyone I was being hilarious.
+up|Swing your partner. | No. Don't. I'll fall off.
+up|My granddad had a word for this hill. | It wasn't in English, but you'd have got it.
+steep|*There's no patter. There's only breathing. It's the longest you've ever known them go.
+crack|*They've got off, and turned to you with both arms out, all ready to make something of it. Nothing comes. | …I'm just tired. I'm just really tired. That's all it is.
+wait|You could've had the whole view to yourself. | I'd have sold a ticket to that.
+drop|And they're OFF, folks! | *They say it to nobody. You hear it from up the road. It carries.
+near|I've not done a bit for half a mile. | Have you noticed? You've not said. You HAVE noticed.
+top|*They look out at it. They take a breath. They're about to announce it. They let the breath go. | I used to come up here to practice being heard at the back. | There's no back. It just goes on.
+ask|Say something quietly > *You do. They come over to hear it. It takes three steps. It's the best thing that you've said all day, and nobody else in the world will ever get it.|What did you practice? > "Good evening." | Four hundred times. I was twelve. I got it so it sounded like I meant it.|Sit down on the grass > *They sit, too. They look about for the audience. There's a beetle. They nod to it. Then they put their head on your shoulder, as though somebody'd said "and rest."
+## linh
+start|We'll go before the wind changes.
+up|Listen. | Your tires are in tune.
+up|*She points, still pedaling. A hawk's sitting on nothing.
+up|Four hundred and six. | …Pedal strokes.
+up|You breathe on the left foot. | I breathe on the right one. | It makes a chord, more or less.
+up|It's quieter as you go up. | People think that's the height. It's just that there's fewer of them.
+steep|*She doesn't change. She goes up the steep part at precisely the speed that she went up the rest of it.
+crack|*She's stopped, very straight, with one foot down. You'd think that she was listening. | I'm not listening. | I'm hurting. I thought I'd say.
+wait|You heard me stop. | *She looks at you as though you'd got a rare one first time.
+drop|I counted how long. | Six minutes. | It's only a number.
+near|You've matched me. | Since the second gate. I don't know if you know that you do it.
+top|*She's got the good flask, and two cups that fit inside each other. | From here you can hear both sides. | That's the river, that way. And that's the road. I like that they don't know about each other.
+ask|Shut your eyes and listen > *When you open them, she isn't looking at the view. | …I was listening to you listen.|What do you hear? > A dog. A saw. Somebody shutting a car door, and they're glad to be home. | *She thinks about it. | You.|Say nothing > *It's eleven minutes. Nobody's ever been that good at it with her. She writes that down later. You see it upside down.
+## graham
+start|Now, then. | It's only a very slow takeoff.
+up|I'd give a great deal for a tailwind.
+up|One doesn't look at the top. | One looks at one's instruments. My instruments say "Oh, dear."
+up|I did this in a jacket and tie, once. | There'd been a bet.
+up|You're very good to go at this speed. | I'm aware that a chap overtook us with a pushchair.
+up|Carburetor's a bit rich.
+steep|Full. Throttle. | *Nothing happens. | Full throttle.
+crack|*He's sat down on a milestone, and taken off his cap, and put it back on. | I'm quite all right. I'm fifty-eight. Those are two separate remarks.
+wait|You circled back. | We used to do that. If one of us had engine trouble. You didn't say anything over the radio, you just came round and flew alongside.
+drop|Splendid effort! | *He's clapping. He's got his gloves on, so it doesn't make a sound.
+near|Do you know, I've just noticed that I'm not minding. | I generally mind something.
+top|*He stands with his hands behind his back. He's looking at the height of it. He's working it out. | About eleven hundred feet. | It's as high as I've been in six years.
+ask|How does it look? > *He takes a while. | It looks like I left it. | I'd rather thought that it'd have been put away.|Take his arm > *He puts his hand over yours. Neither of you says anything about it. He's shaking a bit. It's a stiff climb.|We could go higher. > We could. | *He looks up, and not at you, and then at you. | You know, I believe that we could.

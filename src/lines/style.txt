@@ -1,0 +1,87 @@
+## marit
++work|That's a proper coat. | *She turns up your cuff to look at how it's been sewn. | Somebody meant that.
++old|My brother had one like that. | …Suits you better.
+-loud|I heard you before I saw you. | You weren't talking.
+-neat|You'll get grease on that. | *She moves the grease.
+cold|Is that all you've got on? | *There's a sweater on a nail. She looks at you, and then she looks at the nail.
+wet|You're raining on my floor. | Buy a coat.
+match|You look finished. | I don't say that about much.
+## dell
++easy|Hey, look at you! You look like a Saturday!
++work|Whoa. Okay. You could frame a house in that. | Do you want to frame a house?
++loud|I LOVE it. I can't look right at it. | I love it, though.
+-neat|You look like you're about to tell me about my loan. | A nice loan! | …You look great. I'm nervous.
+cold|You're cold. I'm cold looking at you. Take this. No, take it, I've got, look, I've got a whole other shirt under here.
+wet|You are SOAKED. You look like a dog that found a river.
+match|That all goes together! | I put on whatever's not in the washer.
+## june
++soft|Can I touch the sleeve? I'm touching the sleeve. | Oh, it's like a bun.
++loud|YES. | Turn around. YES.
++old|Did you steal that off a grandmother? | Did she fight?
+-wild|Are you going up a mountain? | You're only going to the bank.
+cold|Where's your COAT? | Who let you out? Who's in charge of you?
+wet|Out! Out, out, you're dripping on the loaves! | Come back in, stand there, here's a towel.
+match|You did that on purpose. | You got up this morning, and you did that on PURPOSE.
+## ansel
++wild|That's a good color. | You'd have to look twice for you.
++old|*He looks at the elbow, where it's been mended. He nods to it.
+-loud|The jays'll be talking about that.
+-neat|Watch the blackberries.
+cold|*He doesn't say anything. He takes off his scarf, and hangs it on your handlebar, as though he'd found it there.
+wet|There's a dry spot under the cedar. | You could've used a hood.
+match|You look like you live here.
+## roz
++work|Now you look like you know where the jack is.
++loud|Honey, they can see you from Idaho. | Good. That's how you don't get hit.
++old|I had that in '89. I had that exact one. | I looked better in it. I'm only saying so because I'm sure.
+-neat|Who died?
+cold|You've got no sense, and no sleeves.
+wet|You look like something the wipers missed.
+match|Well, shut my door. | Look at you, all of a piece.
+## teo
++soft|That color. | It's the inside of a Café au Lait. It's right where it goes from cream to pink.
++loud|You've got flowers on. | *He's reading them. He's trying to work out what kind.
++neat|You dressed up. | It's only Tuesday, and you dressed up. I don't know where to look.
+-sport|You look very… | Quick.
+cold|Your hands. | *He's got them between his before he's thought about it. His are colder.
+wet|Come under. The awning's for the roses, but they'll move up.
+match|I've been moving things next to each other all my life, trying to get them to do that.
+## priya
++easy|Is that COTTON? | I've been in polyester for eleven hours. Let me stand near it.
++loud|I can see that! With my eyes shut! | It's so good to see something that isn't white.
++sport|You look like you could outrun an email.
+-work|You look like you've come to fix the vending machine. | HAVE you come to fix the vending machine?
+cold|You've come out in the night, in THAT? | You're a noon person. You're dressed for noon.
+wet|You can't come in the clean room like that. | You can't come in the clean room, anyway. But like THAT.
+match|You look like a person in an advertisement for being a person.
+## hollis
++loud|Now THAT'S a shirt. | That shirt's got its own dressing room.
++neat|Look at you. You could stand on a stage in that, and not say a word. | I've never managed the second half.
++old|That's got a good swing in it. | Go round once. Go on. Look at that hem, it's done this before.
+-wild|Are you calling the dance, or rescuing it?
+cold|You'll catch your death. | *It isn't a bit. They've gone to get you a coat.
+wet|They're singing in the rain, folks! | …You're shaking. Come here. Stop being a bit. I mean me. I'll stop being a bit.
+match|I'd like to put a frame round you, and charge a dollar.
+## linh
++wild|That doesn't rustle. | *She rubs the cuff between two fingers, next to her ear. | No. Good.
++soft|It's quiet. | I like it. It's a very quiet sweater.
+-loud|The heron's left. | I'm not saying it was the shirt.
+-sport|You're squeaking.
+cold|You're shivering at about four hertz.
+wet|You'll drip on the log. | *She holds the umbrella over the log. After a moment she moves it so that it's over you as well.
+match|There's nothing on you that I'd take off the list.
+## graham
++neat|I say. | *He's looking for his own collar, to straighten it. | You've quite shown us all up.
++old|My father had a coat like that. He wore it to be photographed in, and to bleed the radiators.
++work|Sensible pockets. | One can tell a great deal about a person from their pockets.
+-loud|Goodness. | We've got a man here with orange paddles who does something similar.
+cold|You're not dressed. | I mean, you're dressed. You're not dressed for OUT.
+wet|My dear, you're wet through. | There's a blanket. It's been washed. It smells of aeroplane, I'm afraid.
+match|You look as if somebody'd packed for you who loved you. | …Did you do that yourself?
+## town
+local|That's a {R} coat if ever I saw one. | You'll be voting next.
+away|You didn't get that round here. | That's {R}, that is. You can tell by the buttons.
+match|You look nice today. I'm only saying it because it's true.
+loud|I saw that from the end of the street, and I thought, good.
+wet|You want a raincoat, you do. Second Wind's got them.
+cold|Aren't you cold? I'm cold, and I've got two of everything on.

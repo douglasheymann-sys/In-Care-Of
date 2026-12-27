@@ -1,0 +1,216 @@
+## marit
+share+|Hm. | That's a thing to carry on a bike.
+share+|You could've said that sooner. | I'm not cross. It's only that I'd have put the kettle on.
+share+|All right. | I've got that now. I won't drop it.
+share-|Well. | Pass me that rag.
+share-|Is that today, or a while ago? | …A while ago, then.
+quiet+|*She goes on working. After a bit she hums, one note, not on purpose.
+quiet+|You're restful. | Most people come in here and turn on like a tap.
+quiet+|*She pushes the other stool out with her foot. She doesn't look to see if you take it.
+quiet-|Cat got it?
+joke+|*One corner of her mouth. It's gone before you can point at it.
+joke+|That's dreadful. | …Say it again.
+joke-|No.
+joke-|*She looks at you until it stops being funny.
+## dell
+share+|No, go on. I'm listening. I can listen and hold a door.
+share+|Huh. | I'd have liked to know you then. I'd have lent you something.
+share+|You just said that. Just straight out. | It takes me an hour and a half and a walk round the block.
+share-|Yeah. No. Yeah. | …Sorry, I was still on the last thing.
+quiet+|*He opens his mouth to fill it. He closes it. You watch him find out that nothing fell down.
+quiet+|You didn't say, "It'll be fine." | Everyone says that. | Thanks.
+quiet-|…So. | …Lot of weather.
+quiet-|I'm talking too much. Am I talking too much?
+joke+|*He laughs before you've finished, and then again when he gets it.
+joke+|I'm telling that to Roz. | I'm telling Roz it was mine.
+joke-|Ha. | Yeah. | …Yeah.
+joke-|I do that too. I say something funny, and then it's over there, and I'm over here.
+## june
+share+|WHY didn't you say! | Sit. Eat. Say it again from the beginning.
+share+|Oh, that's a real one. | You can't just hand me a real one, I've got flour on.
+share+|*She stops moving. All of her. It's like a fan going off.
+share-|Right! Good! | Sorry, that was my shop voice. I don't know where that came from.
+quiet+|…You're not going to fix it. | Oh, that's so nice. Everyone's got a leaflet.
+quiet+|*She runs out of words, and looks round for some, and then she just leans on the counter next to you.
+quiet-|You've gone quiet. Is it the bread? Is it me? It's the bread.
+quiet-|SAY something, I'm hearing the fridge!
+joke+|*She has to hold the edge of the counter.
+joke+|I'm putting that on the board. Under the soup.
+joke-|*She laughs. It's a half second late.
+joke-|Ha! | No, it's funny. It's funny.
+## ansel
+share+|…Yeah.
+share+|*He takes his hat off to listen. He doesn't know he's done it.
+share+|I'll think about that. | I'll be up there Thursday, and I'll think about it.
+share-|*He nods. He nods for slightly too long.
+quiet+|*Neither of you says anything. A branch lets go of some rain.
+quiet+|You're good at this.
+quiet+|*He shifts over on the log. It wasn't a big log.
+quiet-|…You all right?
+joke+|*A noise comes out of his nose. He seems as surprised as you are.
+joke+|Huh. | I'll be laughing at that by Tuesday.
+joke-|*He smiles with the bottom half.
+joke-|Don't. | Not that one.
+## roz
+share+|Well, honey. | That's a long haul with no jake brake.
+share+|I knew there was one of those in there. | I've been waiting for it to come up for air.
+share+|You're all right. | I say that to about four people.
+share-|Mm-hm. | You want an orange?
+quiet+|*She lets it sit there on the dash between you like a dog that knows the way.
+quiet+|You've got good manners about a sad story. | You don't try and drive it.
+quiet-|I can do quiet. | I did eleven hundred miles of it once. | I'd sooner not.
+quiet-|You still on the line?
+joke+|*She slaps the wheel. A bird leaves the roof.
+joke+|Oh, that's awful. | I'm using it at the scales on Monday.
+joke+|There you are. | I was wondering when you'd get here.
+joke-|You'll have to do better than that, I've known truckers.
+## teo
+share+|Thank you for telling me. | I'm just going to hold it for a minute.
+share+|I thought you might have one of those. | You go around the edge of it when you talk.
+share+|*He gives you a flower. It isn't for sale. It isn't for anything.
+share-|Oh. | I'm sorry, I had a customer in my head.
+quiet+|*He breathes out. It's a longer breath than he had in him.
+quiet+|You left that open. | Everyone closes it for me.
+quiet-|I've said it wrong, haven't I?
+joke+|*He laughs into his shoulder, so as not to disturb the roses.
+joke+|You're terrible. | My mother'd love you.
+joke-|*He smiles, and he puts his hands in his pockets.
+joke-|Yes. | It's all right. People do that with it.
+## priya
+share+|No, keep going, I'm awake. I'm SO awake.
+share+|Can I write that down? | Not to use. Just so there's a copy.
+share+|I've got one like that. | Mine's got a different hat on, but it's the same one.
+share-|Sorry. I heard you. It's just that my ears clock off before I do.
+quiet+|*She puts her head down on her arms and looks at you sideways. She doesn't look away.
+quiet-|Did I go too far? I went too far. It's the lights.
+quiet-|Hello? | You've buffered.
+joke+|*She snorts coffee. She's delighted. She shows you where it went.
+joke+|That's going on the emergency shower.
+joke-|Ha. | I do that. When it's nearly the thing, I do a bit.
+joke-|Good one. | …I think I'd sort of got my hand out, though.
+## hollis
+share+|*They don't say anything clever. You can see the clever thing arrive, and get sent home.
+share+|You gave me that for nothing. | I haven't even got a hat out.
+share+|Say it slower. | I want to hear it, and I was busy being a good listener.
+share-|Now THAT wants an accordion under it.
+quiet+|*It gets quiet enough that they hear themselves. They don't start a record.
+quiet+|You waited. | For the second half. | How'd you know there was one?
+quiet-|And we're back! | Sorry. It's a reflex.
+quiet-|Tough crowd.
+joke+|Oh, that's good. That's mine now. You can visit it.
+joke+|*A real laugh. It's got a squeak in it. They usually hide the squeak.
+joke-|Ha! Yes! | …Where was I. No, it's gone. Good!
+joke-|*They catch it, and spin it, and hand it back twice as shiny. And that's that, for the other thing.
+joke-|You see? It's catching. | You were about to ask me something, and now neither of us will ever know.
+## linh
+share+|*She's stopped looking at the water.
+share+|I heard that. | All of it. The bit you didn't say, too.
+share+|Thank you. | I'll keep it dry.
+share-|Yes. | …There's a grebe.
+quiet+|*The two of you listen to it get dark.
+quiet+|That was the right length.
+quiet+|*She writes something in the log. She tilts it so that you can see. It says "2 obs."
+quiet-|You're thinking loudly.
+joke+|Hm. | *There's a dimple. You hadn't been told about the dimple.
+joke+|I'd like it noted that I laughed.
+joke-|Shh.
+joke-|*She looks at you as though you've stepped on something. You check your feet.
+## graham
+share+|I'm very glad you told me. | I shan't say anything useful. I'll just be glad.
+share+|My dear. | Sit down. That's a sitting-down sort of thing.
+share+|*He puts the spanner down, which he doesn't, as a rule.
+share-|Quite. | …Quite. I'm so sorry, I never know what to do with my face.
+quiet+|*He fills the kettle. It takes just as long as it needs to.
+quiet+|One's usually got to look after people, when one says a thing like that. | You just let me have it.
+quiet-|I've gone on. | I'm so sorry. It's the tea.
+quiet-|Well! | Bolts.
+joke+|*He laughs so hard that he has to put his hand on the wing.
+joke+|Oh, very good. | Anne would've thrown something.
+joke+|I say. | Leonard liked that one.
+joke-|Ha. | Yes. Rather.
+## you
+1|You tell the one about the cow outside Manning that watched you change a tire and gave you nothing.
+1|You mention that you can't whistle. You demonstrate.
+1|You say you once delivered a cake to the wrong wedding, and stayed for the dancing.
+1|You admit that you talk to the bike on hills. You leave out what you call it.
+1|You say you've had the same three keys on your ring for years, and only one of them opens anything.
+1|You say you like the smell of rain on a hot road best of anything.
+1|You confess to eating a customer's pretzel. You bought another one. It wasn't as good.
+1|You say you've never once folded a map right.
+2|You say you like a day with six stops in it. Any fewer, and you hear yourself.
+2|You say you always read the names on mailboxes, and make up who they are.
+2|You admit that you wave at trains. You've never stopped. Nobody told you when you were meant to.
+2|You say you're good at arriving. It's the bit after that you're learning.
+2|You tell about the job with the desk, and the window that didn't open.
+2|You say you keep every note anybody's left you. Even "back door please."
+2|You say you've got a rule about never going back for a thing you forgot. You've broken it twice, both times for the same person.
+2|You say you sleep better in the tent than you ever did in a room. You hadn't known it till you said it.
+3|You say you moved four times the year you were nine, and you learned to be funny by lunchtime on the first day.
+3|You tell about the bike you learned on. Your grandfather let go of the seat and didn't say so.
+3|You say your mother sends you the weather for where you are, as though you might not have looked up.
+3|You say there was a house with a yellow kitchen. You ride past ones like it, sometimes, slower.
+3|You tell about a friend you stopped calling. There wasn't a fight. It was only that every week it got a week harder.
+3|You say you once rode all night to be at somebody's door, and then stood there, and rode home.
+3|You say you were always picked to carry things. You thought that was the same as being picked.
+3|You tell about the dog that slept across your feet, and how you still leave room for him.
+4|You say you left so nobody would have to ask you to. You've never said it in that order before.
+4|You say your father was sick for a long time, and you got very good at being cheerful in corridors.
+4|You tell about the voicemail you've never deleted, and never played.
+4|You say what frightens you isn't the dark or the road. It's getting there and finding the light's off.
+4|You say you've been leaving one bag packed since you were seventeen. It isn't a holiday bag.
+4|You say you're scared that you're easier to like when you're on your way somewhere.
+4|You tell the whole of it, the ride home, the phone in your hand, the hill you couldn't get up. You haven't told anybody the hill.
+4|You say that some nights you lie there and count the people who'd know where to look for you.
+5|You say you've unpacked the bag.
+5|You say you'd like to be here when it snows. You're surprised by how much that costs to say.
+5|You say that you played the voicemail. You say it was mostly about soup.
+5|You say you've stopped listening for the door.
+5|You tell about the first time you saw this face, and what you nearly did, and how you went and checked your tires instead.
+5|You say that you called that friend. You talked for two hours, and mostly about this.
+5|You say, "I keep looking up to tell you things, and you're already there."
+5|You say you were wrong about being easier to like on the way somewhere. You say it's nice to be wrong.
+## sign
+marit2|She's cleared the second stool. There used to be a box of brake cables on it.
+marit3|There's a mug on the hook next to hers. It's the one you used last time. It's been washed.
+marit4|She turns the sign on the door to Closed. It's the middle of the day. She doesn't mention it.
+marit5|She's got her glasses pushed up, and she looks straight at you, and she forgets to put them back.
+dell2|He's stopped wiping his hands before he shakes yours.
+dell3|There's a pencil line on his doorframe, at about your height. He sees you see it.
+dell4|He starts a sentence, and it's a real one, and he doesn't run away from it.
+dell5|He's quiet. It isn't that he's run out. He's just stopped needing the noise.
+june2|She's put yours aside. It's in a bag with your name on. It's spelled with a heart, and the heart's been crossed out.
+june3|She comes round the counter to talk to you. She doesn't seem to notice she's done it.
+june4|She isn't singing. She's looking at you as if it's safe not to.
+june5|She says your name and doesn't put anything after it.
+ansel2|He heard you coming. He's already moved his saw off the good end of the log.
+ansel3|He's brought two thermoses.
+ansel4|He turns his radio off. You've never seen him turn it off.
+ansel5|He holds out his hand before he's looked up. He knew it'd be you.
+roz2|She's moved her jacket off the passenger seat.
+roz3|The CB squawks, and it's for her. She turns it down.
+roz4|She's got both hands in her lap. You've never seen them with nothing to steer.
+roz5|She laughs the other laugh. The quiet one that she doesn't do at the fire.
+teo2|He keeps on tying while you talk. The first week, he'd stopped, to be polite.
+teo3|His hands are out of his pockets. They're green to the wrist. He lets them be.
+teo4|He turns the bucket over, and he sits on it, and he leaves the stall to look after itself.
+teo5|There's a label on the best dahlia. He turns it round before you can read it. He's gone the color of the dahlia.
+priya2|She's saved you half of a vending-machine pie. It's got a flag in it.
+priya3|She isn't doing a bit. You wait for the bit. There isn't one.
+priya4|She takes the badge off. She puts it face down on the bench.
+priya5|It's daylight. She came out in the daylight. She's squinting at you like you're the thing that's bright.
+hollis2|They've stopped checking whether you laughed.
+hollis3|They come down the ladder to talk to you. All the way to the floor.
+hollis4|The record ends. It goes round and round in the last groove, and nobody gets up.
+hollis5|No hat, no waistcoat. A gray sweater with a hole in it. "This is what I wear," they say.
+linh2|There's a second pencil on the string.
+linh3|She doesn't put her finger to her lips when you come up. She moves the thermos over.
+linh4|She's put the binoculars down. You don't think you've ever seen her whole face.
+linh5|In the log, next to today, there are two sets of initials. The ink's the same. The dash is gone.
+graham2|There are two cups out. He's pretending that there are always two cups out.
+graham3|He's introduced you to the aeroplane. Formally. By your first name.
+graham4|He leaves the kettle where it is. He's never once not made tea.
+graham5|There's a new hook by the door, next to the coat. It's got nothing on it yet.
+## silence
+all|You've talked yourselves out. It's a good sort of out.
+all|Nobody says anything for a while. Something with an engine goes by, and then it's gone.
+all|There's a comfortable gap where the talking was.

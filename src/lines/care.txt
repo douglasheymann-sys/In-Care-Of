@@ -1,0 +1,233 @@
+food|i:loaf|h|Break the loaf in two|You tear it, not evenly, and hand over the bigger half without saying so.
+food|i:loaf i:butter|h|Bread and butter|You butter it right to the edges. It's the edges that get noticed.
+food|i:loaf i:honey|h|Bread and honey|It runs down a wrist. {n} deals with that without any shame.
+food|i:loaf i:cheese|h|Make a cheese sandwich|It's a plain sandwich. It's gone in four bites.
+food|i:loaf i:cheese out fire|h|Toast cheese on a stick|You hold it over the coals until it starts to give up.
+food|i:bun|f|Hand over a cinnamon bun|You say you got two. You got one.
+food|i:bun|q|Leave a bun where it'll be found|You put it down by an elbow and go and look at something else.
+food|i:apple|q|Pass an apple|You polish it on your sleeve first. It makes no difference to the apple.
+food|i:apple i:cheese|h|Cut up an apple with cheese|You use your pocket knife, and you eat the end bits yourself.
+food|i:orange|h|Peel an orange|You do it in one long piece, and share it out by segments. {n} gets the last one.
+food|i:orange|q|Put an orange in {their} pocket|It'll be found around four, which is when it'll be wanted.
+food|i:soup in|h|Heat the soup|There's a ring in the back. You stir it with a pencil, and you wash the pencil.
+food|i:hot|h|Share the hot soup|One mug, two people, turn and turn about.
+food|i:hot|q|Hold out the soup and say nothing|Both of {their} hands go round it before any words do.
+food|i:stew|h|Dish up the mushroom stew|You brought a real spoon. You're proud of the spoon.
+food|i:stew out|h|Eat stew side by side|You sit on whatever's there. The steam goes one way, and then it goes the other.
+food|i:stewcup|f|Hand over the cup of stew|The lid comes off, and {n} shuts both eyes for a second over the steam.
+food|i:taco|f|Give {them} the tacos|You say you've eaten. You're watching the taco. You've not eaten.
+food|i:taco|h|One taco each|You both lean forward at the same moment, so as not to wear it.
+food|i:berry|h|Offer the blackberries|You hold out your hat. It'll never be the same hat.
+food|i:berry|q|Pour some berries into {their} hand|They're warm from your pocket. Nobody counts.
+food|i:jam|h|Give {them} the good side of the toast|You keep the burned side. You've told everyone you like it.
+food|i:chant fire|h|Fry the chanterelles|You've got the pan. They hiss, and people two fields off get hungry.
+food|i:butter i:chant in|h|Cook mushrooms in butter|You find a pan. It smells like the floor of the woods, after rain, in a good mood.
+food|i:cheese|q|Cut a piece of cheese|You hold it out on the knife, and turn the handle round first.
+food|i:honey|f|A spoon of honey|You say that it's medicine. You've no idea if it's medicine.
+food|$4 town|f|Go and get lunch|You're gone for ten minutes, and you come back with two paper bags and a story about the line.
+food|$6 town|f|Buy {them} a proper dinner|You sit across from each other. For a while the only sound is forks.
+food|$3 town morn|f|Fetch breakfast|You carry it down the street with one hand on top so it stays warm.
+food|$5 h|f|Bring a paper plate from Rosa's|She's put extra on. She looked past you to see who it was for.
+food|$2 v|f|Fetch the last roll from June's|"It's the ugly one," you say. It's a beautiful roll.
+food|out|h|Pick what's in the hedge|You come back with a hat full of late blackberries, and a scratch you don't mention.
+food|out trail|h|Find something to eat in the woods|Huckleberries, mostly. You both end up with blue teeth.
+food|in|h|See what's in the cupboard|You make something out of rice, an egg and nerve. It works.
+food|in|h|Cook whatever there is|There's an onion. There's always an onion. You start with that.
+food|in t2|q|Wash the pan before you cook|You just do it. {n} hears the tap, and stops saying there isn't time.
+food|in t3|h|Cook the thing {they} mentioned once|It was weeks ago, and in passing. You see it being remembered.
+food|t2|q|Give {them} half your lunch|You move it across without stopping what you were saying.
+food|t3|f|Ask when {they} last ate|There's a pause where the answer ought to be. You go and find a plate.
+food|t3|q|Pack something for later|You write a time on the bag. You add a small drawing of a clock, in case.
+food|t4|c|Sit down and eat with {them}|Nobody should have to eat standing up. You pull out both chairs.
+food|t4 in|h|Leave a week of dinners|You've put labels on. Thursday says "sorry about Thursday."
+food|camp eve|h|Cook over your own fire|You've got one pan and two forks, and the river's doing the music.
+food|t5|c|Feed {them} the first bite|You blow on it first. It gets very quiet.
+food|t5 morn|h|Breakfast in bed|There are crumbs. There'll be crumbs until spring.
+water|i:water|q|Hand over your bottle|{n} says "just a sip," and drinks half of it.
+water|i:water|q|Fill {their} cup from your bottle|You don't say anything. You just keep it from getting empty.
+water|i:horchata|f|Share the horchata|It's got two straws in it. That was Rosa's idea.
+water|i:coffee|f|Give {them} your coffee|You'd had one mouthful. It was a very good mouthful.
+water|i:coffee i:honey|h|Coffee with honey in it|You stir it with whatever's clean.
+water|i:bear|f|Hand over the Little Bear cup|It's still warm. The bear's looking pleased with itself.
+water|i:tea in|h|Make a pot of tea|You warm the pot. Somebody taught you to do that, and you've never asked why.
+water|i:tea i:honey in|h|Tea with honey|You put in more than {they'd} ask for.
+water|i:tea fire|h|Brew tea on the fire|It tastes of smoke and tin. You both say it's better that way.
+water|i:orange in|h|Squeeze an orange into a glass|It makes about two inches. It's a very good two inches.
+water|tap|h|Fetch cold water from the tap|You run it till it's cold, and carry it back with your thumb over the top.
+water|out tap|f|Wet a cloth and hand it over|{n} puts it on the back of {their} neck and says a word you didn't expect.
+water|in|q|Put a glass of water by {them}|You set it down where a hand will find it. A hand finds it.
+water|in|h|Put the kettle on|You find the cups by opening every cupboard but the right one.
+water|in|q|Top up the jug|It's a small thing. You do it every time, and it's always empty.
+water|in morn|h|Bring the first cup of the day|You leave it where the steam will be the first thing noticed.
+water|in t2|h|Make it the way {they} {takes/take} it|You didn't ask. You see {n} notice that you didn't ask.
+water|$2 town|f|Go and buy something cold|You run the last bit so that it's still cold when it gets there.
+water|$3 town|f|Get two coffees|You get the names wrong on the cups on purpose.
+water|$3 town eve|f|Get hot chocolate|{n} says it's for children, and then holds it with both hands.
+water|night in|q|Leave a glass by the lamp|It'll be wanted about three. It's always about three.
+water|out trail|h|Find the spring by the path|You clear the leaves off and make a cup of your hands to show that it's good.
+water|out|q|Trade bottles|Yours is full. You take the empty one as if that was what you'd wanted.
+water|rain out|f|Catch some rain|You both stand there with your mouths open like a pair of fish. It helps a bit.
+water|bike|h|Lend {them} your second bottle|You take it off the frame and tighten the cage for next time.
+water|t2|f|Say "drink something"|You wait there until it happens. You've got all day.
+water|t3 in|h|Make the soup your mother made|It's mostly water, really. That's the secret of it.
+water|t3|q|Draw a line on {their} bottle|"By noon," you write. There's a second line. "By three, or else."
+water|t4 night|h|Warm some milk|You don't ask what's keeping {them} up. You just find a small pan.
+water|t4|q|Keep the tea coming|You don't say a word about it. By the fourth cup, there's talking.
+water|t5|c|Share one cup|There are two cups. You use one.
+water|i:berry in|h|Crush berries into cold water|It goes the color of a good evening.
+water|i:apple in|h|Hot apple and water|You cut it up small, and simmer it, and the windows go white.
+rest|bench|c|Get {them} to sit down|You sit first. You pat the bench. It's how you'd do it with a horse, and it works.
+rest|t1|h|Take the heavy end|You don't discuss it. You just get to the heavy end first.
+rest|t1|h|Do the next job for {them}|"Show me," you say. After that you don't need showing.
+rest|in|q|Pull up a chair behind {them}|It touches the back of {their} knees. {n} sits down before thinking about it.
+rest|in|h|Sweep up|You do the corners. Nobody's done the corners in a while.
+rest|in|h|Do the dishes|There are more than you thought. You find out that {n} owns three forks.
+rest|in|h|Take the bins out|It's raining, or it's about to. You go anyway.
+rest|in|q|Turn off the big light|It's only the lamp now. You see {their} shoulders come down an inch.
+rest|in|h|Answer the door for {them}|"Back at two," you tell somebody. You've no idea if it's true.
+rest|out|h|Carry it for {them}|You put it on your bike. That's what it's for.
+rest|out|c|Find a place out of the wind|You stand where it's coming from, and don't mention that you're doing it.
+rest|out clear|c|Lie down in the grass|You name four clouds. The third one's asleep before you get there. No, that's {n}.
+rest|out|q|Take the next errand|You put out your hand for the list. There's a fight about it. You win.
+rest|bike|h|Ride the delivery over yourself|It's twenty minutes there. It's an hour that {n} gets back.
+rest|i:blanket|q|Put the blanket round {their} shoulders|You do it from behind, and then you find something to do across the room.
+rest|i:blanket out|h|Spread the blanket out|You put stones on the corners. You put an apple on the last corner, because you're out of stones.
+rest|i:pillow|f|Hand over the pillow|You've been carrying a pillow round on a bicycle. You let that speak for itself.
+rest|i:candle in eve|h|Light a candle|It makes the room about the size of two people.
+rest|i:tea in|h|Tea, and feet up|You move a box with your foot until it's the right distance for {their} feet.
+rest|i:tape in|h|Put a slow tape on|Nobody talks over the first side.
+rest|i:coffee|q|Coffee, and ten minutes|You stand guard. You tell a customer that it's a fire drill.
+rest|eve|c|Walk {them} home|You go the long way, but slowly, so it isn't any more tiring.
+rest|night|c|Walk {them} home in the dark|You stay on the outside, by the road. You don't point that out.
+rest|night|q|Say good night early|You leave while it's still nice. It's a kind of present.
+rest|morn|h|Open up for {them}|You get there first. When {n} comes, the lights are on.
+rest|t2|f|Tell {them} to go and lie down|"I've got this." You haven't got this. You'll have got it by the time {they're} back.
+rest|t2|h|Hold the ladder|"Come down," you say. "I'll go up." You don't like ladders. You go up.
+rest|t2 in|h|Sort the pile {they} {keeps/keep} walking past|You make three heaps. Now, Later, and Honestly.
+rest|t2|q|Turn {their} phone face down|You raise your eyebrows first, to ask. There's a nod.
+rest|t3|c|Let {them} fall asleep on you|Your arm goes dead at ten minutes. You stay for fifty.
+rest|t3 in|h|Rub {their} shoulders|You find the place. There's always a place. It has a year in it.
+rest|t3|h|Look at {their} hands|You turn them over. You find the sore bit without being told.
+rest|t3|c|Read aloud|It's the back of a seed packet, to begin with. It gets very gripping around "thin to six inches."
+rest|t3|q|Take tomorrow's early start|You say it as though it's decided. You can see how much {n} wants it to be.
+rest|t4|c|Stay till {they're} asleep|You listen to it change, the breathing. Then you find your shoes in the dark.
+rest|t4 in|h|Wash {their} hair|You keep a hand across {their} forehead so that nothing gets in {their} eyes.
+rest|t4|f|Cancel something for {them}|You make the call. You use your best voice. You're very sorry, you tell them. You aren't.
+rest|t5|c|Say "come to bed"|You hold the covers up until there's somebody under them.
+rest|t5 morn|q|Turn off the alarm|You do it with one arm, before it rings. Nobody ever knows.
+rest|camp|c|Offer {them} your tent|"I'll keep an eye on the fire," you say. In an hour there's snoring, and it's very dignified.
+warm|i:socks|q|Give {them} dry socks|You look at the sky while they're being changed.
+warm|i:socks|f|Kneel down and swap {their} socks|There's a lot of protest. It stops when the wool goes on.
+warm|i:gloves|q|Hand over your gloves|You put your hands in your pockets, as though you'd been meaning to.
+warm|i:gloves|f|One glove each|You hold the bare hands together in the middle. It's very practical.
+warm|i:scarf|f|Wind the scarf round {their} neck|You do it twice round, and tuck in the end.
+warm|i:scarf|q|Hang your scarf on {their} hook|You say you forgot it. You'll go on forgetting it all winter.
+warm|i:blanket|h|Share the blanket|It isn't wide enough for two unless nobody minds.
+warm|i:hot|h|Warm {their} hands on the soup|The soup's nearly beside the point.
+warm|i:coffee|q|Put a hot cup in {their} hands|You close {their} fingers round it, one hand and then the other.
+warm|i:tea in|h|Tea, and a chair by the stove|You turn the chair so that the warm side gets the cold side.
+warm|i:wood in|h|Build up the stove|You put on the good log. You'd been saving it. This was what for.
+warm|i:wood out|h|Make a fire|You blow on it until you see stars. Then you both do.
+warm|i:candle|h|Light a candle to hold hands over|It gives off about as much heat as a kind thought. It's enough to be going on with.
+warm|i:pillow in|h|Fill a hot-water bottle|You wrap it in the pillowcase. It's as heavy as a cat.
+warm|t1|q|Stand on the windy side|You just move over. It's a good ten degrees better behind you.
+warm|t1|f|Lend {them} your jacket|It's got your day in it, and your road. The sleeves come down over {their} hands.
+warm|t1|h|Rub {their} hands between yours|You do it hard, the way you'd do a child's. Then not so hard.
+warm|in|h|Shut the window that sticks|It takes a shoulder. {n}'s been meaning to do that since spring.
+warm|in|h|Find the draft|You go along the wall with a wet finger. It's behind the shelf. You stuff it with a sock.
+warm|in|q|Move the heater nearer|You use your foot, and you keep talking.
+warm|in|h|Hang {their} coat by the stove|When it goes back on, there's a sound you'd ride a long way to hear.
+warm|in|f|Fetch another sweater|You choose the ugly one. It's always the ugly one that's warm.
+warm|out|c|Walk faster together|You race to the next post. You let {n} win. You don't, in fact, let {them}.
+warm|out|f|Teach {them} the arm-swinging thing|You both look like geese. You're both warm.
+warm|out|c|Get in the sun|There's one patch of it. You steer {them} into it by the elbow.
+warm|night out|c|Sit close|There's all that bench, and you use about a third.
+warm|rain|f|Hold your jacket over both of you|It holds off about half of it. You each think you've got the wet half.
+warm|rain in|h|Fetch a towel|You don't hand it over. You do the hair yourself, too hard, and there's laughing in the towel.
+warm|fog|q|Turn up {their} collar|It's done before you've thought about it.
+warm|$3 town|f|Buy something hot, just to hold|It hardly matters what's in it.
+warm|$4 thrift|f|Find {them} a hat|It's got a bobble. {n} looks at the bobble, and then puts it on.
+warm|t2|q|Do up {their} top button|You do it like it's your own.
+warm|t2 in|h|Put a brick in the oven|You wrap it in newspaper, for the foot of the bed. Your grandmother would've been proud.
+warm|t3|c|Put {their} hands in your pockets|They're like two fish. They thaw.
+warm|t3|c|Hold on till the shivering stops|It takes a while. Neither of you lets on when it's stopped.
+warm|t3|h|Knit something|It's meant to be a scarf. It's a long triangle. {n} wears it.
+warm|t4|c|Get under the same coat|There's a lot of elbows, and then there aren't.
+warm|t4 night|q|Go back and check the stove|You were halfway home. You went back.
+warm|t5|c|Warm {their} side of the bed|You lie on the cold side for ten minutes, and then you shift over.
+warm|t5|f|Let {them} put {their} cold feet on you|You scream. You don't move, though.
+warm|camp|c|Bring {them} in by your fire|You give {n} the side where the smoke isn't. It moves. You swap.
+dry|i:tarp out|h|Put up the tarp|Four knots, two trees. The rain gets louder, and it stops being about you.
+dry|i:tarp|q|Leave {them} your tarp|You fold it small, and put it where it'll be seen when the sky goes dark.
+dry|i:tarp in|h|Tarp the bad corner|You go up and see to it. It's four nails, and a word you don't repeat.
+dry|i:rope i:tarp|h|Rig a proper roof|You run a ridgeline and get it drum-tight. {n} flicks it. It sings.
+dry|i:rope|h|String a line to dry things on|By noon it's all socks. It looks like a very small navy.
+dry|i:duct|h|Tape the leak|It's not a repair. It's a promise to come back and do a repair.
+dry|i:duct|f|Mend {their} boot with tape|It's silver. It's horrible. It's dry.
+dry|i:cedar|h|Shim the door so it shuts|A sliver of cedar, two taps. It closes with a click like a good box.
+dry|i:candle|h|Wax {their} boots|You rub the candle into the seams, and hold them near the heat till it goes in.
+dry|i:batt|q|Put new batteries in {their} lamp|You put the old ones in your own.
+dry|lantern|f|Lend {them} the lantern|"Bring it back whenever," you say. You mean "come back."
+dry|rain out|c|Find a doorway|It's one person deep. You both breathe in.
+dry|rain out|f|Hold your map over {their} head|The ink runs. There goes Banks.
+dry|rain|q|Go out and bring the washing in|You get the last sheet as the sky goes. You're soaked. It's dry.
+dry|rain in|h|Put a pan under the drip|It goes plink. You move it until it goes plunk. It's more restful.
+dry|rain bike|h|Ride home for {their} raincoat|You bring it back under your own, so it's the only dry thing in the county.
+dry|in|h|Clear the gutter|There's a whole tree starting up in there. You bring the seedling down in your hat.
+dry|in|h|Fix the latch|It's the screw that's gone. You use one of your own, off the bike. The bike'll cope.
+dry|in|h|Put draft tape round the window|It takes an hour, and it's dull, and it's about forty dollars a winter.
+dry|in|q|Oil the hinge|Now you can come in without anyone being woken.
+dry|in|h|Look at the roof|You can see a star through it. It's a nice star. You block it up.
+dry|in|h|Dig out the drain by the step|It clears its throat, and it goes.
+dry|out|c|Get under the big fir|It's dry as a church in there. It'll hold for twenty minutes, the tree. It always does.
+dry|out|h|Build a windbreak|It's logs and ferns. You're nine years old again, and so is {n}.
+dry|out trail|c|Show {them} the good hollow log|You both fit. You both say you don't.
+dry|night|q|Leave your lights with {them}|You ride home slowly by the moon, ringing at things.
+dry|night|q|Check the locks|You do it on your way out, and rattle each one, so {n} hears that it's done.
+dry|night out|c|Walk {them} to the door|You wait at the gate until there's a light on upstairs.
+dry|t2|f|Offer {them} your spare key to the camp|It's a tent. You've tied a key to the zip. It's a very funny key.
+dry|t2 in|h|Put a shelf up out of the damp|It's level. You've checked it with a marble.
+dry|t3 in|h|Paint over the damp|You do it twice. You leave a small sun behind the wardrobe, where nobody'll look.
+dry|t3|q|Stack {their} firewood|Bark side up. You do the whole cord, and you go home and can't lift a cup.
+dry|t4|c|Say {they} can always come to you|You say it once, quite quietly. You see it go in.
+dry|t4 in|h|Put {their} name on the mailbox|It had been a strip of tape. You do it with a brush, and you take your time.
+dry|t5 in|c|Hang your coat up next to {theirs}|It's only a coat on a hook. You both look at it.
+dry|t5 camp|h|Make the tent bigger|You sew in a panel. It's a different green. That's the part where {n} goes.
+dry|camp rain|c|Get {them} into the tent|You sit there knee to knee, listening to it try to get in.
+mend|i:kit|h|Patch {their} tire|You rough it, you glue it, and you count to a hundred out loud. {n} joins in at sixty.
+mend|i:lube|h|Oil whatever's squeaking|You find it in three goes. It's always the thing next to the thing.
+mend|i:duct|h|Tape it up for now|You hand over the roll as well. "For next time."
+mend|i:rope|h|Tie it down properly|You use the good knot. You show {n} the good knot. The rabbit goes round the tree.
+mend|i:cedar|h|Whittle a new peg|It takes three tries. The first two were for practice, and are now kindling.
+mend|i:batt|q|Swap the dead batteries|It lights up. {n} had thought it was broken since March.
+mend|i:bulb|h|Change the bulb|You stand on the wobbly chair. Then you fix the wobbly chair.
+mend|i:plaster|f|Put a bandage on it|It's got cartoon bears on. It was that or nothing.
+mend|i:plaster|q|Slide a bandage across|You don't make anything of it. You've noticed that {n} doesn't like it made anything of.
+mend|i:wood|h|Mend the step|The third one. The one everybody knows to jump.
+mend|t1|h|Hold the torch|You point it where {n}'s looking, and not where you are. That's the whole skill.
+mend|t1|c|Hand over the tools|By the end, the hand goes out and the right one's already in it.
+mend|t1|h|Look for the lost screw|You find it in your own cuff. You say that you found it on the floor.
+mend|in|h|Sort the drawer|There's a drawer. Everybody's got the drawer. You find four working pens and somebody's tooth.
+mend|in|h|Sharpen the knives|You do it on the bottom of a mug. {n} is more impressed than a mug deserves.
+mend|in|h|Fix the wobbly table|You fold a delivery slip in four. It'll outlast you both.
+mend|in|h|Sew the button back on|It's the wrong thread. You can find it afterward, in a crowd.
+mend|in|h|Get the thing down off the high shelf|It's been up there since before {n} stopped asking people for things.
+mend|in|h|Unstick the drawer|You rub it with a stub of candle. It glides. You both have several goes.
+mend|in|q|Wind the clock|It had been ten past four for a year. Now it's now.
+mend|out|h|Fix the gate|It used to need lifting and a kick. Now it just needs opening. {n} still lifts and kicks.
+mend|out|h|Clear the path|It's nettles. You've got gloves. You've got one glove.
+mend|out|h|Pump up {their} wheelbarrow|Nobody ever thinks of the wheelbarrow.
+mend|bike|h|Look over {their} brakes|You ride it round once, pull hard, and nod. You hand it back quieter than it was.
+mend|bike|f|Run it to Marit for {them}|She looks at it for a second and says a word. You bring the word back with it.
+mend|$3 town|q|Pay for the part|You say that it was in a box of odds and ends. The receipt's in your pocket.
+mend|$5 town|f|Buy {them} the good one|{n}'s been making do with the other one for so long that it takes a minute to know how to hold it.
+mend|t2|h|Fix it while {they're} out|You don't leave a note. It's just that now it works.
+mend|t2 in|h|Rehang the crooked picture|You ask who it is. You get a name. That's all, for today, but you get a name.
+mend|t2|q|Write down the measurement|You keep it in your notebook. You'll be near the hardware store on Thursday.
+mend|t3|h|Glue the broken cup|It'll never hold tea. It'll hold pencils. {n} didn't want it for tea.
+mend|t3|f|Take out the splinter|You hold {their} hand up to the light. You tell a very boring story while you do it.
+mend|t3 in|h|Mend the thing nobody mentions|It's been on that shelf in two pieces the whole time you've been coming. You ask first.
+mend|t4|h|Go through the box with {them}|It's papers, mostly. You make a pile, and you make tea, and you make another pile.
+mend|t4|c|Make the phone call together|You dial. You hold the other hand. It takes four minutes. It'd been a year.
+mend|t5|h|Mend it badly, on purpose|"You'll have to come back and do that again," {n} says. Yes. You will.
+mend|t5 in|h|Build something with {them}|It's a bench. It's got two people's idea of level in it.

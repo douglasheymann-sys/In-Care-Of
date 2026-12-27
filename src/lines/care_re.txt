@@ -1,0 +1,192 @@
+## marit
+food|Hm. | *It's gone. She looks at her hands as if somebody else ate it.
+food|I had a sandwich. | …I had a bite of a sandwich.
+water|*She drinks the whole of it, standing up, looking at you over the top.
+water|That's better than what I had. | I didn't have any.
+rest|I'm not tired. | *She's asleep before you've got the light off.
+rest|Ten minutes. | *It's forty. You don't tell her.
+warm|*She doesn't say a thing. She does hold on to it.
+warm|I'm all right. | …Leave it there, though.
+dry|You did that? | *She goes over and pushes on it, hard, with her thumb. It holds. She nods at it.
+dry|I'd been stepping over that since April.
+mend|It's not how I'd do it. | *She works it back and forth, three times. | It's all right.
+mend|People bring me things to fix. | They don't generally go the other way.
+fuss|Stop hovering. | *She eats it, or drinks it, or wears it. She does it facing the wall.
+fuss|I've got arms.
+deep|You keep doing that. | I keep noticing.
+deep|I don't know what to do with it. | …Don't stop.
+again|I've not forgotten the last one.
+## dell
+food|Oh, that's, yep. Yep. Oh, man. | I'd have eaten that saw.
+food|You're a hero. I'm putting up a plaque. | With mustard on it.
+water|*He drinks, and you hear it go all the way down, like a bath.
+water|I forget! I talk, and I forget. It's like a tap that's only got the one end.
+rest|I'm good, I'm good, I'm just going to. | *He's gone. He's still got the pencil behind his ear.
+rest|My dad used to say, "Sit down before you're told." | I never knew what he meant. Man, this is a good chair.
+warm|Is this yours? It's got your smell on. | …I'm not giving it back.
+warm|I said I was fine, and you just did it anyway. | That's a really good way of doing it.
+dry|You fixed that? YOU fixed that? | *He gets his phone out. He takes a picture. He sends it to someone.
+dry|I've fixed everyone's roof on this street. | I've been standing in my own puddle.
+mend|Would you look at that. | No, look at it. That's a good join. I'm getting emotional about a join.
+mend|I never get to be the one who holds the light. | I like it over here.
+fuss|I'm blushing. Am I blushing? | I can feel it in my neck.
+deep|Nobody's done for me since, like. | *He looks at the ceiling for a while. | It's a good ceiling. I put it up.
+deep|You didn't make a list, or anything. | I'd have made a list. I'd have told you about the list.
+again|You just DID that. You're going to spoil me. | Keep going.
+## june
+food|Is this LUNCH? | People eat this in the MIDDLE of the DAY? On PURPOSE?
+food|*She eats it, and she makes a noise, and a customer comes in, and she holds up one finger, and she finishes it.
+water|I'm not even thirsty. | *She drinks all of it. She holds it out for more.
+water|I've been standing next to a sink for nine hours.
+rest|Just while the timer's on. | *You turn the timer off.
+rest|If I sit down, I'll stop. | …Oh. | It's nice, stopping.
+warm|*She puts her whole face in it.
+warm|I'm always hot, and then I'm so cold! Nobody warns you about a door.
+dry|You moved the BOX? | You looked UNDER the box? | …Thank you.
+dry|It's stopped. Listen. | I'd got used to it. I'd written a song to it.
+mend|*She turns it on. She turns it off. She turns it on. She hugs it, and then she hugs you.
+mend|Big Tony, say thank you. | He says thank you.
+fuss|Oh, do it again, make a fuss, I LOVE a fuss.
+deep|I do this. | I do this for everyone. | I didn't know it felt like this at the other end.
+deep|Don't say, "It's nothing." | It isn't nothing. I know what everything costs in here.
+again|Two in one day! | I'll want one tomorrow. That's how they get you.
+## ansel
+food|…Thanks. | *He gives the crust to a jay. You see him wish he hadn't.
+food|I had a. | *He looks in his bag. | I didn't have one.
+water|*He drinks, and he looks at the trees, and he drinks again.
+water|There's a creek. | I walk past it all day. I don't know.
+rest|*He takes off his hat. That's how you know it's serious.
+rest|I'll just shut my eyes for the rain. | *It isn't raining.
+warm|*His fingers take a minute to remember how to close.
+warm|That's. | Yeah.
+dry|*He looks up at it. He looks at it like he'd look at a good tree.
+dry|I'd put one of these up for anybody. | …I hadn't thought of it.
+mend|*He holds it up and turns it to the light. | That'll see me out.
+mend|You didn't have to. | *He puts it on straightaway.
+fuss|It's fine. It's. | *His ears have gone red. | It's fine.
+deep|I got lost up here, once. | I had people looking. I hadn't thought I'd have people looking.
+deep|*He puts his hand flat on your back, between the shoulders, and takes it away again.
+again|I'm still good. From before.
+## roz
+food|Well, that's not out of a machine. | I don't hardly know how to hold it.
+food|Honey, I've proposed to men for less.
+water|I'll have to stop at every rest area from here to Mist. | *She drinks it, though.
+water|That's the best thing I've had in my mouth since Reno.
+rest|I'm fine to drive. | You're not driving, you say. You're leaning. | …I'm fine to lean.
+rest|*She lets her hat down over her eyes. | Wake me up if there's an elk.
+warm|My hip says thank you. | My mouth'll get round to it.
+warm|You're a good kid. | I say that to be annoying. You're not a kid.
+dry|You fixed my door? | I've been driving that puddle to Longview and back for a year.
+dry|I'd thought about it. | I'd thought about it real hard, from the inside.
+mend|Look at that. | I'm legal.
+mend|Walt'd have charged me for that. | And told everybody.
+fuss|Fuss, fuss, fuss. | Little to the left.
+deep|I've been hauling everyone's stuff for thirty years. | You're the first one who's ever asked what's in the cab.
+deep|You know what that is? | That's somebody leaving a light on. You go on and do that all you like.
+again|I've had one of those today. | I'll have it for the road.
+## teo
+food|*He eats it slowly. He tells you what's in it. He's right.
+food|I give people flowers all day. | Nobody can eat a flower. Well. You can, some of them. They're not lunch.
+water|*He drinks half, and he looks at the freesias, and you see him nearly do it. | No. You're right. It's for me.
+water|I always say, "Water in the morning, before the sun's on them." | I'm one of them, I suppose.
+rest|If I sit down, the stall. | "I'll do the stall," you say. | You don't know the names. | "I'll make them up."
+rest|*He's asleep sitting up, with his hands open on his knees. They look like they're waiting for something to be put in them.
+warm|*You see the color come back. It starts at the wrists.
+warm|They get so cold that I can't feel the stems. | I can feel that.
+dry|You went up there? In this? | *He's got a towel. He's drying you. You'd come to help.
+dry|The roses thank you. | I thank you. The roses are just politer about it.
+mend|*He opens and closes them. They whisper. | They haven't sounded like that since they were my mother's.
+mend|It's a small thing. | It's in my hand all day, though. It's the smallest thing, and it's all day.
+fuss|People are looking. | *He's smiling, so let them.
+deep|I'm not used to being on this side of it. | It's nice over here. You can see your face.
+deep|My mother used to say that you can tell who loves a garden by who waters it when it's raining.
+again|I'm full. I'm looked after. | Go and do one for yourself.
+## priya
+food|Is it HOT? Is it hot FOOD? | *She holds it up to her eye, to look at it closer.
+food|I haven't chewed since Tuesday. | I've forgotten which side I do it on.
+water|This is just water. | …Why's it so GOOD?
+water|I've had four energy drinks, and I could hear my hair.
+rest|I'll rest my eyes and tell you about. | *That's it. That's the whole story.
+rest|You sit there and I'll sit here and if anyone comes we're a meeting.
+warm|Oh, it's got SLEEVES. | I've been wearing a lab.
+warm|*She pulls it up over her nose. All you can see is that she's smiling.
+dry|*She takes the plastic bags off her feet. She folds them. She's keeping them. "In case of fashion."
+dry|I could get you into the clean room for that. | You'd be the driest thing in it.
+mend|You undid the KNOT? | I'd given up on the knot. I'd named the knot.
+mend|I fix things that are the size of a germ. | I can't do a strap. I don't know why. I look at it, and I want to lie down.
+fuss|Oh, I'm being looked after! | Is this it? Is this what it's like? I'm going to be so annoying about it.
+deep|I send people jokes so that they'll think I'm okay. | You didn't laugh. You went and got soup.
+deep|Is it daytime? | It feels like daytime.
+again|You've only just done one! | Is there a limit? Is it per shift?
+## hollis
+food|*There's no joke. There's just eating. It goes on for quite some time.
+food|I was going to say that I'd had something. | I'd had a mint.
+water|*The croak goes. What's underneath it's lower than you'd thought, and nicer.
+water|They'll clap, but do you know, not one of them's ever brought me a glass of water.
+rest|I can't sit, there's. | *There isn't. They look round for it. There isn't anything.
+rest|If I shut my eyes, will you still. | "Yes." | You don't know what I was going to ask. | "Yes."
+warm|I dance to keep warm. | I've just realized what I said. I've been saying that for years as if it was funny.
+warm|*They go still inside it. You'd never noticed how much they moved until they stopped.
+dry|*You both listen. No drip. | I'll miss her. She was the only one who could keep time.
+dry|You climbed up there for a BARN? | …For me. Oh. Right.
+mend|*They play it. All four strings. They play one long note, and don't do anything clever with it.
+mend|I'd got quite good at playing round the hole. | I think that's most of my act.
+fuss|Ladies and gentlemen, I'm being. | *They stop. They try again. | Thank you.
+deep|You did that when nobody was watching. | I was watching. But you'd thought that nobody was.
+deep|I don't know what my face does, when it's like this. | Is it all right? What's it doing?
+again|Encore? Already? | No, sit. Sit with me. You've done it.
+## linh
+food|*She eats the egg. And yours.
+food|I'd planned to eat at noon. | *You both look at the light. It's well past three.
+water|Oh. | It was on my list. | *She crosses it off.
+water|*She drinks it in small sips, all of it, not looking away from the pond.
+rest|I can't, there's the. | "I'll count," you say. | *She looks at you for a long moment. She gives you the pencil.
+rest|Four minutes. | *She's exact. It's four minutes. She sleeps like a switch.
+warm|*She lifts one foot out of the water, as if she's only just been told it was hers.
+warm|I couldn't feel them. | I'd stopped noticing that I couldn't.
+dry|The log's dry. | *You hadn't meant the log.
+dry|It's quieter under here. | It's louder, but it's quieter.
+mend|*She puts them up to her eyes. Both eyes. | …There's a whole other side to it.
+mend|You were careful. | I listened to you being careful.
+fuss|Please don't. | *A pause. | You can do it, but do it without the voice.
+deep|I notice things for a living. | Nobody's ever been on the other end of it with me.
+deep|I've put it in the log. | Under "Unusual."
+again|I'm at the same level as before.
+## graham
+food|I say. With mustard. | *He finds a second plate. He sets a second place. He's quite quick about it.
+food|One gets out of the way of cooking for one. | You make a chop, and it looks at you.
+water|You've put the milk in after. | *He looks at it. He drinks it. | Do you know, it's perfectly all right.
+water|Nobody's made ME a cup of tea in. | Well. It's very hot. It's a very good, hot cup of tea.
+rest|Just resting my eyes. | *You take the spanner out of his hand. He lets go of it, one finger at a time.
+rest|I don't sleep a great deal. | I seem to be. | *He is.
+warm|*He stops crackling. He's a bit embarrassed about the newspaper. "It's the Telegraph," he says.
+warm|You're very kind. | *He says it to the cuff of it. He's turned the cuff up, very neatly.
+dry|You've been on the roof? | You might have. | Would you please hold the ladder NEXT to me, another time?
+dry|She's dry. | *He pats the wing. He pats you, in just the same way.
+mend|*He puts them on. They're straight. He looks at you. | Ah. There you are.
+mend|I fix them, and they fly off. | It's rather nice to have something fixed, and it stays.
+fuss|Oh, now, really. | Really, you needn't. | …Is there any more?
+deep|I'd forgotten that it goes both ways. | One thinks of it as a thing one does.
+deep|I'll tell you what it is. It's having someone notice before I've had to be ill.
+again|You're spoiling me. | I shall write to someone about it.
+## back
+marit|She looks at you once, top to toe, the way she'd look at a wheel. She goes to the back. There's soup. "Sit," she says.
+marit|"When did you last drink something?" she says. She's already filling the bottle.
+dell|"You look like I feel," he says, and he gives you the good chair, and half of his sandwich, and then the other half.
+dell|He puts his coat round you, and goes on talking as if he hadn't.
+june|"You're GRAY," she says, and there's a roll in your hand, and then there's butter on it, and then there's a second one.
+june|She pushes you down onto a flour sack. "Ten minutes. I'm timing it. I'm good at timing it."
+ansel|He doesn't ask. He unscrews the thermos, and pours it, and puts it in your hand, and shuts your hand.
+ansel|He gives you the dry end of the log, and his hat, and stands where the wind's coming from.
+roz|"Get in the cab," she says. The heater's on. There's an orange, already peeled.
+roz|"You're running on fumes, honey. I know what it sounds like." She's got jerky, and water, and a blanket with a wolf on.
+teo|He turns the bucket over for you. He gives you a peach. He goes on working, so that you don't have to be watched.
+teo|"Even I water myself now," he says. "You taught me that." He waits until you've drunk it.
+priya|"System check," she says, and puts her hand on your forehead. "Oh, that's a no." There are dumplings. She's got a whole box of dumplings.
+priya|She takes her coat off and puts it on you, and then she stands inside the front of it, too.
+hollis|"Down tools," they say. No music. They make you beans on toast and watch you eat it like it's the best show in town.
+hollis|They clear the records off the sofa. All of them. You've never seen the sofa. "Shut your eyes. I'll do the door."
+linh|"You're slower," she says. "Since Tuesday." She gives you the whole egg.
+linh|She takes your hands and puts them round the flask, and holds them there. She counts to sixty. You can see her lips move.
+graham|"Sit," he says, and it's a tone you haven't heard before. There's a pie. It's got a leaf on it, in pastry. He made the leaf.
+graham|He puts a blanket over your knees, and a cup in your hand, and Leonard in your lap. "He's very good with invalids," he says.
