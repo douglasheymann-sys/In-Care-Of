@@ -159,35 +159,35 @@ warm|t5|f|Let {them} put {their} cold feet on you|You scream. You don't move, th
 warm|camp|c|Bring {them} in by your fire|You give {n} the side where the smoke isn't. It moves. You swap.
 dry|i:tarp out|h|Put up the tarp|Four knots, two trees. The rain gets louder, and it stops being about you.
 dry|i:tarp|q|Leave {them} your tarp|You fold it small, and put it where it'll be seen when the sky goes dark.
-dry|i:tarp in|h|Tarp the bad corner|You go up and see to it. It's four nails, and a word you don't repeat.
-dry|i:rope i:tarp|h|Rig a proper roof|You run a ridgeline and get it drum-tight. {n} flicks it. It sings.
-dry|i:rope|h|String a line to dry things on|By noon it's all socks. It looks like a very small navy.
-dry|i:duct|h|Tape the leak|It's not a repair. It's a promise to come back and do a repair.
-dry|i:duct|f|Mend {their} boot with tape|It's silver. It's horrible. It's dry.
-dry|i:cedar|h|Shim the door so it shuts|A sliver of cedar, two taps. It closes with a click like a good box.
-dry|i:candle|h|Wax {their} boots|You rub the candle into the seams, and hold them near the heat till it goes in.
+dry|i:tarp in leak|h|Tarp the bad corner|You go up and see to it. It's four nails, and a word you don't repeat.
+dry|i:rope i:tarp leak|h|Rig a proper roof|You run a ridgeline and get it drum-tight. {n} flicks it. It sings.
+dry|i:rope wet|h|String a line to dry things on|By noon it's all socks. It looks like a very small navy.
+dry|i:duct leak|h|Tape the leak|It's not a repair. It's a promise to come back and do a repair.
+dry|i:duct wet|f|Mend {their} boot with tape|It's silver. It's horrible. It's dry.
+dry|i:cedar leak|h|Shim the door so it shuts|A sliver of cedar, two taps. It closes with a click like a good box.
+dry|i:candle wet|h|Wax {their} boots|You rub the candle into the seams, and hold them near the heat till it goes in.
 dry|i:batt|q|Put new batteries in {their} lamp|You put the old ones in your own.
 dry|lantern|f|Lend {them} the lantern|"Bring it back whenever," you say. You mean "come back."
-dry|rain out|c|Find a doorway|It's one person deep. You both breathe in.
-dry|rain out|f|Hold your map over {their} head|The ink runs. There goes Banks.
+dry|rain out wet|c|Find a doorway|It's one person deep. You both breathe in.
+dry|rain out wet|f|Hold your map over {their} head|The ink runs. There goes Banks.
 dry|rain|q|Go out and bring the washing in|You get the last sheet as the sky goes. You're soaked. It's dry.
-dry|rain in|h|Put a pan under the drip|It goes plink. You move it until it goes plunk. It's more restful.
-dry|rain bike|h|Ride home for {their} raincoat|You bring it back under your own, so it's the only dry thing in the county.
-dry|in|h|Clear the gutter|There's a whole tree starting up in there. You bring the seedling down in your hat.
-dry|in|h|Fix the latch|It's the screw that's gone. You use one of your own, off the bike. The bike'll cope.
-dry|in|h|Put draft tape round the window|It takes an hour, and it's dull, and it's about forty dollars a winter.
-dry|in|q|Oil the hinge|Now you can come in without anyone being woken.
-dry|in|h|Look at the roof|You can see a star through it. It's a nice star. You block it up.
-dry|in|h|Dig out the drain by the step|It clears its throat, and it goes.
-dry|out|c|Get under the big fir|It's dry as a church in there. It'll hold for twenty minutes, the tree. It always does.
-dry|out|h|Build a windbreak|It's logs and ferns. You're nine years old again, and so is {n}.
-dry|out trail|c|Show {them} the good hollow log|You both fit. You both say you don't.
+dry|rain in leak|h|Put a pan under the drip|It goes plink. You move it until it goes plunk. It's more restful.
+dry|rain bike wet|h|Ride home for {their} raincoat|You bring it back under your own, so it's the only dry thing in the county.
+dry|in leak|h|Clear the gutter|There's a whole tree starting up in there. You bring the seedling down in your hat.
+dry|in leak|h|Fix the latch|It's the screw that's gone. You use one of your own, off the bike. The bike'll cope.
+dry|in leak|h|Put draft tape round the window|It takes an hour, and it's dull, and it's about forty dollars a winter.
+dry|in leak|q|Oil the hinge|Now you can come in without anyone being woken.
+dry|in leak|h|Look at the roof|You can see a star through it. It's a nice star. You block it up.
+dry|in leak|h|Dig out the drain by the step|It clears its throat, and it goes.
+dry|out wet|c|Get under the big fir|It's dry as a church in there. It'll hold for twenty minutes, the tree. It always does.
+dry|out wet|h|Build a windbreak|It's logs and ferns. You're nine years old again, and so is {n}.
+dry|out trail wet|c|Show {them} the good hollow log|You both fit. You both say you don't.
 dry|night|q|Leave your lights with {them}|You ride home slowly by the moon, ringing at things.
 dry|night|q|Check the locks|You do it on your way out, and rattle each one, so {n} hears that it's done.
 dry|night out|c|Walk {them} to the door|You wait at the gate until there's a light on upstairs.
 dry|t2|f|Offer {them} your spare key to the camp|It's a tent. You've tied a key to the zip. It's a very funny key.
-dry|t2 in|h|Put a shelf up out of the damp|It's level. You've checked it with a marble.
-dry|t3 in|h|Paint over the damp|You do it twice. You leave a small sun behind the wardrobe, where nobody'll look.
+dry|t2 in leak|h|Put a shelf up out of the damp|It's level. You've checked it with a marble.
+dry|t3 in leak|h|Paint over the damp|You do it twice. You leave a small sun behind the wardrobe, where nobody'll look.
 dry|t3|q|Stack {their} firewood|Bark side up. You do the whole cord, and you go home and can't lift a cup.
 dry|t4|c|Say {they} can always come to you|You say it once, quite quietly. You see it go in.
 dry|t4 in|h|Put {their} name on the mailbox|It had been a strip of tape. You do it with a brush, and you take your time.
@@ -231,3 +231,10 @@ mend|t4|h|Go through the box with {them}|It's papers, mostly. You make a pile, a
 mend|t4|c|Make the phone call together|You dial. You hold the other hand. It takes four minutes. It'd been a year.
 mend|t5|h|Mend it badly, on purpose|"You'll have to come back and do that again," {n} says. Yes. You will.
 mend|t5 in|h|Build something with {them}|It's a bench. It's got two people's idea of level in it.
+dry|wet|f|Give {them} your dry shirt|It's the one from the bottom of the bag. It comes down to {their} knees.
+dry|wet|h|Hang {their} coat up to drip|You put it by whatever's warmest. It drips in a line, like somebody walking off.
+dry|wet|q|Stuff {their} shoes with newspaper|You leave them side by side, with yesterday's weather sticking out of the tops.
+dry|wet|f|Hand {them} your towel|It's small, and it's been to a lot of places. {n} puts it over {their} whole head.
+dry|wet|c|Wring out {their} sleeves|You do one each. It takes two people, really. It makes a noise like a duck.
+dry|in leak|h|Move everything out from under it|You shift the lot of it about four feet. It's only four feet. It's the difference.
+dry|in leak|c|Stand there and look up at it together|"Well," you say. "Yep," says the ceiling. {n} laughs, and then you go and find a ladder.

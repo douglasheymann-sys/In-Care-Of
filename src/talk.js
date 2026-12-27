@@ -10,11 +10,11 @@ function tierOf(id){if(!WHO[id])return 1;const r=st0(id),n=heardN(id);if(r.ch<1)
 // nobody tells you their life story on an empty stomach
 const openTo=id=>{const n=topNeed(id);return Math.max(1,tierOf(id)-(n&&n[1]>1.6?1:0))};
 // "said|said ? Question > more|more"
-function parseT(s){const m=s.match(/^(.*?)\s\?\s(.+?)>(.*)$/),sp=x=>x.split('|').map(y=>y.trim());if(!m)return{l:sp(s)};const q=m[2].trim();return{l:sp(m[1]),q:/[?.!…]$/.test(q)?q:q+'?',a:sp(m[3])}}
+function parseT(s){s=s.replace(/^~/,'');const m=s.match(/^(.*?)\s\?\s(.+?)>(.*)$/),sp=x=>x.split('|').map(y=>y.trim());if(!m)return{l:sp(s)};const q=m[2].trim();return{l:sp(m[1]),q:/[?.!…]$/.test(q)?q:q+'?',a:sp(m[3])}}
 // nobody says good evening at breakfast, or hello halfway through a talk
 const HI=/^[“*]?(HEY|Hey|Hi|Hello|Morning|Afternoon|Evening|Good (morning|afternoon|evening)|Come in|You’re back|You knocked|What have you got|Who’s that|High five)\b/;
 const clockOK=(s,mid)=>{const h=hour(),a=s.split('|')[0];if(mid&&HI.test(a))return 0;if(/^“?(Good morning|Morning)\b/.test(a)&&!/afternoon/.test(s)&&h>=12)return 0;if(/^“?(Good afternoon|Afternoon)\b/.test(a)&&(h<12||h>=18))return 0;if(/^“?(Good evening|Evening)\b/.test(a)&&!/(eleven in the morning|only four)/.test(s)&&h<16)return 0;if(/It’s eleven in the morning/.test(s)&&(h<10||h>=12))return 0;if(/It’s only four/.test(s)&&(h<15||h>=17.5))return 0;if(/this morning/.test(a)&&h<9)return 0;if(/\btonight\b/.test(a)&&h<15)return 0;if(/(raining|the rain) .*\b(here|today|now)\b/.test(a)&&wx_!=='rain')return 0;return 1};
-function nextThread(id){const r=st0(id),t=openTo(id),L=THREADS[id];r.ht??=[[],[],[],[],[],[]];const late=(r.tl||[]).filter(t=>now_()-t<180).length>1,left=k=>{const a=L[k].map((_,i)=>i).filter(i=>!r.ht[k].includes(i)),b=a.filter(i=>clockOK(L[k][i],late));return b.length?b:k>1?a:[]};
+function nextThread(id){const r=st0(id),t=openTo(id),L=THREADS[id];r.ht??=[[],[],[],[],[],[]];const late=(r.tl||[]).filter(t=>now_()-t<180).length>1,left=k=>{const a=L[k].map((_,i)=>i).filter(i=>!r.ht[k].includes(i)&&(L[k][i][0]!=='~'||r.us)),b=a.filter(i=>clockOK(L[k][i],late));return b.length?b:k>1?a:[]};
  const order=[];for(let k=t;k>=1;k--)order.push(k);if(t>1&&hash(now_()|0,7)<.3)order.push(order.shift());for(const k of order){const l=left(k);if(l.length){const i=l[0];return[k,i,parseT(L[k][i])]}}return null}
 async function speak(id,l,e){for(const s of l){if(!s.trim())continue;if(s[0]==='*')await act(s.slice(1).trim(),e==='down'?'':'warm');else await say(id,s,e)}}
 // How each of them takes it when you share, stay quiet, or make a joke, at each depth. g lands, o is fine, b shuts a door.

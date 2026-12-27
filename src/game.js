@@ -4,9 +4,10 @@ const fresh=()=>({look:defLook(),name:'',money:12,food:72,water:80,tire:82,chain
 let S_=fresh(),doll=null,npcDoll={},mode='title',menu=null,near=null,act2=null,cam={x:0,y:0},you={x:0,y:0,a:-Math.PI/2,v:0,ph:0,dir:'back',flip:false,idle:0,jog:0},room=null,drops=[],bellT=-9,busy=false,zone='',zoneT=0,cars=[],anims=[],still=0,scene=null,wx_='clear';
 const save=()=>{try{if(mode==='play'){S_.x=room?room.door.x:you.x;S_.y=room?room.door.y+7:you.y;localStorage.setItem(KEY,JSON.stringify(S_))}}catch(e){}};
 const hasSave=()=>{try{return !!localStorage.getItem(KEY)}catch(e){return false}};
-const load=()=>{try{S_={...fresh(),...JSON.parse(localStorage.getItem(KEY))};if(S_.q===14&&!S_.f.end){S_.q=13;S_.f.danceDay=0}return true}catch(e){return false}};
+const load=()=>{try{S_={...fresh(),...JSON.parse(localStorage.getItem(KEY))};if(S_.q===14&&!S_.f.end){S_.q=13;S_.f.danceDay=0}if(S_.q===22&&S_.f.jt&&!(S_.bag.q_token>0))S_.bag.q_token=1;if((S_.q===18||S_.q===19)&&!S_.bag.tcard)S_.bag.tcard=1;return true}catch(e){return false}};
 const bikeU=()=>({...S_.up,col:S_.col,bag:1,tent:!S_.tent});const redoll=()=>{doll=makeDoll(S_.look,bikeU())};
-const hour=()=>S_.min/60,night=()=>hour()<6.3||hour()>=18.6;
+// the clock runs on past midnight until you sleep, so the day you're having stays the same day; the hour wraps
+const hour=()=>S_.min/60%24,night=()=>hour()<6.3||hour()>=18.6;
 const have=k=>(S_.bag[k]||0)>0,give=(k,n=1)=>{if(n<0&&/^q_/.test(k)&&k!=='q_key')S_.done++;S_.bag[k]=(S_.bag[k]||0)+n;if(S_.bag[k]<=0)delete S_.bag[k]};
 const pay=n=>{S_.money+=n};const note=(s)=>{if(!S_.notes.includes(s)){S_.notes.unshift(s);if(S_.notes.length>40)S_.notes.pop();toast('Noted: '+s,'it_page')}};
 const cap=()=>2+(S_.up.rack?2:0)+(S_.up.basket?1:0);
@@ -17,10 +18,11 @@ let nearLine=null;
 function trailHelp(x,y,ax,ay){let best=null,bd=30;for(const k of['trail','bikeN','bikeS','lakeloop','linear','over','ridge','wild','salt','salt2','lane3','ridge2','balch']){const L=lines[k];for(let i=0;i<L.length;i+=2){const dx=L[i][0]*16-x,dy=L[i][1]*16-y;if(dx>30||dx<-30||dy>30||dy<-30)continue;const d=Math.hypot(dx,dy);if(d<bd){bd=d;best=[L,i]}}}
  if(!best)return null;const[L,i]=best;const s=(d)=>{const j=clamp(i+d*5,0,L.length-1),p=L[j];return[p[0]*16-x,p[1]*16-y]};const f=s(1),b=s(-1),df=f[0]*ax+f[1]*ay,db=b[0]*ax+b[1]*ay;const p=df>=db?f:b,n=Math.hypot(...p);if(n<8)return null;return[p[0]/n,p[1]/n,bd]}
 const surf=(x,y)=>cellAt(x,y);
-const SLIP=[4,-4,8,-8,12,-12,16,-16];
+const SLIP=[4,-4,8,-8,12,-12,16,-16],atBridge=()=>!room&&Math.abs(you.x-960)<50&&you.y>79*16&&you.y<91*16,SLIPB=k=>[1,2,3,4,5,6,7,8].map(i=>i*5*k);
 function move(dx,dy){const r=S_.on?4:3;let hit=0;const t=(x,y)=>room?roomBlocked(x,y):blocked(x,y,r);
+ if(Math.abs(dy)>.05&&atBridge()&&Math.abs(you.x-960)>14){const k=Math.sign(960-you.x)*Math.min(1.4,Math.abs(dy)+.3);if(!t(you.x+k,you.y))you.x+=k;else if(!t(you.x+k,you.y-Math.sign(dy)*2)){you.x+=k;you.y-=Math.sign(dy)*2}}
  if(!t(you.x+dx,you.y))you.x+=dx;else{hit=1;if(Math.abs(dx)>.01){for(const s of S_.on?SLIP:SLIP.slice(0,6))if(!t(you.x+dx,you.y+s)&&!t(you.x,you.y+Math.sign(s))){you.y+=Math.sign(s)*Math.min(1,Math.abs(dx)+.2);hit=.4;break}}}
- if(!t(you.x,you.y+dy))you.y+=dy;else{hit=Math.max(hit,1);if(Math.abs(dy)>.01){for(const s of S_.on?SLIP:SLIP.slice(0,6))if(!t(you.x+s,you.y+dy)&&!t(you.x+Math.sign(s),you.y)){you.x+=Math.sign(s)*Math.min(1,Math.abs(dy)+.2);hit=.4;break}}}return hit}
+ if(!t(you.x,you.y+dy))you.y+=dy;else{hit=Math.max(hit,1);if(Math.abs(dy)>.01){for(const s of atBridge()?SLIPB(Math.sign(960-you.x)):S_.on?SLIP:SLIP.slice(0,6))if(!t(you.x+s,you.y+dy)&&!t(you.x+Math.sign(s),you.y)){you.x+=Math.sign(s)*Math.min(1,Math.abs(dy)+.2);hit=.4;break}}}return hit}
 function input(){let ax=0,ay=0;if(P.down&&!P.ui&&P.moved){if(S_.steer===1){const X=you.x-(room?room.cx:cam.x),Y=you.y-(room?room.cy:cam.y)-10;ax=(P.x-X)/46;ay=(P.y-Y)/46}
   else{let dx=P.x-P.sx,dy=P.y-P.sy,m=Math.hypot(dx,dy);if(m>26){P.sx+=dx*(m-26)/m;P.sy+=dy*(m-26)/m;dx=P.x-P.sx;dy=P.y-P.sy;m=26}if(m>3){ax=dx/22;ay=dy/22}}const m=Math.hypot(ax,ay);if(m>1){ax/=m;ay/=m}}
  if(keys.ArrowLeft||keys.a)ax=-1;if(keys.ArrowRight||keys.d)ax=1;if(keys.ArrowUp||keys.w)ay=-1;if(keys.ArrowDown||keys.s)ay=1;const m=Math.hypot(ax,ay);return m>1?[ax/m,ay/m]:[ax,ay]}
@@ -94,7 +96,7 @@ function world(dt){const sk=shake>0?shake*7:0;if(shake>0)shake=Math.max(0,shake-
    L.push([o.y,()=>{if(hide)g.globalAlpha=.42;foot(o.n+(lit?'_n':''),o.x-X,o.y-Y);if(hide)g.globalAlpha=1}]);if(lit)for(const[a,c]of o.lights)lights.push([o.x+a-X,o.y+c-Y+4,o.lights.length>4?'L22':'L36','#c89a58']);if(o.light)lights.push([o.x-X,o.y-46-Y,'L56'],[o.x-X,o.y-2-Y,'L36','#a07848'])}}
  // the bridge you see from below
  if(X+W>127*16&&X<150*16&&Y+H>207*16&&Y<222*16){for(let x=127.5;x<149.5;x+=3){L.push([210.1*16,()=>spr('trdeck',x*16-X,210*16-Y-12)])}for(let x=130;x<148;x+=5.6){const f=F.trleg;L.push([215.5*16,()=>g.drawImage(img,f[0],f[1],f[2],88,R(x*16-X),R(210.1*16-Y),f[2],88)])}}
- const ex_=extras();{const ad=o=>ex_.push(o);folkExtras(ad);flocks(dt,ad);woodExtras(ad);leifExtras(ad);climbExtras(ad);fireExtras(ad)}for(const e of ex_)L.push([e.y,()=>{if(e.draw)e.draw(e.x-X,e.y-Y);else foot(e.n,e.x-X,e.y-Y,e.flip)}]),e.light&&lights.push([e.x-X,e.y-(e.ly||8)-Y,e.light,e.lc]);
+ const ex_=extras();{const ad=o=>ex_.push(o);folkExtras(ad);flocks(dt,ad);woodExtras(ad);leifExtras(ad);climbExtras(ad);fireExtras(ad);lanternExtras(ad)}for(const e of ex_)L.push([e.y,()=>{if(e.draw)e.draw(e.x-X,e.y-Y);else foot(e.n,e.x-X,e.y-Y,e.flip)}]),e.light&&lights.push([e.x-X,e.y-(e.ly||8)-Y,e.light,e.lc]);
  for(const c of cars)if(inView(c.x,c.y,40)){const ca=Math.cos(c.a),sa=Math.sin(c.a),hz=Math.abs(ca)>.62;L.push([c.y+3,()=>{shadow(c.x-X,c.y-Y+2,hz?27:15);foot(hz?'carside'+c.c:sa<0?'car_u':'car_d',c.x-X,c.y-Y+4,hz&&ca<0);if(c.br>T&&hz){rect(c.x-X-(ca>0?28:-26),c.y-Y-10,3,4,'#ff5040')}if(c.br>T&&!hz&&sa<0){rect(c.x-X-13,c.y-Y-6,6,4,'#ff5040');rect(c.x-X+7,c.y-Y-6,6,4,'#ff5040')}if(c.say>T)emote(c.x-X,c.y-Y-(hz?28:48),'!')}]);if(night()||wx_!=='clear')lights.push([c.x+46*ca-X,c.y-5+30*sa-Y,'L56','#e8d8a0'],[c.x-X,c.y-6-Y,'L22'])}
  for(const p of npcs)if(p.here&&!p.lock)L.push([p.y,()=>person(p,p.x-X,p.y-Y)]);
  if(buddy)L.push([buddy.y,()=>{const x=buddy.x-X,y=buddy.y-Y,a=buddy.a;rideAt(npcRide('ansel'),1,x,y,a,buddy.ph)}]);
@@ -103,12 +105,12 @@ function world(dt){const sk=shake>0?shake*7:0;if(shake>0)shake=Math.max(0,shake-
  L.sort((a,b)=>a[0]-b[0]);for(const l of L)l[1]();
  for(let i=drops.length;i--;){const d=drops[i];d.l-=dt;if(d.l<=0){drops.splice(i,1);continue}d.x+=d.vx*dt;d.y+=d.vy*dt;d.vy+=(d.gr||0)*dt;rect(d.x-X,d.y-Y,2,2,d.c)}
  airDraw();if(aboard)0;else if(S_.up.light&&S_.on){lights.push([you.x+Math.cos(you.a)*42-X,you.y+Math.sin(you.a)*40-14-Y,'L56'],[you.x-X,you.y-14-Y,'L36'])}else lights.push([you.x-X,you.y-14-Y,'L36','#7c6a58']);
- lightPass(lights,sky());if(wx_==='rain')rainFx(.9);if(wx_==='fog')fogFx();leifMist();woodDraw();tunnelDraw();tiredDraw()}
+ lightPass(lights,sky());if(wx_==='rain')rainFx(.9);if(wx_==='fog')fogFx();leifMist();lanternBeam();woodDraw();tunnelDraw();tiredDraw()}
 function person(p,x,y){const f=p.face,side=f==='l'||f==='r',st=p.act==='back'&&f==='back'?(T*1.6|0)%2:0;shadow(x,y,6);if(F[p.id+'_front0'])foot(p.id+'_'+(side?'side':f)+st,x,y,f==='l');needDraw(p,x,y-38)}
 // ---- inside
 function roomBlocked(x,y){const r=room;if(x<8||x>r.w*16-8||y<3.05*16||y>r.h*16-2)return true;for(const s of r.sol)if(x+4>s[0]&&x-4<s[0]+s[2]&&y>s[1]&&y-5<s[1]+s[3])return true;return false}
 function enter(id,door){const d=ROOMS[id];Snd.door();return go(()=>{S_.bikeAt=null;if(id==='home')homeRoom();const r={id,...ROOMS[id],sol:[],door};for(const[n,x,y,o]of d.it){if(o&&o.s===0)continue;const f=F[n];r.sol.push([x*16-f[2]/2+1,y*16-9,f[2]-2,9])}room=r;you.x=r.w*8;you.y=r.h*16-6;you.dir='back';you.idle=1;S_.jump=1;npcStep(0);zone=d.t;zoneT=2.4;Snd.play(roomMusic())})}
-function leave(){const d=room.door;Snd.door();return go(()=>{room=null;you.x=d.x;you.y=d.y+7;you.dir='front';S_.jump=1;npcStep(0);snapCam();zoneT=0;save()})}
+function leave(){if(room.id==='dead')return deadOut();const d=room.door;Snd.door();return go(()=>{room=null;you.x=d.x;you.y=d.y+7;you.dir='front';S_.jump=1;npcStep(0);snapCam();zoneT=0;save()})}
 function roomDraw(dt){const r=room,w=r.w*16,h=r.h*16;rect(0,0,W,H,'#0b1024');const cx=w<W?(w-W)/2:clamp(you.x-W/2,0,w-W),cy=h<H-SB?(h-H)/2+10:clamp(you.y-H/2,0,h-H);r.cx=R(cx);r.cy=R(cy);const X=r.cx,Y=r.cy;
  const FL={wood:['wood3','#a4704a','#94623e'],tile:['#d8d0c0','#c8bca8','#b8a890'],check:['#d8d8e0','#8890a8','#d8d8e0'],conc:['conc','#9c988f','conc2'],dirt:['path2','#a88050','#c09868']}[r.fl];
  // the back wall is a real storey, taller than the tallest person; the other three are cut away so you can see in
@@ -123,7 +125,7 @@ function roomDraw(dt){const r=room,w=r.w*16,h=r.h*16;rect(0,0,W,H,'#0b1024');con
  spr('i_mat',w/2-9-X,h-10-Y);rect(w/2-10-X,h-Y,20,6,n?'navy':'lit2');rect(w/2-11-X,h-Y,1,6,'ink');rect(w/2+10-X,h-Y,1,6,'ink');
  const L=[];for(const[nn,x,y,o]of r.it)L.push([o&&o.fl?-1:y*16,o&&o.id==='dtrain'?()=>deepTrain(x*16-X,y*16-Y):o&&o.dr?()=>DEADART[o.dr](x*16-X,y*16-Y,nn):()=>foot(nn,x*16-X,y*16-Y)]);{const f=roomFire();if(f)L.push([f.y*16+1,()=>{fireArt(f.x*16-X,f.y*16-Y-1,1,.85,0)}])}if(r.keep)L.push([r.keep.y*16,()=>{const k=r.keep,d=keepDoll(k.seed);shadow(k.x*16-X,k.y*16-Y,6);cvs(d[Math.hypot(you.x-k.x*16,you.y-k.y*16)<60?'front0':'front0'],k.x*16-X-12,k.y*16-Y-35)}]);
  for(const p of npcs)if(p.here&&!p.lock)L.push([p.y,()=>person(p,p.x-X,p.y-Y)]);for(const e of extras())L.push([e.y,()=>foot(e.n,e.x-X,e.y-Y,e.flip)]);L.push([you.y,()=>youDraw(you.x-X,you.y-Y)]);L.sort((a,b)=>a[0]-b[0]);for(const l of L)l[1]();
- const li=[[w/2-X,h/2-Y,'L56'],[w/2-X,h/2-Y,'L56','#806040']];for(const[nn,x,y]of r.it)if(/oven|i_stove/.test(nn))li.push([x*16-X,y*16-14-Y,'L56','#ff9c50']);{const f=roomFire();if(f)li.push([f.x*16-X,f.y*16-Y,'L56','#ff9c50'],[f.x*16-X,f.y*16+16-Y,'L56',(T*9|0)%3?'#e08040':'#c87038'])}for(const x of r.win)li.push([x*16-X,30-Y,'L36',n?'#4058a0':'#fff0c8']);lightPass(li,n?[150,140,176]:[236,228,220])}
+ const li=[[w/2-X,h/2-Y,'L56'],[w/2-X,h/2-Y,'L56','#806040']];for(const[nn,x,y]of r.it)if(/oven|i_stove/.test(nn))li.push([x*16-X,y*16-14-Y,'L56','#ff9c50']);{const f=roomFire();if(f)li.push([f.x*16-X,f.y*16-Y,'L56','#ff9c50'],[f.x*16-X,f.y*16+16-Y,'L56',(T*9|0)%3?'#e08040':'#c87038'])}for(const x of r.win)li.push([x*16-X,30-Y,'L36',n?'#4058a0':'#fff0c8']);const dk=r.id==='stage'&&WHO.vivian&&st0('vivian').ch<1;lightPass(dk?[[7.5*16-X,4.6*16-Y,'L36','#c8b0ff'],[you.x-X,you.y-8-Y,'L36']]:li,dk?[70,64,104]:n?[150,140,176]:[236,228,220])}
 const shc={};const shadeH=(c,f)=>shc[c+f]??=(()=>{const[r,g_,b]=rgb(c);return`rgb(${r*f|0},${g_*f|0},${b*f|0})`})();
 const keepDoll=s=>npcDoll[s]??=makeDoll(lookOf(s+3));
 function snapCam(){const[x,y]=camWant();cam.x=x;cam.y=y}

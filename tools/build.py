@@ -1,7 +1,7 @@
 import base64,pathlib,json,re
 d=pathlib.Path(__file__).parent.parent;s=d/'src'
 def q(t):  # typed quotes to printed ones
-    t=re.sub(r'(^|[\s(|])"',r'\1“',t);t=t.replace('"','”');t=re.sub(r"(^|[\s(|“])'(?=\w)",r'\1‘',t);return t.replace("'",'’')
+    t=re.sub(r'(^|[\s(|*])"',r'\1“',t);t=t.replace('"','”');t=re.sub(r"(^|[\s(|“])'(?=\w)",r'\1‘',t);return t.replace("'",'’')
 def lines(f):return [q(l.strip()) for l in (s/'lines'/f).read_text().split('\n') if l.strip()]
 WHO='marit dell june ansel roz teo priya hollis linh graham oona rafael bea tomasz kit celeste omar vivian jonah imani'.split();TH={};n=0
 for w in WHO:

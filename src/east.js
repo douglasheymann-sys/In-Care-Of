@@ -5,7 +5,7 @@ function eastGround(){
  for(const b of[[262,236,11,6],[293,46,11,12],[206,118,7,6],[206,85,6,5],[206,161,6,5],[205,197,6,5],[218,98,6,5],[250,57.6,9,4.4],[264,180,11,6.4],[291,76,6,9],[170,45,8,5]])mb(...b,0);
  for(const b of[[219,149,6.4,5.4],[256,122,11,6.4],[196,209,7,4]])mb(...b,14,.12,[2,3,4]);
  mr(262,231,298,241,0);mr(296,34,308,244,0);
- mr(308,0,TW,246,6);mr(304,2,306.6,246,13);
+ mr(308,0,TW,246,6);mr(304,2,306.6,252,13);
  ml([[216,212],[223,223],[232,231],[238,238],[240,248]],1.8,6,'balch');
  // roads. All of them come round again.
  ml([[127,47],[138,45],[152,49],[166,46.6],[180,50],[194,53],[206,57]],3.6,4,'scapp',[7]);
@@ -27,7 +27,7 @@ function eastPaint(){const side=(L,k,n=[3,1])=>L.forEach((p,i)=>{const q=L[Math.
  for(const n of['scapp','sky','germ','corn']){const L=lines[n];mid(L);side(L,1.55);side(L,-1.55)}
  // US 30: wide bike lanes, because the trucks are wide too
  for(let y=56;y<238;y+=2)dc(300.4,y,2,14,'line');for(let y=36;y<240;y+=.5)for(const x of[298.95,301.95])dc(x,y,1,8,'line');for(let y=44;y<236;y+=13){sym(BIKE,298.2*16,y*16,1);sym(BIKE,302.7*16,(y+5)*16,3)}
- for(let x=303.4;x<326;x+=2)dc(x,68.95,14,2,'line');for(const y of[304.6,305.9])decals.push([y*16,2*16,2,242*16,'grey']);for(const y of[320.6,321.7])decals.push([200*16,y*16,11*16,2,'grey']);westPaint();
+ for(let x=303.4;x<326;x+=2)dc(x,68.95,14,2,'line');for(const y of[304.6,305.9])decals.push([y*16,2*16,2,250*16,'grey']);for(const y of[320.6,321.7])decals.push([200*16,y*16,11*16,2,'grey']);westPaint();
  greenway(284,36,298,39.4,[[285.4,38.2]]);greenway(284,39.4,287.4,52.4)}
 function eastThings(){
  build('f_ranger',269,236.8,{room:'ranger',id:'ranger'});build('f_gate',277.6,236.8,{room:'gate'});build('home3',285,236.8);build('home6',292,236.8);
