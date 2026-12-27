@@ -17,6 +17,12 @@ shut|Is it. | *She puts a tool back on the wall, on its own outline. | Then so's
 told2|Okay. | That's two you've come and said. It doesn't get easier. It does get quicker.
 exsorry|I heard you. | It's not a flat. You don't patch it and ride home. | Come in for the brakes. Don't come in for this.
 exback|Your front wheel's out. | *She holds out her hand for the bike. She hasn't done that since. | Go on. I'm not going to talk about it. I'm going to fix it.
+shy|So. | *She picks up a spoke key. She puts it down exactly where it was. | I've got a customer at three. I don't know what I'm going to say to them.
+shy2|I trued a wheel last night that didn't need it. | It was just somewhere to put my hands.
+again|You said that before. | I'm not saying don't say it. | *She turns the bike the right way up. | I'm saying I've heard it now. I'd like to see it.
+waswe|*Your mug's still on the second hook. She sees you see it. | It's a hook. It's got a mug on it. | …I'd have had to find another mug.
+early2|You said. | *She's gone a bit red. She checks the brake that she's just checked. | Still raining.
+told1|{A}. Over the hill. | *She thinks about it for the length of a spoke. | You came in here and said it. That's all I'd have asked for.
 ## dell
 any|Oh. Oh, that's, yep. | That's just what I'd have, if I'd thought of it.
 any|You went and did that. | I'm going to need a minute. I'm going to go and look at a plank.
@@ -36,13 +42,19 @@ shut|Yep. No, sure. Yep. | *He picks up a pencil. He puts it behind the ear that
 told2|{A}. Okay. You came and told me, though. | I'm going to go and be fine about it. It might take me the afternoon.
 exsorry|You don't have to, that's, no. You do. Thank you. | I've got a clamp on it. That's all. You can't take the clamp off early.
 exback|Hey. I went a whole day, yesterday. | *He looks surprised to have said it. He pulls out the other crate for you, with his foot. | You want a sandwich? It's only a sandwich.
+shy|Hi. | I don't know where I usually stand. | Do I usually stand here?
+shy2|I told the shop. Not a person. I just said it, to the shop. | It went over pretty well.
+again|You said it real nice. You did the last time, too. | *He's got a pencil, and he's drawing a line on a board, and then the same line. | I think I need it to be true for a while. And then I'll come and find you.
+waswe|I've still got the shelf. It's not a sad thing. It's got paint on it. | *He pats it. | I just think about who I measured it for, sometimes, and then I get a can down.
+early2|No, I heard you. I hear you all the time. | I've been saying it back in the truck. I'm getting it level.
+told1|Oh. {A}. Okay. No, I'm, I'm glad you said. | I've been told things late, before. This is a lot nicer.
 ## june
 any|Oh, you! | *She hits you with a dish towel. It's how she says it.
 any|I was just about to do that! I wasn't. I was never going to do that.
 any|*She stops for a whole second. For June, that's a holiday.
 grave|*She's turned off the mixer. You hadn't noticed how loud it always is.
 grave|Come round this side of the counter. | No, come ROUND. That's not a thing that you say to somebody over a counter.
-ex|{A}! Well! I'm thrilled. I'm so thrilled that I burned eleven loaves. | …I'm not thrilled. Give me a week. I'll be thrilled by Thursday week.
+ex|{A}! Well! I'm thrilled. I'm so thrilled that I burned eleven loaves. | …I'm not thrilled. Give me a week. I'll be thrilled by Thursday.
 ex2|{A} doesn't even LIKE cardamom.
 exhi|It's four dollars. | *It's always been three. You pay it.
 extx|I heard about you & {A}!! I'm fine!! I'm making a very big cake about it
@@ -55,6 +67,12 @@ shut|Oh! Okay! | *She turns the sign round on the door, and she turns it back. S
 told2|{A} too? | Right. Okay. I'm going to need a bigger tin. | *She laughs. It's a bit late, and a bit small, but it's hers.
 exsorry|I know you are. You've got the face. | I'm still going to be loud in the back for a bit. | Buy a roll. Buy it like a person buying a roll.
 exback|*There's a bun on the counter with your name on it. It's in icing, and she's spelled it wrong. | I was practicing. | I'm done being sad at you. I'm out of flour for it.
+shy|I burned a tray! | *She's delighted. | I've not burned a tray since I was nineteen! I was standing there with my hand on my own face!
+shy2|I put too much salt in, and Mr. Alvarez said, "Who is it?" | I said, "Who's WHAT?" | He bought two.
+again|I know you are. You've got the sorry voice. I know the sorry voice. | *She breaks a roll in half, and thinks, and gives you the half. | I'm not mad. I'm only counting. I don't like that I'm counting.
+waswe|I still make the cherry one. On Thursdays. | It sells really well! | *She wraps it a bit longer than it needs. | I don't tell anybody whose it was.
+early2|You can't just SAY that, there's a customer! | *There isn't a customer. | …Say it again on the way out.
+told1|{A}! Do they eat? What do they EAT? | *She's already got a bag open. Then she stops, and hugs you with the bag. | You told me. You walked in and TOLD me.
 ## ansel
 any|Hm. | That'll do.
 any|*He nods. He puts his hat back on, and it's a bit straighter.
@@ -74,6 +92,12 @@ shut|Fair enough. | *He looks at the trees, and they get the rest of the convers
 told2|Hm. | Obliged to you for walking up here to say so. | *He's quiet for about a quarter of a mile.
 exsorry|I know it. | Ground's soft yet. Best not to stand on it.
 exback|*He's cleared the snow gate, and he's left it open. He's never left it open. | You could walk down with me. If you were going down.
+shy|I had something. | *He looks at the trees for it. | It was about your. | No. It's gone. It was good, though.
+shy2|I walked home the long way. | I went past my own house.
+again|You did the word at the front, that time. | *He picks a cone up. He looks at both ends of it. | I'd like to go a month without needing it.
+waswe|That's where we saw the owl. | *He doesn't stop there. He slows down, the way that you do for a house you used to live in. | It's a good spot. Still.
+early2|I heard it the first time. | *He's smiling at a stump. | I don't mind hearing it.
+told1|{A}. | *He tries it out, the way he would the name of a tree. | You didn't have to go all round the woods to say it. I'd have.
 ## roz
 any|Look at that. Somebody raised you right, or you raised yourself.
 any|You're going on the good list. | It's a short list. There's a dog on it.
@@ -93,6 +117,12 @@ shut|*She pulls the lever that isn't there, and the door that isn't there closes
 told2|Well, you rang the bell first. I'll give you that. | {A}. All right. Let me sit with it as far as the bridge.
 exsorry|I know. I saw you being sorry right through the window. | I'm not in service today. I'll let you know.
 exback|Get up here. Mind the hip. | I've been mad at better than you, and for longer, and all that I ever got out of it was a sore neck.
+shy|Well, don't stand there looking like that. People will know. | *She has checked the mirror twice. She isn't in a truck.
+shy2|I've been kissed in eleven states, honey, and I drove home last night with the blinker on. | The whole way. Nobody honked. I think they could tell.
+again|That's a good one. I've heard that one from some of the best. | *She turns the radio down, though. All the way. | I'm not going to make you say it a third time. I'm going to watch your hands.
+waswe|You still take that corner wide. | I could tell it was you from the kitchen. | I didn't get up. I just thought, there goes a good one, and I finished my eggs.
+early2|I heard you, trouble. I'm still in the slow lane. | *She winks. It takes her a second to get the eye back open. | I didn't say get off the road.
+told1|{A}. Well, now. | One each side of the hill. I had one each end of I-5, and I never told either one of them. You're a better driver than I was.
 ## teo
 any|*He tucks a flower behind the thing you've just done. It's his way of signing for it.
 any|You thought of me. | You were somewhere, and you thought of me, and you brought it here.
@@ -112,6 +142,12 @@ shut|Oh. Yes. Sorry. | *He says sorry. You notice it, and you can see that he ha
 told2|{A}. Okay. | *He puts a stem in water before he answers. | You always come at the end of the day to tell me. It's kind. I've begun to be a little bit afraid of five o'clock.
 exsorry|I believe you. | I'm not good at the next part. I'd like to not be good at it by myself, for a while.
 exback|*He holds out a bunch. It's got string round it, and no card. | They're only going to waste. | No. That isn't true. I picked them this morning, and I thought, I think I'm all right.
+shy|I've sold everything with the wrong names today. | Nobody minded. A man went home with a bunch of "um."
+shy2|I put on a clean shirt, and then I thought that you'd see it was a clean shirt. | *It's a very clean shirt.
+again|I believe you. I believed you the last time as well. | *He takes the brown leaves off something, one by one. | I'd like to go on being a person who does. So go gently with it.
+waswe|There's one coming up by the back step. I didn't plant it. | You must've dropped the seed. Back then. | I've been walking round it.
+early2|I put that in water. What you said. | It's got a root on it. It's this long. I'm not going to pull it up to show you.
+told1|{A}. That's a nice name to say. | *He ties a knot in some string, and it's a while before he looks up. | Thank you for bringing it yourself.
 ## priya
 any|Is that for ME? | I'm going to cry, and it's nothing to do with you, it's the shift.
 any|You're so awake. | You did that with your whole brain.
@@ -131,6 +167,12 @@ shut|Access denied. Great. Cool. | *She pulls her hood up. She's indoors.
 told2|Okay. {A}. Thank you for the memo. | I mean it. I'd been running the simulation, and in the simulation you never tell me.
 exsorry|I know. I know you are. It doesn't change the reading. | Give me some nights. I process at night.
 exback|So I ran it again without being angry, and it's just a person who got it wrong. | *She hands you half of a vending machine sandwich. | Error bars and all. Sit down.
+shy|Okay, so I haven't slept, and it's not because of work. | I lay there and I smiled at the ceiling. My FACE hurts.
+shy2|I told Beth. I said, "So, there's a person." | She said, "I know, you've been humming in a clean room."
+again|I want to believe that all the way down. I'm at, like, eighty percent. | *She holds her thumb and finger a little way apart. | That bit's not you being sorry. That bit's just Tuesdays. We need some Tuesdays.
+waswe|I found your sock. It's been in the wash with mine for, I don't know, a while. | I'm keeping it. It's not a thing. I've only got the one that matches it.
+early2|I've slept on it four times now. | It keeps being there when I wake up. | …One more. I'm being thorough.
+told1|{A}. Okay. Okay! I'm having a feeling, but it's a clean one. | You told me in the DAYTIME. With your actual face.
 ## hollis
 any|Take a bow. | *They mean it. They wait until you do it.
 any|Now, that's hospitality. | I run a barn. I know it when it walks in.
@@ -139,7 +181,7 @@ grave|*They've laid the bow across their knees. The whole barn's listening. Ther
 grave|I don't have a tune for that. | I'm not going to pretend I have.
 ex|{A} dances on the one. You'll do fine. | I had a slow number put by for us. I'm playing it at a wedding. | It's a good number.
 ex2|I called a waltz on Saturday, and I looked up to see who you'd got.
-exhi|Evening. | *They've started tuning. It was already in tune.
+exhi|Hello. | *They've started tuning. It was already in tune.
 extx|heard about you & {A}. save me a dance. no. don't
 rival|I know who you've been dancing with. {A}. It's all right. | I only call it. I don't get to say who picks who.
 lean|*They're counting you in, under their breath. "And five, and six." Neither of you waits for eight.
@@ -150,6 +192,12 @@ shut|Then bow to your partner. | *They bow. It's a beautiful bow, and it's got a
 told2|That's twice you've come up to the stage and told me. | I'd rather a hard note than a wrong one. Play me the wrong one again and I'm going home.
 exsorry|Accepted. Not finished. | There's a rest there, in the music. You don't get to skip it because it's quiet.
 exback|We're a fiddle short on Friday. | You can't play. I know that you can't play. I'm asking if you'd like to come and stand where the fiddle goes.
+shy|Good evening, ladies and. | No. Hello. It's me. | I've got no idea what I do with my arms.
+shy2|I tried to tell it as a story, in the truck, and it hasn't got a second half. | It's only "and then we did." I told it to myself six times.
+again|You've got good timing. I'll give you that. | *They don't do the voice. | I'm still in the room. I'm by the door, but I'm in the room. Give me a slow one.
+waswe|I don't call the third one anymore. The one that was ours. | Well, I call it. I just look at the clock when I do. | People love it. You always did pick them.
+early2|You did it again. No run-up at all. | *They've got a hand flat on their chest, as if to check for a wallet. | I'm working on my answer. It's only got one line in it.
+told1|{A}. So it's a figure of eight. | *They walk it out on the floor, once round each side, and end up back at you. | I can work with that. You called it before the music started. That's good manners.
 ## linh
 any|*She writes it down. You can't see what. She underlines it.
 any|Yes. | That's a very complete "yes," for her.
@@ -169,6 +217,12 @@ shut|All right. | *She lifts the binoculars. There's nothing out there at all.
 told2|Thank you. | *She writes it down. She writes your name, too, and she underlines it. | Observed at first hand.
 exsorry|I heard. | If you flush something, it does come back to the same place. You've got to sit still, though. And not today.
 exback|*She moves her stool about a foot along. There's a second one behind it. | The grebes are back. | I thought that you'd want to know. I noticed that I thought so.
+shy|I've lost count twice. | It's you. You're standing in it.
+shy2|I wrote you down. In the book. | There wasn't a column. I did it at the edge.
+again|That's the same call as last time. | It was true last time. I could tell. | *She looks out the window for as long as it takes. | I need to hear what you do when you're not calling.
+waswe|You still stop at the third post. | That's where I used to be. | I'm over here now. It's all right. I like that you stop.
+early2|I heard. | I'm letting it land. If I look straight at it, it'll go up.
+told1|{A}. | Some birds winter in one place and summer in another. They aren't lying to either. | But they don't usually say. So, thank you.
 ## graham
 any|Good heavens. | That's extraordinarily decent of you.
 any|I'd got quite used to doing without. | How foolish. Thank you.
@@ -188,6 +242,12 @@ shut|Quite right. None of my business. | *He puts the lid back on the tea. He wa
 told2|You've come and told me yourself. Again. | It's a decent habit, and it's a perfectly horrid quarter of an hour. Thank you.
 exsorry|That's good of you. | The field's closed, I'm afraid. It's only weather. It does lift. One simply can't be made to say when.
 exback|*He's got two cups out. | I found that I'd laid for two, and I thought, well, there we are. | As friends. I'd be glad of it. I'm rather short of them.
+shy|I've put my jacket on inside out. | I noticed at the hangar. I've decided to call it a decision.
+shy2|I said good morning to Leonard, and I told him. | He's a tennis ball. He took it very well.
+again|I know. I do know. | *He folds his handkerchief in half, and then in half again. | At my age one hasn't room for a great many of those. I shall keep this one. Do try not to add to it.
+waswe|I still set out two cups. It's only habit. It was habit before you, too. | *He looks at them both. | I find that I don't mind them. They keep each other company.
+early2|Yes. I've been thinking about what you said. | I've been thinking about it rather a lot. | I'm still sitting down.
+told1|{A}. I see. | *He gives it a proper look, like a chart. | How very decent of you to file it beforehand.
 ## oona
 any|Would you look at that. | *She does look. She gets the lens out.
 any|You're very good. You're terribly good. | I'd have died there, and been interesting to somebody.
@@ -207,6 +267,12 @@ shut|Grand. | *It's the shortest thing that she's ever said to you. She goes and
 told2|Oh, good, you've told me. Oh, I hate it. | No, it's good! I can do both. I can do both of them at once, watch me.
 exsorry|I know that you are, love. | It's under the ground. It'll have to come up when it comes up. You can't be digging at it.
 exback|Look! LOOK. No, down there. | *It's a tiny orange one, on a dead branch. | They come up on the dead bits. I'm not making a point. I am, a bit. Hello.
+shy|I walked straight past a chanterelle. | It was as big as my hand. | I'd say that's you, now, that did that.
+shy2|I made the tea, and I forgot to smell the milk. | I'm grand. I only noticed at the bottom of the cup.
+again|That's a good clean sorry. So was the last one. | *She turns something over with the tip of the knife. | You'd have to dig, is all. I'd have to see what it's growing out of. That takes a season.
+waswe|The brown ones came up again. By the shed. | I never took your name off the jar. | It'd be bad science.
+early2|You said that before, and I put it in the dark, like I told you. | It's doing something. I heard it.
+told1|{A}. Right so. | *She scrapes a bit of dirt off her thumb. | Everything's holding hands with something, down there. You're the first one who ever came up and told me.
 ## rafael
 any|Thank you. | That had a very soft landing.
 any|*He tips his head at it, as if it were the last bar of something.
@@ -226,6 +292,12 @@ shut|Okay. | *He turns a dial all the way down. It wasn't connected to anything.
 told2|Thank you. In your own voice. | It's not my favorite recording. But it's clean.
 exsorry|I got it. All of it. | I'm going to need some room tone, now. That's just silence. You need a lot of it, or you can't put anything together.
 exback|*He takes off one side of the headphones. It's your side. | I've been working on something. It wants somebody to walk in the leaves. | I'd rather that it was your feet.
+shy|I left the machine running, last night. After you'd gone. | It's forty minutes of a man washing one cup.
+shy2|I've been hearing everything. It's very loud, being happy. | I heard a moth.
+again|The words are the same. I listened for that. | *He's turned so that you're on his good side. | It's what's under them. Give me a few days of what's under them.
+waswe|I have a tape with your name on it. I haven't recorded over it. | I haven't played it, either. | I like to know that it's there. It's like a room with the door shut.
+early2|You said it on the right side, this time. | *He taps the ear. | I have it. I'm keeping it somewhere quiet, till I know what it goes with.
+told1|{A}. | *He asks you to say it once more, on the good side. | A chord's only a few people being honest at once. Thank you. I'd have hated to overhear it.
 ## bea
 any|Okay. Wow. Somebody did a thing for the ranger.
 any|*She reaches for a granola bar, to pay you with. She stops, and puts it back, and just says thanks.
@@ -245,6 +317,12 @@ shut|Copy that. | *She's never said that to you before. It's what she says to pe
 told2|Thank you for reporting it. | …I made it weird. I'm glad that you told me. I'm going to go and be weird about it by the culvert.
 exsorry|Received. | That bit of trail's closed for restoration. You just let it alone, and you don't walk on it. It works. It's really annoying how well it works.
 exback|*She's taking down a TRAIL CLOSED sign. She holds it behind her back when she sees you. | That's an actual trail. | …It's both. Have a granola bar.
+shy|I filed a sandwich. | I had my lunch in one hand, and the log in the other, and I filed it. It's under "S."
+shy2|Somebody asked me for the restroom, and I said, "Yes." | I said, "Yes, it's lovely."
+again|I've got a form for that. I'm not joking. "Second notice." | *She doesn't get it out. She squares up a pile of maps. | I'd like you to stay on the trail for a bit. That's all. That's the whole of it.
+waswe|I still look at the rack at six. | It isn't that I'm waiting. It's just on the round. Gate, hut, rack. | It was a good year for the rack.
+early2|I logged it. The last one. I put it under "ongoing." | I'm still on shift. But I've been looking at the clock.
+told1|Okay. {A}. | *She nods for a while. | That's all I need, you know. I just need to know where everybody is. Then I sleep great.
 ## tomasz
 any|*He knocks on it, twice, with a knuckle. It's solid. He nods.
 any|This is good work. | I say this to four people. One is dead.
@@ -264,6 +342,12 @@ shut|So. It's between you and {A}. | And I'm the wall. | *He goes on working. A 
 told2|You climb up here to tell an old man this. Twice. | It takes a strong back. Sit down. No, not so close. There.
 exsorry|I know. | You don't build in frost. The mortar looks good, and it's good for a week. We'll wait for warm.
 exback|Come here. Hold this end. | *It's a string line. You hold it. He looks along it with one eye shut. | Straight. You see? It's warm enough today.
+shy|I have cut one stone since breakfast. It's round. | Nobody asked for a round one.
+shy2|My mother called, and I said, "Nothing's new." | She said, "What's their name?"
+again|Yes. That's how one says it. | *He runs a thumb down the edge of the bench, slowly, as if there was a crack in it. | A wall comes down in one night. You put it up again by hand. I don't mind. But I'd need you to bring the stones.
+waswe|There's still that crooked one in the wall. I walk past it every day. | They asked if I'd like to take it out and set it straight. | I said it's holding up the left side.
+early2|You brought the stone back. The same one. | *He weighs it, or he weighs the air where it'd be. | The ground's better than it was. Not yet. But better.
+told1|{A}. Then there are two plates out for you. | I'm not jealous. I only want to know that you eat, on the other side.
 ## kit
 any|You did that for ME? I didn't even, like, WIN anything!
 any|*They're bouncing. They stop. They hug you, really fast, and they're off again before it's finished.
@@ -283,12 +367,18 @@ shut|Cool. Cool cool cool. | *They're gone. You can hear them all the way to the
 told2|Okay! {A}! You told me! I'm fine! | I'm not fine. I'm eighty percent. That's a really good percent, for me.
 exsorry|I know. Thanks. I've got to not be next to you for a while, though. | It's like an ankle. If I go on it now, I'll just go on it wrong.
 exback|I ran past you twice. Did you see? | And then I thought, that's stupid, I LIKE them. | You want to walk to the gate? Actually walk. I've got a timer.
+shy|I ran here. I ran past here. | I had to come back.
+shy2|My watch asked me if I was okay. | I wasn't doing anything! I was sitting down! I was thinking about your ELBOW.
+again|I heard you. I did. I'm just, I'm doing the breathing. | *They do four in, and four out. | You can be really sorry, and I can still need a flat bit. Let's just do a flat bit.
+waswe|I still do our loop. | I do it the other way round now. It's a totally different loop. | …It's not. It's the same trees.
+early2|I took it for a lap. I took it for, like, nine. | It's still right there when I stop. | That's new. I'm not used to stuff being there when I stop.
+told1|{A}! Okay. Give me a sec. | *They jog to the corner and back. | Okay. I'm good. It's actually a really nice loop. Thanks for not making me find it.
 ## celeste
 any|I'm not certain what one says. | "Thank you," I believe. Yes. That's the one.
 any|*She takes off her glasses, and cleans them. They were clean.
 any|You did that without being asked. | I'd like to know which page you got it from.
 grave|*She's put a slip of paper in her book, and shut it. She never does that. She says she'll always know where she was.
-grave|I shan't correct a word of that.
+grave|I won't correct a word of that.
 ex|{A}. Yes. I saw it in the window of the bakery. The two of you. It was very well framed. | *She squares up some paper.
 ex2|I'd got as far as chapter three. I've left it. It may turn out to be a short story.
 exhi|Can I help you find anything? | *She used to say, "Mind the hinge."
@@ -302,6 +392,12 @@ shut|Naturally. | *She closes the book that she's holding. She does it slowly. I
 told2|Thank you. In person, and in order. | I don't enjoy it. I'd like it noted that I prefer it.
 exsorry|I'm sure that you are. | It's under the weight, now. You don't lift it up to look. That's how you spoil the glue.
 exback|*There's a book on the counter with your name on the slip. | It's a week overdue. I've waived the fine. | I find that I'd rather have you in the shop than be right about you.
+shy|I've bound a chapter in upside down. | I'm going to leave it. Somebody'll come to it in forty years and wonder what happened to me that day.
+shy2|I looked it up. "Smitten." It means "struck." It's the past participle. | I thought, well. That's what it felt like, on the stairs.
+again|You've used that sentence before. It's a good one. It was good in the first edition. | *She closes a book, and keeps her hand on the cover. | I don't want it reworded. I'd like you to go away, and live a few pages that don't need it.
+waswe|I kept your place. | *There's a ribbon in a book, on the shelf by the window. | I don't mean anything by it. One doesn't take a ribbon out simply because nobody's reading.
+early2|You've read me that line before. | *She's taken her glasses off to hear it. | It's holding up. Give me one more chapter.
+told1|{A}. | *She squares a pile of paper that was already square. | I'd rather be told than find it in a second printing. You've saved me that.
 ## omar
 any|Well. Hey. | You're not supposed to look after the operator. It's on a sign.
 any|*He clicks the clicker, once. "That's for you," he says. "That's one."
@@ -321,6 +417,12 @@ shut|Copy. Sure. Please hold the rail. | *There isn't a rail. He's just gone to 
 told2|{A}. Okay. Thanks for telling me on the ground. | *He clicks his clicker, once. | I don't know what that was for. That was for me.
 exsorry|Yeah. I know. I could tell from the way you were standing. | I'm going to be on the other car for a while. You can wave. I'd wave.
 exback|It's a really clear night. You can see all of them. | *He's holding the door. He's been holding it for longer than he's allowed. | Left side window. It's nobody's, it's just the good one.
+shy|Folks, on your left. | *There's nobody on your left. He's only talking to you. | Sorry. I don't know what I say when I'm not saying that.
+shy2|I went up and down thirty-one times today, and I didn't look at a bridge. | A lady asked me what that one's called. I said, "Tall."
+again|Okay. | *His thumb's on the clicker. He doesn't click it. | I believe you. I believed you last time. I just need to feel it hold for a while, in some wind, before I put anybody on it.
+waswe|I still say your light, when I go over. Not out loud. | It's just on the list. River, hospital, that roof. | I like that it's on. I hope it's a good one, over there.
+early2|I had that with me all day, up there. What you said. | It didn't get any smaller. Things usually get smaller.
+told1|{A}. Over the hills. | *He finds the hills. He's always got a window for it. | You can nearly see it from up there. It's okay. I like a big view. I like that I got told.
 ## vivian
 any|Oh, that's lovely. That's a lovely bit of business. | Who gave you that? You made that up?
 any|*She claps, once, with her hands up by her ear, like somebody catching a moth.
@@ -340,6 +442,12 @@ shut|House lights. Out you go. | *She says it nicely. She's already counting her
 told2|Good. You said it out loud, and you said it close. | I hate it. Thank you. Get me some coffee, and don't talk to me until I've finished it.
 exsorry|I know, honey. I heard you coming down the aisle with it. | The show's closed. Let me strike the set. You don't want to be standing there while I'm doing that.
 exback|Who's that? No, don't tell me. You've got the one squeaky shoe. | *She pats the seat next to hers. | Come on. I've missed having somebody to be rude to.
+shy|I've lit the entire second act in pink. | Ruby came out and stood in it. She said, "Who is it?"
+shy2|I walked into a flat this morning. Face first. | It wasn't my eyes, honey. I was thinking.
+again|You read that very well. You read it very well last time. | *She's got her hand up, palm out, the way that she'd hold a cue. | I'm going to stand by. That's not a "no." You know what I'm like at standing by.
+waswe|I still say "door" when you come in. Under my breath. | It was for you to hear, that. So you'd know I'd clocked you. | …I think I only like how it sounds.
+early2|You've come on with that line again. | *She tips her head back, and lets it hit her. | God, you're good in it. Hold. I'm nearly there.
+told1|{A}! Honey, sit down, you look like you're about to faint. | I shared a dressing room with nine women and a python. I can share a hill. | …Thank you for not letting me walk into it.
 ## jonah
 any|Dude. DUDE. | Okay, I'm good. I'm normal. …DUDE.
 any|*He high-fives you, and he holds onto your hand, and he forgets to give it back.
@@ -359,6 +467,12 @@ shut|Oh. Okay. No, yeah. | *He looks round for somebody to yell to. It's a slow 
 told2|Dude. {A}. | Okay, no, you did it right. You did it at the top. It still sucks! It sucks at the top!
 exsorry|Yeah. I know. Thanks. | I'm still counting it, though. It's still, like, one short. I gotta get used to the number.
 exback|Yo! | *It's out before he can stop it. | Okay. I was gonna be cool for another week. I've got a spare helmet. It's got a shark on it. Come on.
+shy|HI! | *It echoes. | …Hi. I had a different one planned. It was gonna be so chill.
+shy2|I fell off a stool, a curb, and a PARKED bike. | It's been, like, the best day.
+again|No, yeah. I hear you. | *He's got a helmet in his hands, and he's turning it round and round. | I'm not gonna do a bit about it. I kind of want to. I just think if I do a bit, then it's fine, and it's not fine yet.
+waswe|I still leave you a gap. In the line. When we all go down. | It's, like, a bike long. | Nobody ever asks. Big Steve just goes round it.
+early2|You SAID it again! | *He's got both of his hands on top of his head. | Okay. Brakes are still on. But I'm, like, really looking at the hill.
+told1|Oh! {A}. Okay. | *He does the face where he's adding something up. | So that's one more person who'd come looking for you. That's, no, that's good. That's kind of how I count.
 ## imani
 any|Mm. | *She looks at what you've done, and she looks at you. She takes her time over both.
 any|I had my mouth open to say, "You shouldn't have." | I've shut it again.
@@ -378,3 +492,9 @@ shut|Is that right. | *She puts her gloves back on, one finger at a time. | Then
 told2|Look at you. All the way up that hill to say a hard thing. | I don't like it any better. I like you a bit better. We'll see which one wins.
 exsorry|I know it. I can see it on you. | You cut a thing back, and it looks dead till spring. It isn't. But nobody gets to stand there and rush it.
 exback|*She throws you a pair of gloves. They're the ones that fit you. She's kept them. | There's a bed wants turning. | I'm not promising you anything. I'm telling you there's a bed.
+shy|I watered the same bed three times. | It's going to drown, and it's going to be your fault.
+shy2|A woman asked me what I put on them to get them to do like that. | I said, "Nothing. I'm just in a mood."
+again|Mm-hm. | *She's still raking. She does the whole row. | A thing can get cut back twice in a year, and still come. I've seen it. But you don't stand over it hollering "grow." You go on home, and come back, and see.
+waswe|I never did give that cutting away. | It's out by the shed. It's doing fine. It didn't ask whose it was. | *She pulls one weed from beside it. | So I didn't tell it.
+early2|I've had a cloth over that since the last time. | *She lifts the edge of something that isn't there, and has a look. | Still green. Hush. Don't crowd it.
+told1|{A}. Across the hill. | *She lets the hose run on the one spot for a bit. | I've got four terraces, honey. I know how to love more than one thing at a time. You keep on telling me the truth like that.

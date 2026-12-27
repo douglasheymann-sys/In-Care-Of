@@ -172,7 +172,7 @@ night1|I sing to it. | The dark. It's got terrible taste.
 night1.2|A ROUTINE? | Right. Well, you can practice it on me, and I'll be terrible, and I'll keep handing you things.
 night1.3|I'd notice. I'd have a loaf left over. | I'd stand there holding it, going, "Well, where are they?"
 night2|You just didn't know which one it was. | You never do. They don't ring any different.
-night3|I'd know by ten to eight. | I put yours aside at half seven, and I look at the door like a dog. | I've not told anyone that. I've told Dell. I've told everyone, actually.
+night3|I'd know by ten to eight. | I put yours aside at seven thirty, and I look at the door like a dog. | I've not told anyone that. I've told Dell. I've told everyone, actually.
 back.before|I had a dream with {k} in it, and you were in charge. | You were very fair.
 back.home|I made something, and it came out like {k}. | I can't explain it. Eat it. You'll see.
 back.love|I haven't forgotten, you know. About {k}. | I'm not bringing it up. I'm just letting you know it's safe where it is.
@@ -960,7 +960,7 @@ ask.why|That bicycle's had an earlier owner. One can always tell. | What's its p
 ask.night|You were on my step, early. You said that you'd been "up anyway." | What gets you up?
 early|I'd like that in the right order. | We're only on about page nine. Would you save it for me?
 early|That's from near the back, I think. | Put a slip in it. I'll want to come to it properly.
-early|*She puts a finger in the place where you've stopped, as if you were a page. | I shan't lose it. I'd only rather read what comes before.
+early|*She puts a finger in the place where you've stopped, as if you were a page. | I won't lose it. I'd only rather read what comes before.
 early|I'd be tempted to tidy that. | I'm trying not to. Bring it to me when I've got over the wish to tidy it.
 early|That's the middle of the book. | One can't start there. One can, but one's always sorry.
 late|You gave me a page, a while ago, and I said that I'd wait. | I've got there now. I've read it. May I say something?
@@ -1235,7 +1235,7 @@ love1.2|At the wedding. | I SANG at mine. We ought to go on the road.
 love1.3|They tilt their heads. | "How are you doing?" As if you were a fern.
 love2.1|It'll look all right for a long time. A cut stem. | You can keep it in water, and change the water, and it'll look lovely.
 love2.2|You were waiting to be picked. | Mm. I know that bench. I've left a dent in it.
-love2.3|You wear a thing until it's only a thing. | I've got a dressing gown. I'm not going to say whose it was. It's a terrible dressing gown.
+love2.3|You wear a thing until it's only a thing. | I've got a bathrobe. I'm not going to say whose it was. It's a terrible dressing gown.
 love3.1|You laughed. | I got home from that dentist's, with the magazine, and I went out to the kitchen, and I looked at those eleven hundred pots. And I thought, "I don't ever have to water another one of you." | I was so happy. I was happy for the entire length of a song. Nobody's ever going to hear that from me but you.
 love3.2|They stood there, and they held out the shears, and they asked you. | And you said, "Don't mind me." | I've said that all my life. I said it at a government desk. I'd like us to make a promise. The next one who asks, we're going to MIND.
 love3.3|Forty dollars. | It wasn't about the ticket. You were cross because you thought there'd be a supper to be cross at. | That's what it is to love somebody. It's being that sure. It's no sin that you were sure.

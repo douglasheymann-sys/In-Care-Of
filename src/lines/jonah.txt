@@ -76,7 +76,7 @@ I rode in the front of the ambulance. They let me do the siren. | They were bein
 There's this ramp at his mom's. Me and like ten guys built it, the first week. | It's a really good ramp. | I've never seen anyone use it. I left before he got home.
 I went every day. For two months. I'd do bits. | He'd laugh. He'd say, "You've got to stop doing bits, man." | And I didn't know how to come in the room without one.
 So one day I didn't go. | And then it was a week. And then it was a really weird amount of time.
-His sister sends a card at Christmas. It's got all of them on it. | He's in the front. He's got this haircut. | I put it in the drawer with the card from last year.
+^His sister sends a card at Christmas. It's got all of them on it. | He's in the front. He's got this haircut. | I put it in the drawer with the card from last year.
 You know how, when it gets quiet, everybody looks at the loud guy? | Like he's in charge of it? | I think I've been on the clock since I was six.
 Everybody says that I'm such a good leader. | I'm just a guy looking backwards.
 I've got a dent in my shin from that night. I don't know what from. | I kind of like it. I touch it when I'm on the train.
@@ -95,12 +95,12 @@ I made a hat for a bell. I tried. It took me all night. | It looks like a raisin
 ## 4
 I'm so tired. | I'm not being funny. I'm so, so tired.
 I don't know who I am if nobody's laughing.
-I can't be at the front. I tried it. | I threw up in a hedge.
+^I can't be at the front. I tried it. | I threw up in a hedge.
 I used to think that if I stopped moving, it'd catch up with me. | It caught up. It was sitting on the end of the bed. | It's kind of just a guy. He looked tired, too.
 You never go, "You're so funny." | You go, "You okay?" | It's SO annoying. I think about it all day.
-What if he's not mad? | I can do mad. I've got a whole thing ready for mad. | What if he just missed me?
+^What if he's not mad? | I can do mad. I've got a whole thing ready for mad. | What if he just missed me?
 I shut my eyes, and it's the curb. | It's this stupid little curb. I've measured it. I went out there with a ruler.
-I dial it, sometimes. I do all the numbers but the last one.
+^I dial it, sometimes. I do all the numbers but the last one.
 I said, "Everybody goes home," so that he'd hear it. | Wherever he was. | It's not a rule. It's a letter.
 You were late, and I was fine. I was totally fine. | I'd only gone out in the van with a flashlight. | I'd only called the hospital twice.
 I love you, and I want to put a light on you. | …I said that out loud. Okay. That's a normal thing to say. People say that.
@@ -124,7 +124,7 @@ You know what I noticed? | I've been talking to you for an hour. I don't know ho
 I love you! | I love you. | …I wanted to do a quiet one. That was the quiet one.
 *He's asleep. He's been asleep for nine hours. He's still got one shoe on. You look at him, for a long time, just breathing, like it's a thing that you found.
 ~Dre says you're too good for me. | He says it, like, every phone call. I'm so happy.
-I went up front. | I went up FRONT. And it's just, there's nobody! It's only the road! Did you KNOW about that?
+~I went up front. | I went up FRONT. And it's just, there's nobody! It's only the road! Did you KNOW about that?
 You're my rule one. You're my light.
 ~He was up on the reservoir with a level. He goes, "Four inches. Four and a quarter." | I said, "I had four." | He said, "You always did measure like a guy who was sorry."
 We got it ground down. The curb. | Imani knew a guy at the city. She said, "What curb?" | It's a ramp now. It's, like, the smoothest thing. We go down it holding hands.
@@ -135,12 +135,12 @@ We had a fight, and I didn't do a bit. | I just stood there and I was wrong. | I
 I like your knees. I don't know if anybody's ever told you. | You've got, like, really honest knees.
 I told my mom that I'm sleeping. | She didn't say anything. I could hear her put down the box. | Like, the actual first aid box. She'd been holding it.
 *He's fixing something at the kitchen table, with his tongue out. He isn't talking. He's been not talking for an hour. He looks up, and he's surprised to see that you're smiling at him.
-Dre came to the shop. He did a lap. He goes, "Your aisles are thirty inches. I need thirty-six." | So we moved the whole shop. At midnight. | He mostly pointed.
+~Dre came to the shop. He did a lap. He goes, "Your aisles are thirty inches. I need thirty-six." | So we moved the whole shop. At midnight. | He mostly pointed.
 I counted. This morning. | One, two. | And I went, "That's everybody." And I went back to sleep.
 Sometimes I put my ear on your back, and it's just going. By itself. And I don't have to DO anything.
 You came down in the dark, and you were yelling the whole way, | and I was standing at the bottom. I was already at the bottom. | I got to watch you come home. I never get that part.
 I got us a bed. | It's not on helmets. It's got LEGS.
-Dre's making a really small table. | He won't say what it's for. | There are two chairs. It's got a cake on it.
+~Dre's making a really small table. | He won't say what it's for. | There are two chairs. It's got a cake on it.
 I told the ride that I'm taking a Sunday off. | You could've heard a pin drop. | Big Steve went, "Do you need an ambulance?"
 Hey. Come here. | No, I just wanted you to come here.
 You're allowed to coast. | I say that to you now. I'm passing it on.

@@ -16,6 +16,10 @@ book|*She writes the date first, then the weather, then M. She puts a small gear
 end|She goes down ahead of you, slowly, with one hand off the bars, held out a little behind her. | *You get it at the second bend.
 top2|Same rock. | *She's brought a rag to sit on. She's brought two.
 end2|Listen. | *It's your freewheel, and hers, ticking nearly together. She's let you hear how close they are.
+start2|You've oiled it. | …Good. Go on, then.
+drop2|*She's not cross, this time. She's walking it, one hand on the saddle. | You go up like somebody's calling you. I don't think you know that you do it.
+late|Yep. | *She hands you her water, though.
+book2|*She turns back to look for the last one. She writes "M. Same company." She underlines "same."
 ## dell
 start|I've got snacks! | I've got a lot of snacks. I might've brought too many snacks.
 up|So my uncle. Has this goat. | Hang on. | I'll tell you. At the. Top.
@@ -34,6 +38,10 @@ book|*He signs it like a delivery slip, and prints his name underneath, and writ
 end|Okay. Okay. I'm going to go down there like I'm carrying eggs. | *He does. Every so often he looks back to see if you're laughing.
 top2|Didn't lie down this time. | Did you see that? I stood here like a guy.
 end2|*He's found out that if you both sing on the way down, the hill joins in on the low notes. He doesn't have any low notes. He does it anyway.
+start2|I only brought the one bag of snacks. | *There's another bag. It's behind him. You can both see it.
+drop2|I got to talking to a guy. On the way up. | *There isn't a guy. | He was really nice about it.
+late|No, no. You're okay. | You could sit with me now, though? That'd about do it.
+book2|*He prints both your names, and draws a small, accurate chair. | In case anybody needs one.
 ## june
 start|Race you! | *She's gone.
 up|I started. Too fast!
@@ -52,6 +60,10 @@ book|*She draws a bun. She writes “sat on” with an arrow.
 end|*She won't go down until you've eaten your half. Then she goes down it screaming, with her feet stuck out, and waits at the bottom looking like nothing happened.
 top2|I've brought it in a tin. | See? I learn.
 end2|*You both forget the tin. It's still up there. There's a note in it by now, probably.
+start2|I'm going to go slowly! | *She goes slowly for about as long as it takes to say it.
+drop2|I sang the whole way so that you'd hear where I was. | Did you hear where I was?
+late|You should! I'm GREAT company! | *She sits down in the road, and pats the bit of road beside her.
+book2|*She draws two buns. One's flat. She gives the flat one legs.
 ## ansel
 start|It's a good one. | It takes its time.
 up|Trillium, there. In the spring.
@@ -70,6 +82,10 @@ book|*He writes “2 people, 1 raven, clear.” Then he crosses out the 2 and wr
 end|*He stops halfway down to show you something. It's only a stump. He stands beside it as if he'd introduced you.
 top2|*He fills his chest up. He looks at you. He shouts. | *It comes back from three places. | …Huh. There she is.
 end2|*You both walk the bikes down. It takes an hour. Nobody mentions that you could be riding.
+start2|Same hill. | *He looks up it. | It won't be, though. It's Tuesday's hill.
+drop2|There was a wren. | You'd gone. I told it about you.
+late|…Well. | You're waiting now.
+book2|*He writes "2 people." He reads it over, and leaves it. He draws one small cone, for the weather.
 ## roz
 start|Honey, I've got one good hip and a bad attitude. | Let's go.
 up|In a truck, this is where you'd lose your coffee.
@@ -88,6 +104,10 @@ book|*She signs for both of you. “I've got the better pen,” she says, “and
 end|I'm going to ride the brakes the whole way, and you're going to say nothing. | *You say nothing. You can hear her smiling. You didn't know that you could hear that.
 top2|Turn me around. No, all the way. | I want to look at the side I always had my back to.
 end2|*She waves at a bus, a long way down. It can't possibly see her. It honks.
+start2|You haul, I'll navigate. | It's up.
+drop2|I've been passed by worse. | I've been passed by a boat.
+late|Honey, I had thirty-one years of nobody waiting. I brought a sandwich.
+book2|*She writes it up like a log. Time in, time out, load: "one (1) good egg."
 ## teo
 start|I should tell you, I've only got the one gear. | It's called "slowly."
 up|That's vine maple. | It only goes red like that where it's had a hard time.
@@ -106,6 +126,10 @@ book|*He presses one of the weeds flat between the pages, next to your letters. 
 end|*He gives you half the weeds to carry. By the bottom you've each got a row of seeds stuck to your sleeve, all the way up.
 top2|That's our one. | *It's a small purple thing, in a crack by the marker. | I put a seed in, last time. I didn't say. In case.
 end2|*He wants to do the last bit in the dark, and by the last bit it is. You ride with your elbows touching, so that you know.
+start2|I've brought one flower, and I'm not going to say who it's for. | *He gives it to you at the second bend.
+drop2|I stopped to look at something. | I'd stopped before that. I just hadn't anything to look at yet.
+late|It's all right. | I'd only like to be asked what I saw.
+book2|*He presses a petal in the page, next to the last one. The last one's kept its color.
 ## priya
 start|I've slept four hours, and I've had two gels. | I'm a GOD.
 up|Did you know your heart's a pump? | Mine's. I can hear mine.
@@ -124,6 +148,10 @@ book|*She writes the time to the second. Then she writes “error bars: us.”
 end|*She stops you at the bend where the town comes into view, and holds your sleeve until every one of the lights that's going to come on has come on.
 top2|I slept. Six hours. I want it noted. | *She writes it in the book.
 end2|You're going to ask me what I'm thinking. | Nothing. Isn't it GREAT?
+start2|I've napped. I've had a banana. I'm a professional.
+drop2|I sat on a rock and I shut my eyes, and I had a whole dream. | You were in it. You were also going too fast.
+late|It's fine. | I waved, though. You should know that there was a wave.
+book2|*She writes the time in twenty-four-hour. Then she writes "DAY," and goes over it until it shows on the next page.
 ## hollis
 start|Ladies and gentlemen, on my left, a HILL. | And on my right, a fool.
 up|One, two, three. | One, two, three. | It's a waltz! It's a horrible waltz!
@@ -142,6 +170,10 @@ book|*They write two names in a hand that belongs on a poster. Then, very small,
 end|*They don't call out to anyone on the way down, not to the kids, not to the dog on the porch. They keep looking over to check that you're still the audience.
 top2|Don't clap. | *They bow, once, to the valley. | All right. You can clap a little.
 end2|*They hum all the way to the bottom. It's the last waltz, and they've slowed it to fit the hill.
+start2|Honor your partner. Honor the corner. | *They bow to the hill. | Now I've got to ride it, haven't I.
+drop2|I did my whole act for a cow. | Tough crowd.
+late|I'd have. | No, I've got nothing. I'd have just liked it. That's all.
+book2|*They write "By popular demand." They cross out "popular," and write in your name.
 ## linh
 start|We'll go before the wind changes.
 up|Listen. | Your tires are in tune.
@@ -160,6 +192,10 @@ book|*She writes you both in the bird list, in the column for pairs.
 end|*She goes down without a sound. At the bottom she holds up four fingers, then points at you. Four things you rode straight past. She tells you every one of them.
 top2|*She pours. She's brought a third cup. She sets it on the wall and doesn't say who it's for. | …It's for whoever turns up.
 end2|*An owl goes over, low, at the first gate. Neither of you says anything until the road's flat. Then you both say it.
+start2|There might be a hawk. | There might not. I'd still like to go.
+drop2|You flushed two jays and a towhee. | I got a good look at them. So, thank you.
+late|Next time. | *She's counting something. She moves over on the rock while she does it.
+book2|*She writes the date, the wind, and "2 observers." She doesn't put a question mark.
 ## graham
 start|Now, then. | It's only a very slow takeoff.
 up|I'd give a great deal for a tailwind.
@@ -178,6 +214,10 @@ book|*He logs it. Departure, arrival, souls on board. “Two,” he says, and he
 end|Follow me down. If I put my arm out, it means I'm happy. | *He puts his arm out at the first corner. He leaves it there.
 top2|I brought a map. | *He opens it, and turns it, and folds it again. | It's only got where I've been.
 end2|*He names the fields for you on the way down, as though you were going to have to land in one. He's picked out a nice one.
+start2|I've had the knee looked at. | It said, "Not again."
+drop2|You were a speck, at one point. | A very handsome speck. I saluted.
+late|Quite all right. | It's a long time since there was anybody to be late for.
+book2|*He writes a proper log entry. "Crew: two. Visibility: excellent." He was looking at you when he put down "visibility."
 ## oona
 start|I'm slow. I'm warning you. | I'm not slow, I just stop.
 up|Hang on! | …No. It's a leaf. Go on.
@@ -196,6 +236,10 @@ book|*She gives the page a sniff first. She draws a mushroom under your letters,
 end|*She finds something on a log at the very first bend. It's dark by the time you get to the second.
 top2|Lie down. Go on. There's room. | *There's a wet leaf under your neck. You don't move it. | That's us going round.
 end2|You've got a leaf on you. | *She takes it off your collar, looks at both sides of it, and puts it in her pocket.
+start2|I'll be looking at the ground. | If I fall over, it was for something good.
+drop2|I found a lovely thing back there, and I'd nobody to show. | *She shows you. It's in her hat.
+late|You should, so. | I'd have given you half of what I found.
+book2|*She writes her name in Latin, and yours in plain. She says that yours doesn't need it.
 ## rafael
 start|Go first. | I'd like to have you on the right.
 up|You change gear just before you need to. | I'd know that click anywhere.
@@ -214,6 +258,10 @@ book|*He holds the microphone to the pencil while you write. “It's a good penc
 end|*He records the whole way down. It's mostly wind. Near the end there's somebody laughing, and it takes you a second to know who.
 top2|I didn't bring it. | *He holds his empty hands out to show you. | If it does something wonderful, we'll just have to remember.
 end2|*You stop where the creek goes under the road. He shuts his eyes. When he opens them, he looks for you first, and then for the creek.
+start2|Let me hear the bottom first. | …Good. Now we can go and see how it's different.
+drop2|You can hear a freewheel for a quarter of a mile, going away. | I hadn't known. I timed it.
+late|I would have liked that. | *He says it without an edge on it. That's what makes it land.
+book2|*He writes down what he can hear. It's a short list. You're on it twice.
 ## bea
 start|Helmet. Water. Somebody knows where we are? | …It's me. I know where we are.
 up|Watch the gravel on the inside.
@@ -232,6 +280,10 @@ book|*She checks the book for litter, and tidies it, and only then writes “B.�
 end|I'm off the clock till that gate. | *She goes through every puddle there is between here and the gate.
 top2|Somebody's carved a heart in the bench. | I have to report that. | *She looks at it a while longer. | …Monday.
 end2|*She forgets her hat. You don't tell her until the bottom. She says that you're under arrest, and then she's got to go back up for it, and you go too.
+start2|I've told the station where we'll be. | I told them not to come.
+drop2|Never leave your party. It's on the sign. I PAINTED the sign.
+late|Copy that. | *She gets her breath. | I'm not writing you up. I thought about it.
+book2|*She fills in every box. Under "Purpose of visit," she writes "none." She looks really pleased with it.
 ## tomasz
 start|I'll arrive. | I don't say when. I'm only saying that you can order for two.
 up|A road's a wall that somebody's laid down for a rest.
@@ -250,6 +302,10 @@ book|*He writes slowly, in good square letters, the way he'd cut them. “This w
 end|*He walks down with you, one hand on the wall. He pats it at the places that he did himself.
 top2|Sit, sit. I'll tell you if the bench is any good. | *He sits next to you. He takes his time over it. | It's quiet. It passes.
 end2|*His knee's bad on the way down, and he takes your arm. At the bottom his knee's fine. He doesn't give you the arm back.
+start2|I had a sit-down this morning, so as to be ready. | I'm fifty. One plans.
+drop2|I was looking at how they'd laid the culvert. | It's very bad. It took me as long as you'd think.
+late|Sit. | A man who's late to supper still gets supper.
+book2|*He prints your names in capitals, with little feet on the letters, as though it was going to be there for a while.
 ## kit
 start|I'm gonna walk my bike. | I'm kidding. I'm gonna go so slow. I promised.
 up|This is SO weird. On a bike you can just, like, look at stuff.
@@ -268,6 +324,10 @@ book|*They write both of your names and then “WALKED BITS”, underlined twice
 end|*They go down it the slow way, with you, and tell you about everything they've run past up here for three years. There's a bench. They never knew there was a bench.
 top2|I set a timer. For sitting. | *It goes off. They look at it. They set it again.
 end2|Race y— | No. No! | *They take your hand and march you down at the pace of a school trip.
+start2|I'm not going to sprint. | I'm telling you, and I'm telling my legs.
+drop2|I walked that bit. ME. | I kind of liked it? Don't tell anybody.
+late|Dude. I've done that to everybody I ever ran with. | It's really not great from back here, is it.
+book2|*They draw two stick people. They're both walking. One of them has an arrow, and the word "RESTING."
 ## celeste
 start|I've read about this hill. | It's got a disappointing middle.
 up|I should say that I've not been on a bicycle since 2009. | It was also a mistake.
@@ -286,6 +346,10 @@ book|*She runs her thumb down the book's spine first. “Whoever sewed this was 
 end|*She stops at the first bend to look back up. She says that she always reads the last page twice.
 top2|*She's got a sandwich in brown paper, folded like a parcel. There isn't any string. | I ran out of string. You're getting to me.
 end2|*There's a rip in her sleeve from the brambles. You wait for her to mind. She puts a finger through it and waggles it at you.
+start2|I've read ahead on this one. | It goes up.
+drop2|I had time to read every sign. | One of them has got an apostrophe that I'll be thinking about until I die.
+late|Yes. You might. | *She gets a clean handkerchief out, and wipes her forehead, and gives you the other half of it to sit on.
+book2|*She reads the whole tin first. All of it. Then she puts, "See above," and both of your initials.
 ## omar
 start|You know, I usually do this in about three minutes.
 up|There's a dip. | …There isn't a dip. I keep on waiting for the dip.
@@ -304,6 +368,10 @@ book|*He counts the names on the page. Then he writes yours, and his, and change
 end|Down's the hard one. | *You go first, and slowly, and you say what's coming. “Bend. Gravel. Bend.” He says them back to you.
 top2|*He stands a foot nearer to the edge than he did last time. He looks at his shoes, and then at you, to see if you saw. | One foot. | That's what I do now. A foot.
 end2|*He only stops twice on the way down. The second time isn't for the hill. He'd just like to stop with you.
+start2|I could've gotten us up there in three minutes. | I know a guy.
+drop2|I could see you the whole way. That's sort of my problem. | I'm really good at watching people get smaller.
+late|I'm right here. | *He says it like it's a stop.
+book2|*He writes the altitude. He draws a line under it, and the two of you standing on the line.
 ## vivian
 start|You go in front. I'm going to stay on your left wheel. | It's because I'm lazy. It isn't. You know what it is.
 up|Talk! Keep talking! I'm steering by you!
@@ -322,6 +390,10 @@ book|*She asks where your letters are, and you put her finger on them. She write
 end|Call it for me. | *So you do, all the way down, bend by bend. She rides at your shoulder. At the bottom she says that it's the best show she's been to in a year.
 top2|Wait. Don't tell me. | *She turns her face one way, then the other. | Sun's there. River's there. You're there. | How'd I do?
 end2|*The light goes while you're coming down. She tells you the color of it, from memory, gel number and all. She's right.
+start2|You're my eyes till the tree line. After that, it's every girl for herself.
+drop2|I followed your wheel till I couldn't hear it. | Then I followed the hill. It only goes the one way.
+late|Then talk to me on the way down. Out loud. All of it. | I'll take that instead.
+book2|*She has you put the pencil on the line for her. She writes it huge. It goes right across your name, and she says, "Good."
 ## jonah
 start|WOO! | …I'm pacing myself.
 up|This is the wrong way! We're going the WRONG WAY! Hills go DOWN!
@@ -340,6 +412,10 @@ book|*He draws a little hill with two dots on top of it. One of the dots has a c
 end|*You wait for him to go, and he doesn't. He's pulled up next to you with a foot on the ground. “After you,” he says. He's never said that at the top of a hill in his life.
 top2|I counted it, on the way up. It's four hundred and something. | I lost count when you did that thing with your water bottle.
 end2|*You go down together with no hands and then, very quickly, with hands. He laughs so hard he has to stop and sit on a wall.
+start2|I made us a playlist! | *It's one song. It's eleven minutes long. It's mostly bells.
+drop2|I counted, back there. | It was just me. It didn't take very long.
+late|It's cool! It's cool. | …I just always check who's at the back, you know? So it was weird that it was me.
+book2|*He draws you both in capes again. This time there's wind.
 ## imani
 start|I'm going to sing. You keep up.
 up|That's a wild rose, there. By the drain. | Look at her. Nobody asked her.
@@ -358,3 +434,7 @@ book|*She writes the two of you down as a cross: her letter, a small ×, and you
 end|*She sings going down, too. It's a different song. She won't tell you what it is, and then at the bottom she says it's about a hill.
 top2|*She's got clippers in her sock. She's tidied up the bramble by the marker before you've got your helmet off. | What? It was going to have somebody's eye out.
 end2|I'm going to say something nice to you at the bottom. | *She takes her time about getting there. She keeps looking over to see you wait for it. | *It's worth it.
+start2|I go at my own pace, and I stop for anything in bloom. | You've been told.
+drop2|I don't hurry for buses. I'm not about to start with you.
+late|You could wait on me now. Go on. Get me my water. | *She lets you. She doesn't lift a finger. She looks like it might be the first time.
+book2|*She presses one leaf in the page. She writes what it is, and where it's from, and who was standing there.

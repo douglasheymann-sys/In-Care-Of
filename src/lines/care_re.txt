@@ -5,10 +5,10 @@ water|*She drinks the whole of it, standing up, looking at you over the top.
 water|That's better than what I had. | I didn't have any.
 rest|I'm not tired. | *She's asleep before you've got the light off.
 rest|Ten minutes. | *It's forty. You don't tell her.
-warm|*She doesn't say a thing. She does hold on to it.
-warm|I'm all right. | …Leave it there, though.
-dry|You did that? | *She goes over and pushes on it, hard, with her thumb. It holds. She nods at it.
-dry|I'd been stepping over that since April.
+warm|[socks/gloves/scarf/blanket/soup/cup/jacket/hat/sweater/bottle] *She doesn't say a thing. She does hold on to it.
+warm|[scarf/blanket/cup/heater/stove/bottle/towel/sweater] I'm all right. | …Leave it there, though.
+dry|[roof/gutter/leak/drain/shelf/tarp/draft/damp/ridgeline] You did that? | *She goes over and pushes on it, hard, with her thumb. It holds. She nods at it.
+dry|[roof/gutter/leak/drain/shelf/tarp/draft/damp/ridgeline] I'd been stepping over that since April.
 mend|It's not how I'd do it. | *She works it back and forth, three times. | It's all right.
 mend|People bring me things to fix. | They don't generally go the other way.
 fuss|Stop hovering. | *She eats it, or drinks it, or wears it. She does it facing the wall.
@@ -23,10 +23,10 @@ water|*He drinks, and you hear it go all the way down, like a bath.
 water|I forget! I talk, and I forget. It's like a tap that's only got the one end.
 rest|I'm good, I'm good, I'm just going to. | *He's gone. He's still got the pencil behind his ear.
 rest|My dad used to say, "Sit down before you're told." | I never knew what he meant. Man, this is a good chair.
-warm|Is this yours? It's got your smell on. | …I'm not giving it back.
+warm|[jacket/scarf/gloves/sweater] Is this yours? It's got your smell on. | …I'm not giving it back.
 warm|I said I was fine, and you just did it anyway. | That's a really good way of doing it.
-dry|You fixed that? YOU fixed that? | *He gets his phone out. He takes a picture. He sends it to someone.
-dry|I've fixed everyone's roof on this street. | I've been standing in my own puddle.
+dry|[roof/gutter/leak/drain/shelf/tarp/draft/damp/ridgeline] You fixed that? YOU fixed that? | *He gets his phone out. He takes a picture. He sends it to someone.
+dry|[roof/gutter/leak/drain/shelf/tarp/draft/damp/ridgeline] I've fixed everyone's roof on this street. | I've been standing in my own puddle.
 mend|Would you look at that. | No, look at it. That's a good join. I'm getting emotional about a join.
 mend|I never get to be the one who holds the light. | I like it over here.
 fuss|I'm blushing. Am I blushing? | I can feel it in my neck.
@@ -40,10 +40,10 @@ water|I'm not even thirsty. | *She drinks all of it. She holds it out for more.
 water|I've been standing next to a sink for nine hours.
 rest|Just while the timer's on. | *You turn the timer off.
 rest|If I sit down, I'll stop. | …Oh. | It's nice, stopping.
-warm|*She puts her whole face in it.
+warm|[scarf/blanket/cup/jacket/sweater/towel/soup] *She puts her whole face in it.
 warm|I'm always hot, and then I'm so cold! Nobody warns you about a door.
-dry|You moved the BOX? | You looked UNDER the box? | …Thank you.
-dry|It's stopped. Listen. | I'd got used to it. I'd written a song to it.
+dry|[move everything] You moved the BOX? | You looked UNDER the box? | …Thank you.
+dry|[roof/gutter/leak/drain/shelf/tarp/draft/damp/ridgeline/pan under] It's stopped. Listen. | I'd got used to it. I'd written a song to it.
 mend|*She turns it on. She turns it off. She turns it on. She hugs it, and then she hugs you.
 mend|Big Tony, say thank you. | He says thank you.
 fuss|Oh, do it again, make a fuss, I LOVE a fuss.
@@ -57,10 +57,10 @@ water|*He drinks, and he looks at the trees, and he drinks again.
 water|There's a creek. | I walk past it all day. I don't know.
 rest|*He takes off his hat. That's how you know it's serious.
 rest|I'll just shut my eyes for the rain. | *It isn't raining.
-warm|*His fingers take a minute to remember how to close.
+warm|[hands/glove/cup/soup/candle/fire/stove] *His fingers take a minute to remember how to close.
 warm|That's. | Yeah.
-dry|*He looks up at it. He looks at it like he'd look at a good tree.
-dry|I'd put one of these up for anybody. | …I hadn't thought of it.
+dry|[tarp/fir/windbreak] *He looks up at it. He looks at it like he'd look at a good tree.
+dry|[tarp/windbreak/string] I'd put one of these up for anybody. | …I hadn't thought of it.
 mend|*He holds it up and turns it to the light. | That'll see me out.
 mend|You didn't have to. | *He puts it on straightaway.
 fuss|It's fine. It's. | *His ears have gone red. | It's fine.
@@ -76,7 +76,7 @@ rest|I'm fine to drive. | You're not driving, you say. You're leaning. | …I'm 
 rest|*She lets her hat down over her eyes. | Wake me up if there's an elk.
 warm|My hip says thank you. | My mouth'll get round to it.
 warm|You're a good kid. | I say that to be annoying. You're not a kid.
-dry|You fixed my door? | I've been driving that puddle to Longview and back for a year.
+dry|[roof/gutter/leak/drain/shelf/tarp/draft/damp/ridgeline] You fixed my door? | I've been driving that puddle to Longview and back for a year.
 dry|I'd thought about it. | I'd thought about it real hard, from the inside.
 mend|Look at that. | I'm legal.
 mend|Walt'd have charged me for that. | And told everybody.
@@ -92,8 +92,8 @@ water|I always say, "Water in the morning, before the sun's on them." | I'm one 
 rest|If I sit down, the stall. | "I'll do the stall," you say. | You don't know the names. | "I'll make them up."
 rest|*He's asleep sitting up, with his hands open on his knees. They look like they're waiting for something to be put in them.
 warm|*You see the color come back. It starts at the wrists.
-warm|They get so cold that I can't feel the stems. | I can feel that.
-dry|You went up there? In this? | *He's got a towel. He's drying you. You'd come to help.
+warm|[hands/glove/cup] They get so cold that I can't feel the stems. | I can feel that.
+dry|[outside/tarp] You went up there? In this? | *He's got a towel. He's drying you. You'd come to help.
 dry|The roses thank you. | I thank you. The roses are just politer about it.
 mend|*He opens and closes them. They whisper. | They haven't sounded like that since they were my mother's.
 mend|It's a small thing. | It's in my hand all day, though. It's the smallest thing, and it's all day.
@@ -108,9 +108,9 @@ water|This is just water. | …Why's it so GOOD?
 water|I've had four energy drinks, and I could hear my hair.
 rest|I'll rest my eyes and tell you about. | *That's it. That's the whole story.
 rest|You sit there and I'll sit here and if anyone comes we're a meeting.
-warm|Oh, it's got SLEEVES. | I've been wearing a lab.
-warm|*She pulls it up over her nose. All you can see is that she's smiling.
-dry|*She takes the plastic bags off her feet. She folds them. She's keeping them. "In case of fashion."
+warm|[jacket/sweater] Oh, it's got SLEEVES. | I've been wearing a lab.
+warm|[scarf/blanket/jacket/sweater] *She pulls it up over her nose. All you can see is that she's smiling.
+dry|[boot/sock/shoe] *She takes the plastic bags off her feet. She folds them. She's keeping them. "In case of fashion."
 dry|I could get you into the clean room for that. | You'd be the driest thing in it.
 mend|You undid the KNOT? | I'd given up on the knot. I'd named the knot.
 mend|I fix things that are the size of a germ. | I can't do a strap. I don't know why. I look at it, and I want to lie down.
@@ -126,9 +126,9 @@ water|They'll clap, but do you know, not one of them's ever brought me a glass o
 rest|I can't sit, there's. | *There isn't. They look round for it. There isn't anything.
 rest|If I shut my eyes, will you still. | "Yes." | You don't know what I was going to ask. | "Yes."
 warm|I dance to keep warm. | I've just realized what I said. I've been saying that for years as if it was funny.
-warm|*They go still inside it. You'd never noticed how much they moved until they stopped.
-dry|*You both listen. No drip. | I'll miss her. She was the only one who could keep time.
-dry|You climbed up there for a BARN? | …For me. Oh. Right.
+warm|[blanket/jacket/sweater/scarf/same coat] *They go still inside it. You'd never noticed how much they moved until they stopped.
+dry|[roof/gutter/leak/drain/shelf/tarp/draft/damp/ridgeline] *You both listen. No drip. | I'll miss her. She was the only one who could keep time.
+dry|[roof/gutter/tarp] You climbed up there for a BARN? | …For me. Oh. Right.
 mend|*They play it. All four strings. They play one long note, and don't do anything clever with it.
 mend|I'd got quite good at playing round the hole. | I think that's most of my act.
 fuss|Ladies and gentlemen, I'm being. | *They stop. They try again. | Thank you.
@@ -142,10 +142,10 @@ water|Oh. | It was on my list. | *She crosses it off.
 water|*She drinks it in small sips, all of it, not looking away from the pond.
 rest|I can't, there's the. | "I'll count," you say. | *She looks at you for a long moment. She gives you the pencil.
 rest|Four minutes. | *She's exact. It's four minutes. She sleeps like a switch.
-warm|*She lifts one foot out of the water, as if she's only just been told it was hers.
-warm|I couldn't feel them. | I'd stopped noticing that I couldn't.
-dry|The log's dry. | *You hadn't meant the log.
-dry|It's quieter under here. | It's louder, but it's quieter.
+warm|[sock] *She lifts one foot out of the water, as if she's only just been told it was hers.
+warm|[sock/hands/glove/feet] I couldn't feel them. | I'd stopped noticing that I couldn't.
+dry|[log] The log's dry. | *You hadn't meant the log.
+dry|[tarp/map/fir/windbreak/log] It's quieter under here. | It's louder, but it's quieter.
 mend|*She puts them up to her eyes. Both eyes. | …There's a whole other side to it.
 mend|You were careful. | I listened to you being careful.
 fuss|Please don't. | *A pause. | You can do it, but do it without the voice.
@@ -159,10 +159,10 @@ water|You've put the milk in after. | *He looks at it. He drinks it. | Do you kn
 water|Nobody's made ME a cup of tea in. | Well. It's very hot. It's a very good, hot cup of tea.
 rest|Just resting my eyes. | *You take the spanner out of his hand. He lets go of it, one finger at a time.
 rest|I don't sleep a great deal. | I seem to be. | *He is.
-warm|*He stops crackling. He's a bit embarrassed about the newspaper. "It's the Telegraph," he says.
-warm|You're very kind. | *He says it to the cuff of it. He's turned the cuff up, very neatly.
-dry|You've been on the roof? | You might have. | Would you please hold the ladder NEXT to me, another time?
-dry|She's dry. | *He pats the wing. He pats you, in just the same way.
+warm|[jacket/blanket/sweater/coat] *He stops crackling. He's a bit embarrassed about the newspaper. "It's the Telegraph," he says.
+warm|[jacket/sweater/coat] You're very kind. | *He says it to the cuff of it. He's turned the cuff up, very neatly.
+dry|[roof/gutter/tarp] You've been on the roof? | You might have. | Would you please hold the ladder NEXT to me, another time?
+dry|[roof/gutter/leak/drain/shelf/tarp/draft/damp/ridgeline/outside] She's dry. | *He pats the wing. He pats you, in just the same way.
 mend|*He puts them on. They're straight. He looks at you. | Ah. There you are.
 mend|I fix them, and they fly off. | It's rather nice to have something fixed, and it stays.
 fuss|Oh, now, really. | Really, you needn't. | …Is there any more?
@@ -176,10 +176,10 @@ water|I've been looking at wet things since eight. | *She drinks the lot.
 water|*It goes down her chin, and into her collar. She's only slightly muddier than before.
 rest|I'll just put my cheek on the moss. | *She's gone. There's a ruler in her hand.
 rest|Ten minutes. If something comes up, wake me. | I mean out of the ground.
-warm|Oh, that's my toes! | I'd forgotten that I'd brought them.
+warm|[sock/feet/brick/bottle/fire/stove] Oh, that's my toes! | I'd forgotten that I'd brought them.
 warm|*She puts her hands inside your sleeves, to the elbow, without asking. They're like two trout.
-dry|It's only rain. | *She comes in under it, though, and she stays there after it's stopped.
-dry|You've put me in a drying rack. | That's fair.
+dry|[tarp/map/fir/windbreak/doorway] It's only rain. | *She comes in under it, though, and she stays there after it's stopped.
+dry|[string/towel/heater/drip] You've put me in a drying rack. | That's fair.
 mend|It focuses! | *She looks at your ear with it. She looks at your ear for some time.
 mend|You've done it with string. | I love it. I won't ever be able to undo it.
 fuss|Ah, don't. I'm grand. | *She's patting your arm, as if it's you who needed it.
@@ -194,9 +194,9 @@ water|*He drinks it, and holds the cup to his ear, as if it might have the sea i
 rest|I'm only resting my ears. | *His ears rest for forty minutes. They snore.
 rest|If you hear a varied thrush, wake me. | *You hear two. You let him sleep.
 warm|You can't hear cold. It's most unfair. | It just arrives.
-warm|*He puts his palms flat on it, and shuts his eyes. | That's a low G, that warmth.
+warm|[cup/soup/stove/bottle/candle/fire/brick] *He puts his palms flat on it, and shuts his eyes. | That's a low G, that warmth.
 dry|The machine first. | *You do the machine first. Then he lets you do him.
-dry|It sounds better from under here. | It sounds like being applauded by very small people.
+dry|[tarp/map/fir/windbreak/log/doorway] It sounds better from under here. | It sounds like being applauded by very small people.
 mend|*He plugs it in, and listens. His shoulders come down an inch. | There's nothing there. That's the nicest nothing I've had all week.
 mend|You soldered that? | You've got very steady hands. I'd heard as much.
 fuss|Please, there's no need to raise your, | …You didn't. I'm sorry. It's only that I thought you'd begun to.
@@ -210,10 +210,10 @@ water|I tell four hundred people a day to drink water. | *She drinks. | Huh.
 water|You checked my bottle. | That's my move.
 rest|I can't, there's a car at the, | *You tell her whose car it is. She sits down as if somebody'd cut a string.
 rest|Fifteen minutes. If the radio goes, | *The radio goes. You answer it. She doesn't wake up.
-warm|I'm not cold. This is just what color I am. | …Okay. Give me that.
-warm|*She stands with her back to it, like a horse. "Don't tell anyone that I'm enjoying this."
+warm|[jacket/scarf/gloves/blanket/cup/sweater/hat/socks] I'm not cold. This is just what color I am. | …Okay. Give me that.
+warm|[fire/stove/heater] *She stands with her back to it, like a horse. "Don't tell anyone that I'm enjoying this."
 dry|The hat does most of it. | *You point out the rest of her. "Yeah," she says. "The rest is on me."
-dry|I've given away six ponchos today. | *She looks at the one that you've got. "That's one of mine," she says.
+dry|[raincoat/map] I've given away six ponchos today. | *She looks at the one that you've got. "That's one of mine," she says.
 mend|I'd got that held on with hope. | You've used a screw. That's a whole other approach.
 mend|You fixed the door. The bad door. | *She gets in through it, and gets out, and gets in again.
 fuss|I'm good. Go and help somebody who's, | No? Okay. | Okay.
@@ -227,9 +227,9 @@ water|Ah. | *He drinks it like a man putting out a small fire.
 water|There's dust in there since the morning. | You've turned it into plaster.
 rest|I'm not asleep. I'm letting the mortar think. | *The mortar thinks for half an hour.
 rest|You've put the good chair for me. | It's my chair. But you've put it.
-warm|Give me the hand first. No. The other one. That one's the bad one. | *You hold it until it opens.
-warm|In my country, this would be a spring day. | *He moves closer to the fire. "I'm not in my country," he says.
-dry|A cap's a roof. | It's a small roof. | *He lets you put up the bigger one.
+warm|[hands/glove/cup] Give me the hand first. No. The other one. That one's the bad one. | *You hold it until it opens.
+warm|[fire/stove/heater] In my country, this would be a spring day. | *He moves closer to the fire. "I'm not in my country," he says.
+dry|[tarp/windbreak] A cap's a roof. | It's a small roof. | *He lets you put up the bigger one.
 dry|Wet stone's beautiful. | A wet mason's only wet. Thank you.
 mend|*He turns it over. He looks for a fault. You wait. | …I'd have used the same screw.
 mend|Who taught you this? | *He puts it in the place where he keeps his father's chisels.
@@ -245,9 +245,9 @@ water|Oh my God. Water. | I keep forgetting that it's, like, the main one.
 rest|I'm just gonna stretch. | *They lie down flat in the road. You move them out of the road. They don't wake up.
 rest|If I sit, I won't get up. | *They sit. They don't get up. It turns out that it's fine.
 warm|I'm not cold when I'm moving. | I'm not moving. | …Oh, WOW, I'm cold.
-warm|*They get the whole of themselves into your jacket. You're still wearing it.
-dry|You can't get wetter than wet. That's, like, science. | *You put the hood up for them. They go quiet. "It's nice in here," they say.
-dry|My shoes are lakes. | *You tip them out. There's a very small frog. Everybody's fine.
+warm|[jacket] *They get the whole of themselves into your jacket. You're still wearing it.
+dry|[raincoat/hood] You can't get wetter than wet. That's, like, science. | *You put the hood up for them. They go quiet. "It's nice in here," they say.
+dry|[boot] My shoes are lakes. | *You tip them out. There's a very small frog. Everybody's fine.
 mend|You sewed it! | With THREAD? | I was going to use tape. I always use tape.
 mend|*They run on the spot to test it. They run on the spot for quite a long time. "It's perfect," they say. "I just got into it."
 fuss|I'm fine! I'm good. I'm, seriously. | *Their eyes have gone to the road.
@@ -292,10 +292,10 @@ water|*She drinks it. She looks at the empty glass as if it had been a rather sh
 water|I poured one this morning. | *You both look at it. There's a brush in it.
 rest|I'll close my eyes until the glue takes. | *The glue took an hour ago.
 rest|*She's asleep sitting up, very straight, with her finger marking her place.
-warm|I'm not cold. | *She's got her hands round it before the end of the sentence.
+warm|[cup/soup/bottle/candle] I'm not cold. | *She's got her hands round it before the end of the sentence.
 warm|It's kept at sixty for the leather. | Nobody's ever asked what I'm kept at.
 dry|Not on the sheepskin! | …I beg your pardon. Thank you. Yes. I'm soaked.
-dry|*She lets you take the wet coat off her shoulders. She holds quite still, like a page being turned.
+dry|[coat up/drip in a line/hang] *She lets you take the wet coat off her shoulders. She holds quite still, like a page being turned.
 mend|You've mended the mender. | There's a joke in that. I'll have it by Thursday.
 mend|*She runs her thumb over it, twice, looking for the join.
 fuss|I'm not a rare item. You needn't use both hands.
@@ -310,9 +310,9 @@ water|*He drinks half, and holds the rest out for you, and doesn't look away fro
 rest|If I sit, somebody'll need a, | *He's asleep. The wheel goes round. Nobody needs a thing.
 rest|Wake me at thirty miles an hour. | *You read him the dial for an hour. It says four.
 warm|It gets you in the ears, up there. | *He lets you do the scarf. He puts his chin up, like a kid at a bus stop.
-warm|*He holds it against his chest, under the jacket, on the side where the phone used to go.
+warm|[cup/soup/bottle/brick] *He holds it against his chest, under the jacket, on the side where the phone used to go.
 dry|I was only out there for a minute. | …It was a bunch of minutes.
-dry|You brought a towel? Up the hill? | You biked a towel up a hill.
+dry|[towel] You brought a towel? Up the hill? | You biked a towel up a hill.
 mend|*He opens it and shuts it, five or six times. | That's been squeaking since May. I'd thought it was me.
 mend|You fixed that while I was talking. | I didn't even see you.
 fuss|I'm okay. Really. I'm the guy who asks if everybody's okay.
@@ -329,7 +329,7 @@ rest|*She's flat on her back, center stage, with her arms out. She's snoring in 
 warm|It's always freezing in a theater. | They heat it with applause.
 warm|What color's the blanket? | *You tell her. She pulls it up to her chin. "Perfect," she says.
 dry|I walked home in that? | I thought it was a sound cue.
-dry|*You do her hair with the towel. She shuts her eyes, and tips her head, and for once she doesn't say anything at all.
+dry|[towel] *You do her hair with the towel. She shuts her eyes, and tips her head, and for once she doesn't say anything at all.
 mend|You taped it! You used MY tape! | You tore it with your teeth. I heard you. I've never been so attracted to anybody.
 mend|*She finds the place with her fingertips. | That's a nice tight wrap. Who taught you?
 fuss|I can find my own MOUTH, honey.
@@ -343,10 +343,10 @@ water|I had an energy drink! | *He looks at the water. "Oh, right," he says. "Th
 water|*He drinks it, wipes his mouth on a cape, and does a small, quiet burp, and says sorry to the cape.
 rest|No, I'm good, I'm good, I'm, | *You catch the wrench on its way down.
 rest|Can you count them? If I lie down? | *You count them. Fourteen. He was gone by six.
-warm|My hands are cold? | *He looks at them. "Oh, dude," he says. "They're BLUE."
+warm|[hands/glove/cup] My hands are cold? | *He looks at them. "Oh, dude," he says. "They're BLUE."
 warm|*He puts the blanket on like a cape. It takes him a minute to put it on like a blanket.
 dry|I'm not wet, I'm AERODYNAMIC. | …Yeah, okay. I'm really wet.
-dry|*You hand him a dry shirt. It's got a wolf on it. He puts his hand on his heart.
+dry|[shirt] *You hand him a dry shirt. It's got a wolf on it. He puts his hand on his heart.
 mend|That's been broken since I got it! I thought that's how it WENT!
 mend|You trued it. You trued it better than me. | *He spins it by his ear with his eyes shut.
 fuss|I'm fine! I'm indestructible! Ow. Don't touch that one.
@@ -360,10 +360,10 @@ water|*She's halfway to pouring it on the seedlings. She stops. She drinks it, l
 water|I tell everybody else. | "Water at the roots, and in the morning." Listen to me.
 rest|There's a tray wants turning. | *You turn the tray. When you look round, she's got her boots off.
 rest|*She sleeps on the peat sacks with one hand open. You've never seen it open before.
-warm|Mm. | You had that by the fire. You thought about it before you came.
+warm|[cup/soup/blanket/bottle/brick] Mm. | You had that by the fire. You thought about it before you came.
 warm|My feet are cold. I didn't say so. | How'd you know that? I never told my feet that they could talk.
-dry|I'm not sugar. | *But she stands there and lets you hang up the coat.
-dry|Put it round the both of us. | It's a big towel. Don't be foolish.
+dry|[coat up/hang] I'm not sugar. | *But she stands there and lets you hang up the coat.
+dry|[towel] Put it round the both of us. | It's a big towel. Don't be foolish.
 mend|You sharpened them. | *She tries the edge on a leaf. It falls without a sound. She looks at you a good while.
 mend|You sewed that glove. | With green thread. You went and found green.
 fuss|All right. I'm not a cutting. You can let go.
