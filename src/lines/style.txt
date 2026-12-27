@@ -120,7 +120,7 @@ wet|You're soaked. High five. | *It makes a noise like a fish.
 match|Whoa. | *They've run into a post. They act as though they were always going to.
 ## town
 local|That's a {R} coat if ever I saw one. | You'll be voting next.
-away|You didn't get that round here. | That's {R}, that is. You can tell by the buttons.
+away|You didn't get that around here. | That's {R}, that is. You can tell by the buttons.
 match|You look nice today. I'm only saying it because it's true.
 loud|I saw that from the end of the street, and I thought, good.
 wet|You want a raincoat, you do. Second Wind's got them.

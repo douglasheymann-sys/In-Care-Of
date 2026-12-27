@@ -150,7 +150,7 @@ ask.home|Who fed you? | It's what I ask instead of "who raised you." It comes to
 ask.love|And was there a somebody? | You can say "mind your own rolls, June."
 ask.why|But why a bike? | You could be in a van. You could be DRY.
 ask.night|You've got four o'clock eyes. | I know them. I see them in the oven door. What is it?
-early|Oh, love. | *She's come round the counter before she's decided to. | I hardly know you. Is this all right? I've got flour on you.
+early|Oh, love. | *She's come right up to you before she's decided to. | I hardly know you. Is this all right? I've got flour on you.
 early|That's a big one for a Tuesday. | I'm honored. I'm going to go and be honored in the walk-in for a second.
 early|*She opens her mouth, and for once nothing's in it. | Hold on to that for me? Till I've stopped being the bakery lady?
 early|I'd only try to feed you. | I know I would. I've got the bun in my hand. Look at me.
@@ -342,7 +342,7 @@ early|Thank you. | I'm not good at it straight away. I'm usually about a season 
 early|*He's tying a bow. He unties it, and he holds the two ends. | Can I be quiet about that for a while? It isn't an empty kind of quiet.
 early|I'd like to be the person you tell that to. | I'm not yet. I'm nearly.
 early|My mother would've known what to say. | I'll ask her. I'll ask the photograph. I'll tell you.
-late|You told me something in the first week. | I've had it in water. I think I know what to say about it now.
+late|You told me something, and I handed you a bucket. | I've had it in water. I think I know what to say about it now.
 before1|I can see that. | You stand like you're waiting to be useful.
 before2|You were giving it away faster than it grew. | My mother would've said, "Leave the roots, for heaven's sake."
 before3|I left my mother with a bad heart, to get change for the parking. | I was gone nine minutes. | People say, "You couldn't have known." I don't think it helps. I think it's being asked what you were doing that helps. You were working. You were tired.
@@ -468,7 +468,7 @@ early|That's a last-dance sort of a thing, and we've barely had the first. | I h
 early|*They tap their foot, once, and they stop it. | That's a slow air. I only know you in jigs.
 early|I'd like to learn that one properly. | You don't sight-read a thing like that. Not in front of the person.
 early|Not for want of caring. | I'd just come in early. I always come in early on the sad ones.
-late|You told me something, right at the start, and I didn't make a joke, and it nearly killed me. | I've thought of what I'd like to say. It isn't a joke either.
+late|You told me something, when I'd hardly learned your name, and I didn't make a joke, and it nearly killed me. | I've thought of what I'd like to say. It isn't a joke either.
 before1|Oh, that's GOOD. | I had you down as a retired bishop.
 before2|You were keeping the beat for the whole room. | Nobody ever asks the drummer how he is.
 before3|"Look after the one by the wall." That was his rule. | I missed one. A lad called Peter. I saw him there, and I thought, next song. | So I start with the wall now. Every time. I think that's all you can do with it. You start with the wall.
@@ -593,7 +593,7 @@ early|My dear. Hm. | I'll put the kettle on. That's not an answer. It's where I 
 early|*He looks at the altimeter. It isn't connected to anything. | I'd rather not try that one without some more hours.
 early|One's instinct is to say something about the weather. | I shall resist it. But I've nothing to put in its place, as yet.
 early|I think that I'd make a hash of it. | Would you file it with me, and we'll go when the ceiling lifts?
-late|You were good enough to tell me something once, and I made tea. | I've been composing a reply. It's taken me some weeks. I've had to throw away several.
+late|You were good enough to tell me something once, and I made tea. | I've been composing a reply. It's taken me some drafts. I've had to throw away several.
 before1|Splendid. | I should think you were a great comfort, or a great nuisance. Both have their uses.
 before1.3|Good Lord. On the telephone. | I'd have been on to you for an hour. I'd have told you about my knee.
 before2|They ground you, you know, after so many hours. We used to complain bitterly. | It never occurred to us that it was a kindness.
@@ -891,7 +891,7 @@ back.love|{K}. | I had it in my hand all the morning, like a small stone. It's g
 back.why|I heard something that needed oil, and I thought, {k}. | I stood up. I'd got all of the way to the road.
 back.night|If it's {k}, tonight, then come and sit. | There's a stool. It's an ugly one, but it's never let anybody down.
 ## kit
-ask.before|You're never late. It's kinda spooky. | What'd you do before?
+ask.before|You're so on time. It's kinda spooky. | What'd you do before?
 ask.home|Who used to pick you up? Like, from stuff? | I'm only asking 'cause you always look at the parking lot.
 ask.love|You had two forks in your bag. | Is there a guy? A girl? A person?
 ask.why|Okay, why the bike? | You could've just run. I'm kidding. Kind of.
@@ -1010,7 +1010,7 @@ night3.1|Forty seconds. | I read the last page first, all my life, so that nothi
 night3.2|You've kept a list. | You know their names. You could've just gone. People do. | A list's not a sentence. It's an index. You could look somebody up.
 night3.3|At ten past two I put down my needle. | I tell myself that it's to rest my eyes. | I hear you brake, and I hear you not come in, sometimes. I'd like to propose a correction.
 back.before|Someone brought in a chart, from the hospital. It'd been used as a bookmark. I thought of {k}.
-back.home|I had to look up "laundromat," for chapter three. It made me think of {k}. | It's in the acknowledgments.
+back.home|I had to look up a word, for chapter three. It made me think of {k}. | It's in the acknowledgments.
 back.love|I was mending a tear, and I found that I was thinking of {k}. | I used the good tissue.
 back.why|There's an old bell on my door. It stuck, today, and I thought of {k}. | I didn't oil it.
 back.night|I woke at three, and I thought of {k}. | I went and wrote down one word. It was yours. I mean that it was about you.
@@ -1072,7 +1072,7 @@ night3.1|Six. | I've got six, and you've got one. I haven't played them, either.
 night3.2|You know what their faces did. | You looked back, then. | A lot of folks don't. I see them, they get off, and they're gone. You could ride back up. It's not a one-way. I ought to know.
 night3.3|Ten past two. | I've got you down. Every day since you came. "Bike. Bell." It's between the wind and the wind. | If you didn't come by, I'd stop the car. I'd stop it myself. I've never told anybody that I could.
 back.before|There was a porter on the ten o'clock, asleep on his feet, and I thought of {k}.
-back.home|The laundromat had a birthday party in it. I thought about {k}. | They'd put a hat on a dryer.
+back.home|That blue house had a birthday party in it. I thought about {k}. | They'd put a hat on the mailbox.
 back.love|I had a couple on who weren't talking. It made me think of {k}. | I dimmed the lights a little.
 back.why|Someone had a squeaky wheel, on the last car, and I thought of {k}. | I wanted to say something, and it was just a stroller.
 back.night|I had a hold tonight, eleven minutes, and I thought about {k}. | It went a lot faster.
