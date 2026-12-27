@@ -5,7 +5,7 @@ share+|All right. | I've got that now. I won't drop it.
 share-|Well. | Pass me that rag.
 share-|Is that today, or a while ago? | …A while ago, then.
 quiet+|*She goes on working. After a bit she hums, one note, not on purpose.
-quiet+|You're restful. | Most people come in here and turn on like a tap.
+quiet+|You're restful. | Most people walk up to me and turn on like a tap.
 quiet+|*She pushes the other stool out with her foot. She doesn't look to see if you take it.
 quiet-|Cat got it?
 joke+|*One corner of her mouth. It's gone before you can point at it.
@@ -34,7 +34,7 @@ quiet+|…You're not going to fix it. | Oh, that's so nice. Everyone's got a lea
 quiet+|*She runs out of words, and looks round for some, and then she just leans on the counter next to you.
 quiet-|You've gone quiet. Is it the bread? Is it me? It's the bread.
 quiet-|SAY something, I'm hearing the fridge!
-joke+|*She has to hold the edge of the counter.
+joke+|*She has to hold on to your arm.
 joke+|I'm putting that on the board. Under the soup.
 joke-|*She laughs. It's a half second late.
 joke-|Ha! | No, it's funny. It's funny.
@@ -235,7 +235,7 @@ joke-|You did the thing that I do. | It's weird from this side.
 5|You say, "I keep looking up to tell you things, and you're already there."
 5|You say you were wrong about being easier to like on the way somewhere. You say it's nice to be wrong.
 ## sign
-marit2|She's cleared the second stool. There used to be a box of brake cables on it.
+marit2|She's cleared a space beside her. There was a box of brake cables there yesterday.
 marit3|There's a mug on the hook next to hers. It's the one you used last time. It's been washed.
 marit4|She turns the sign on the door to Closed. It's the middle of the day. She doesn't mention it.
 marit5|She's got her glasses pushed up, and she looks straight at you, and she forgets to put them back.

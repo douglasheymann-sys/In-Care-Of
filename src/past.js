@@ -3,7 +3,9 @@
 const PDIM=['before','home','love','why','night'],PHIST=Object.fromEntries(PDIM.map(k=>[k,PAST.hist[k].map(s=>{const p=s.split('|');return{l:p[0],k:p[1],d:p.slice(2).map(x=>x.split(' / '))}})]));
 const PMENU={before:'What I did before',home:'Where I grew up',love:'Somebody I loved',why:'Why the bike',night:'What keeps me up'},PMORE={before:'More about before',home:'More about home',love:'More about somebody',why:'More about the bike',night:'More about nights'};
 const pastOf=d=>S_.past?.[d]===undefined?null:PHIST[d][S_.past[d]];
-const tellCap=id=>{const t=tierOf(id);return t>=4?3:t>=2?2:1};
+// somebody who's shared a tent with you doesn't stop knowing you
+const exOf=id=>{const r=st0(id);return !!(r.gn||r.exB||r.ex||r.left)};
+const tellCap=id=>{if(exOf(id)&&!isP(id))return S_.day-(st0(id).exB||S_.day)>=6?3:1;const t=tierOf(id);return t>=4?3:t>=2?2:1};
 const kn_=id=>st0(id).kn??={};
 const pastLeft=id=>PDIM.filter(d=>(kn_(id)[d]||0)<3&&!(st0(id).owe||{})[d]);
 const mine1=s=>new Promise(r=>{dlg={...(dlg||{}),k:'you',s,n:0,t:.05,r,ch:null,hold:0}});
@@ -14,12 +16,13 @@ async function tellPast(id,d,asked){const r=st0(id),L=PAST[id],K=kn_(id);r.pD=S_
  else if(asked&&await ask0('Tell '+pron('{them}',id),'Not today')!==0){await act('It goes by. It’ll come round again.','warm');return}
  const h=pastOf(d);let n=(K[d]||0)+1;
  for(;n<=3;n++){const cap=tellCap(id);S_.min+=4+n*4;if(n===3)Snd.play('close');await meSay(h.d[n-1]);K[d]=n;
+  if(n>cap&&exOf(id)){(r.owe??={})[d]=n;await act(pron(pickOf(['{n} takes that in. “I used to know what I’d do with that,” says {n}. “I’d have put my arm around you. Give me a bit. I’ve got to think of another thing.”','“I’m not sure I’m allowed to answer that one anymore,” says {n}. “I want to. I’ll have to see how.”','{n} starts to reach over, and turns it into something else, halfway.'],idN(id)+n),id),'away');T_(id,.1);save();return}
   if(n>cap){(r.owe??={})[d]=n;await speak(id,L.early[((r.er=(r.er||0)+1)-1)%L.early.length].split('|'),'away');T_(id,.1);save();return}
   await speak(id,hearLine(id,d,n),n>1?'down':'warm');T_(id,.25+.3*n);if(n===3){note(`${NAME(id)} knows, now. Nobody else does, unless you’ve said.`);await go(()=>{S_.min+=15;rest_(6)});break}
   if(n<3&&await ask0(n===1?'Tell the rest':'Tell the thing under that','Leave it there')!==0)break}
  save()}
 // something you said too soon comes back, once they have somewhere to put it
-async function oweTalk(id){const r=st0(id),d=Object.keys(r.owe||{}).find(d=>tellCap(id)>=r.owe[d]);if(!d||r.owD===S_.day)return 0;r.owD=S_.day;const n=r.owe[d];delete r.owe[d];await speak(id,PAST[id].late[0].split('|'),'away');await act(`${PRO[id]===2?'They mean':PRO[id]?'He means':'She means'} ${pastOf(d).k}.`);await speak(id,hearLine(id,d,n),'down');T_(id,1.2);save();return 1}
+async function oweTalk(id){const r=st0(id),d=Object.keys(r.owe||{}).find(d=>tellCap(id)>=r.owe[d]);if(!d||r.owD===S_.day)return 0;r.owD=S_.day;const n=r.owe[d];delete r.owe[d];if(exOf(id))await act(pron(pickOf(['“That thing that you told me,” says {n}. “After. When I didn’t know where to put my arms. I’ve got an answer now.”','{n} says that {they’ve} been thinking about what you said. {n} says that that hasn’t changed, the thinking about what you say.'.replace('{they’ve}',['she’s','he’s','they’ve'][PRO[id]])],idN(id)),id),'away');else await speak(id,PAST[id].late[0].split('|'),'away');await act(`${PRO[id]===2?'They mean':PRO[id]?'He means':'She means'} ${pastOf(d).k}.`);await speak(id,hearLine(id,d,n),'down');T_(id,1.2);save();return 1}
 // they carry it about with them, and it turns up
 async function backTalk(id){const r=st0(id),K=kn_(id),l=PDIM.filter(d=>K[d]>=2&&!(r.owe||{})[d]&&!((r.bk??={})[d]>S_.day-6));if(!l.length||r.bD>S_.day-2||r.pD===S_.day||tierOf(id)<2)return 0;const d=l[(S_.day+r.n)%l.length];r.bk[d]=r.bD=S_.day;const k=pastOf(d).k,K_=k[0].toUpperCase()+k.slice(1);await speak(id,PAST[id]['back.'+d][0].replace(/\{k\}/g,k).replace(/\{K\}/g,K_).split('|'),'warm');T_(id,.3);return 1}
 async function askPast(id){const r=st0(id),l=pastLeft(id).filter(d=>!kn_(id)[d]&&!(r.nay||{})[d]);if(!PAST[id]||!l.length||r.pD===S_.day||S_.day-(r.aD??-99)<1+4*Object.keys(r.nay||{}).length||r.ch<1||r.ex||r.hurt>=.8)return 0;if(heardN(id)<2+3*(5-l.length)||hash(S_.day,r.n+id.length)>.6)return 0;r.aD=S_.day;await tellPast(id,l[(id.charCodeAt(0)+id.length)%l.length],1);return 1}

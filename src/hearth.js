@@ -72,3 +72,33 @@ function cabinBack(ty,morn){rect(0,0,W,ty+4,morn?'#b88a5c':'#4a3426');for(let y=
 // ---- what you see of it out in the world
 function fireExtras(add){if(room)return;for(const p of PITS)if(!p.park&&fireAt('p'+p.i)&&inView(p.x,p.y,60))add({n:'fire'+(T*7|0)%3,x:p.x,y:p.y+1,light:'L56',lc:'#ffb060'},add({n:'x',x:p.x,y:p.y,draw(){},light:'L56',lc:'#a06030'}));if(S_.home&&S_.home.porch){const d=doors.find(d=>d.room==='home');if(d&&inView(d.x,d.y,60))add({n:'lantern',x:d.x-20,y:d.y+4,light:'L56',lc:'#ffc070'})}for(const id of['home','stub1','stub2','lane3']){const d=doors.find(q=>q.room===id);if(d&&fireAt(id)&&inView(d.x,d.y,80))for(let i=0;i<5;i++){const u=(T*.18+i/5)%1;add({n:'x',x:d.x+16+Math.sin(T+i)*3+u*10,y:d.y+1,draw:(x,y)=>{g.fillStyle=`rgba(214,214,224,${(1-u)*.4})`;g.fillRect(R(x-3-u*4),R(y-88-u*40),R(6+u*8),5)}})}}}
 let fsT=0;function fireSound(dt){fsT-=dt;if(fsT>0)return;fsT=.5;const f=room?roomFire()||(room.it.some(i=>i[0]==='i_stove')?1:null):fireNear();Snd.fire(f?(room?.7:.6):0)}
+// ===== The lake dock at sundown, seen from the shore end by somebody standing. Eye 1.6 m up; at the far end of the boards the ruler is 17 px to the metre, so the horizon is 27 px over it.
+let dk_=null;
+function dockDraw(ty){const k=dk_;k.y+=(ty-k.y)*(k.y?.18:1);const hz=R(k.y-96),end=hz+27,wet=k.wet,s=k.s=Math.min(1,k.s+(k.go-k.s)*.012),
+  SKY=wet?['#3a4268','#4a4e74','#5c5a7c','#78687c','#a8807c','#e8a468']:['#4a5aa8','#7a6cb4','#b47ca8','#e08c80','#f0a468','#f8cc78'],n=SKY.length;
+ const band=(y0,h,L,f)=>L.forEach((c,i)=>{const a=R(y0+h*i/L.length),b=R(y0+h*(i+1)/L.length);rect(0,a,W,b-a+1,c);if(i)for(let x=0;x<W;x+=2)rect(x+(i%2),a-1,1,1,c)});
+ band(0,hz,SKY);const sx=R(W*.63),sy=R(hz-24+s*19);
+ if(wet)for(let i=0;i<5;i++){const y=hz*.12+i*hz*.13,o=(T*1.4+i*47)%(W+120)-60;for(let j=0;j<7;j++)rect(o-60+j*22+hash(i,j)*8,y+hash(j,i)*5,30,5,'#343a5c')}
+ else for(let i=0;i<4;i++){const x=(i*61+T*.8)%(W+70)-50,y=hz*(.3+i*.13);rect(x,y,34+i*6,2,i>1?'#f8b088':'#c890b0');rect(x+7,y-2,18+i*3,2,i>1?'#f0a088':'#b484b0')}
+ for(let y=-8;y<=8;y++){const w=Math.sqrt(66-y*y);if(sy+y<hz)rect(sx-w,sy+y,w*2,1,y<-2?'#fff4c8':'#ffe098')}
+ // two ridges of fir, the far one with more air in front of it
+ const ridge=(b,a,c,sd,st)=>{for(let x=0;x<W;x+=st){const h=b+Math.sin(x*.03+sd)*a+Math.sin(x*.011+sd*3)*a,t=hash(x,sd)*st*1.5+st;for(let q=0;q<st*2;q++){const u=Math.abs(q-st)/st;rect(x+q-st/2,hz-h-t*(1-u),1,h+t*(1-u)+1,c)}}};
+ ridge(11,4,wet?'#5a5474':'#94688c',2,4);ridge(4,2.4,wet?'#30304c':'#4c3c60',5,5);
+ // the water is the sky again, upside down and darker, with the hills standing in it
+ band(hz,k.y-hz+8,wet?['#94706c','#5c5670','#444a6c','#363e60','#2c3454']:['#d88c6c','#c07880','#8c6890','#5c5888','#404878']);for(let x=0;x<W;x++)rect(x,hz,1,4+Math.sin(x*.05+2)*2+(x%5===2?3:x%5&1?2:0)*hash(x/5|0,5),wet?'#30304c':'#4c3c60');rect(0,hz,W,1,wet?'#20243c':'#34284c');
+ for(let i=0;i<46;i++){const u=hash(i,3),y=hz+4+u*u*(k.y-hz),d=(y-hz)/96,w=4+d*22,x=(hash(i,9)*(W+40)+Math.sin(T*.5+i)*4)-20;rect(x,y,w,1,i%3?'rgba(255,214,160,.28)':'rgba(30,28,66,.3)')}
+ for(let y=hz+5;y<k.y+6;y+=2+(y-hz>40)){const d=(y-hz)/96,w=(3+d*15)*(1-s*.35)*(.6+hash(y|0,T*3|0)*.7);rect(sx-w+Math.sin(T*2+y)*2,y,w*2,1,d<.3?'#ffe8a8':'#f8c088')}
+ if(wet)for(let i=0;i<34;i++){const y=hz+8+hash(i,T*4|0)*(k.y-hz),x=hash(i+7,T*4|0)*W;rect(x-2,y,5,1,'rgba(255,220,170,.5)')}
+ // the boards. Widths grow with the distance below the horizon, and so do the gaps between them.
+ const cx=R(W*.44),hw=y=>17*(y-hz)/27;for(let y=end;y<k.y+8;y++){const w=hw(y);rect(cx-w-1,y,w*2+2,1,'ink');rect(cx-w,y,w*2,1,wet?'#5c4650':'#8a5a48')}
+ for(let m=0;m<26;m++){const z=(5.6-m*.24),y=hz+27*5.6/Math.max(.9,z);if(y>k.y+8)break;const w=hw(y);rect(cx-w,y,w*2,Math.max(1,(y-hz)/44),'#3c2838');rect(cx-w,y+Math.max(1,(y-hz)/44),w*2,1,wet?'#a07c74':'#d8946c')}
+ for(const[sd,z]of[[-1,5.5],[1,5.5],[-1,3],[1,3]]){const y=hz+27*5.6/z,w=hw(y),q=(y-hz)/27,h=9*q;rect(cx+sd*w-2*q-1,y-h-1,4*q+2,h+5*q,'ink');rect(cx+sd*w-2*q,y-h,4*q,h+4*q,'#4c3440');rect(cx+sd*w-2*q,y-h,4*q,1.4*q,'#e09c70')}
+ // two people from behind, sitting: what you see is the back down to the hip
+ const who=(src,x,h)=>{const o=who.c??=document.createElement('canvas');o.width=20;o.height=36;const c=o.getContext('2d'),w=src.w,H_=h;c.imageSmoothingEnabled=false;c.clearRect(0,0,20,36);src.d(c);c.globalCompositeOperation='source-atop';c.fillStyle='rgba(46,30,72,.42)';c.fillRect(0,0,20,36);c.globalCompositeOperation='source-over';
+   const r=who.r??=document.createElement('canvas');r.width=20;r.height=36;const e=r.getContext('2d');e.clearRect(0,0,20,36);e.drawImage(o,0,0);e.globalCompositeOperation='source-in';e.fillStyle='#ffc880';e.fillRect(0,0,20,36);const Y=end+3-H_+R(Math.sin(T*1.1+x)*.4);g.drawImage(r,0,0,20,H_,R(x-w/2)+1,Y-1,20,H_);g.drawImage(o,0,0,20,H_,R(x-w/2),Y,20,H_)};
+ rect(cx-15,end+2,12,2,'rgba(20,12,40,.4)');if(k.two)rect(cx+4,end+2,12,2,'rgba(20,12,40,.4)');
+ const me=doll.back0;who({w:me.width,d:c=>c.drawImage(me,0,0)},cx-9,Math.min(24,me.height-9));
+ if(k.two){const f=F.marit_back0;who({w:f[2],d:c=>c.drawImage(img,f[0],f[1],f[2],f[3],0,0,f[2],f[3])},cx+10,20);rect(cx-1,end-2,4,7,'ink');rect(cx,end-1,2,5,'#4c8058');rect(cx,end-2,2,1,'#e0c088')}
+ // cattails on the near bank
+ for(const[x,h,q]of[[6,54,0],[15,70,1],[24,46,2],[W-8,66,3],[W-19,48,4],[W-30,58,5]]){const b=k.y+6,o=Math.sin(T*.8+q)*1.5;for(let i=0;i<h;i++)rect(x+o*(i/h)*(i/h),b-i,1,1,'#2c2c44');rect(x+o-1,b-h-1,3,13,'ink');rect(x+o,b-h,1,11,'#7c4c3c')}
+ if(wet)for(let i=0;i<40;i++){const h=hash(i,4);rect(h*W,(hash(i,2)*k.y+T*170*(1+h*.4))%k.y,1,4,'rgba(200,206,240,.45)')}}

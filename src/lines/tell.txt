@@ -34,7 +34,7 @@ warm|The heater in the cab's gone. She's got a road map tucked in her shirt.
 dry|There's a towel along the bottom of the truck door. It's wet at one end.
 mend|One of the marker lights is hanging by its wire. She keeps not looking at it.
 ## teo
-food|There's an orange on the counter that he's been about to eat since ten.
+food|There's an orange that he's been about to eat since he got up.
 water|He's watered every single thing on that stall but one.
 rest|He's holding on to the edge of the stall. He's telling somebody about tulips, with his eyes shut.
 warm|He's had his hands in cold water since five. They've gone the wrong color.

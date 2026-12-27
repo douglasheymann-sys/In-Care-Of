@@ -1,5 +1,5 @@
 ## marit
-any|Hm. | *She doesn't say thank you. She does move her stool, so that you can get by.
+any|Hm. | *She doesn't say thank you. She does move over, so that you can get by.
 any|You didn't have to do that. | …You did it right, though.
 any|*She looks at it, and then at you, as if she were checking for play.
 grave|*She puts the tool down. She doesn't pick up another one.
@@ -41,7 +41,8 @@ home|I trued it. | *She doesn't mean a wheel. | It'll never run like one that ha
 agn|{A}. Again. | *She checks your brakes. They're fine. She checks them. | Good.
 pend|Heard about {A}. | *She pulls a stool out with her foot. | I'm not going to say anything. You can sit there while I don't.
 gone2|No. | I trued it once. You can only pull a spoke so many times. | Go on. Before I offer to look at your chain.
-part|Okay. | *She picks up a rag, and there's nothing on her hands. | Did you ride here to say that? In this? | …Okay. That's something.
+part|Okay. | *She picks up a rag, and there's nothing on her hands. | You could've let me finish the hub. | …No. I'd only have been happy for another hour, and wrong.
+parto|Okay. | *She looks for something to do with her hands. There's only your handlebar, so she straightens it. | You could've waited till I'd got a wrench. | …No. Okay. I'd rather have it now.
 ## dell
 any|Oh. Oh, that's, yep. | That's just what I'd have, if I'd thought of it.
 any|You went and did that. | I'm going to need a minute. I'm going to go and look at a plank.
@@ -130,6 +131,7 @@ agn|you're BACK on? You and {A}? | I'm not going to scream. I'm going to go in t
 pend|I heard about {A}. | *She doesn't ask. She puts something warm in your hand, and closes your fingers on it. | I'm not glad. I checked, in case I was. I'm not.
 gone2|I can't do the cheerful one twice. | *She isn't cheerful. It's the first time you've seen her whole face. | I want you to eat. I want somebody else to see that you do.
 part|Is it, did I? No. Don't tell me. No, tell me. No. | *She's folding a clean towel into smaller and smaller squares. | You came in the front and everything. | Okay. Take a loaf. I mean it, or I'll have nothing to do with my hands.
+parto|Is it, did I? No. Don't tell me. No, tell me. No. | *She's got flour on her sleeve, all the way out here. She brushes at it, and it only gets longer. | I was going to tell you about a loaf. I had this whole thing about a loaf. | You'd better eat something tonight. That's not me being nice. That's just, please.
 ## ansel
 any|Hm. | That'll do.
 any|*He nods. He puts his hat back on, and it's a bit straighter.
@@ -217,7 +219,8 @@ home|I sat up last night with the scanner on, and I caught myself listening for 
 agn|Back with {A}. Uh-huh. | I've gone back for a hat before now. I never regretted the hat.
 pend|Word is you and {A} are through. | I'm not going to do the bit. I had a bit. | Get your feet up. That's an order.
 gone2|That's two, sweetheart. | I give everybody two. Walt got two. | I'm not mad. I'm just out.
-part|Well. | *She turns the radio down, and then she turns it off. You've never heard it off. | You looked me in the eye. You'd be amazed how few do. | Go on, get. I've got crying to do, and I do it ugly.
+part|Well. | *She turns the radio down, and then she turns it off. You've never heard it off. | I'd got you down for the long haul. I don't often misread a load. | Go on, get. I've got crying to do, and I do it ugly.
+parto|Well. | *She looks past you for a while, the way you do at a long grade. | I'd got you down for the long haul. I don't often misread a load. | Go on, get. I've got crying to do, and I do it ugly.
 ## teo
 any|*He tucks a flower behind the thing you've just done. It's his way of signing for it.
 any|You thought of me. | You were somewhere, and you thought of me, and you brought it here.
@@ -306,6 +309,7 @@ agn|You and {A} replicated? | That's huge. That almost never happens. Don't touc
 pend|So I heard about {A}. | I've got a whole face for telling people things. I don't want to use it on you. | Can we just get a soda and sit in my car?
 gone2|I ran it again. That was the whole point of again. | It came out the same. | I'm going to go and be sad at work, where it's dark, and there's a hum.
 part|Oh. Oh, okay. That's a real, you're doing the real one. | *She sits down on the nearest thing. It's a cooler. | I give people bad news all night, and nobody's ever done it to me standing that close. | You did it right. I hate it. You did it right.
+parto|Oh. Oh, okay. That's a real, you're doing the real one. | *She sits down right where she is, on the ground, like somebody'd cut a string. | I give people bad news all night. I always wonder what they look at. | It's your shoes, it turns out. I'm just going to look at your shoes for a second.
 ## hollis
 any|Take a bow. | *They mean it. They wait until you do it.
 any|Now, that's hospitality. | I run a barn. I know it when it walks in.
@@ -438,6 +442,7 @@ agn|I gather that you and {A} are, ah. Airborne again. | Jolly good. No, I mean 
 pend|I was sorry to hear about {A}. | I've put a sugar in that. You don't take it. I thought that you might, today.
 gone2|I shan't make a speech. I made one last time, and I rather liked it. | A second go-around is quite proper. One doesn't do a third. One diverts. | Safe home.
 part|Ah. Yes. I see. | *He turns his cup so that the handle's square to the table. | You've been very decent about it. I do wish you'd been a bit less decent. I could have been cross. | Would you mind awfully going first? I'd like to have the door to look at.
+parto|Ah. Yes. I see. | *He looks up. There isn't anything up there. He goes on looking. | I'd rather thought we had the height for it. One always does. | Would you mind awfully going first? I'd like to be the one who stays and sees you off.
 ## oona
 any|Would you look at that. | *She does look. She gets the lens out.
 any|You're very good. You're terribly good. | I'd have died there, and been interesting to somebody.
@@ -570,6 +575,7 @@ agn|I understand that you and {A} have reopened. | Good. I'd left it on the boar
 pend|I was told about {A}. | I don't have a form for it. I looked. | *She gives you her own sandwich, both halves. | Sit in the truck a while. The heater's on.
 gone2|I reopened it once. I signed for it. | It's washed out in the same place. I don't put people on a trail like that. That includes me. | I'm closing it. I'm the one who has to be able to sleep.
 part|*She takes the keys off her belt, and looks at them, and puts them back. | You came in person. During hours. | I'd like it noted that I'm not all right. And I'd like it noted that you did that properly.
+parto|*She takes the keys off her belt, and looks at them, and puts them back. | I'm off duty. I want that understood. I'm hearing this as me. | …I don't have a procedure for being the one who's lost. | I'd like it noted that I'm not all right.
 ## tomasz
 any|*He knocks on it, twice, with a knuckle. It's solid. He nods.
 any|This is good work. | I say this to four people. One is dead.
@@ -614,6 +620,7 @@ agn|You and {A}. The wall is up again. | I see it from the road, this kind of th
 pend|They told me, about {A}. | In my country we would bring you soup now, and nobody would say anything for one hour. | I have soup. I have one hour.
 gone2|I left one stone out. You remember? | It was not that I was afraid. It was that one. It was the one that holds. | So. I will not build it three times. I'm too old, and you are too dear to me.
 part|*He puts the chisel down. He lays it straight. | You come and say it in the doorway. | Good. No, it's not good. But it's how it's done. In the doorway, with the hat in the hand. | Go carefully on the step. I haven't fixed the step.
+parto|*He looks at his hands. He turns them over. There's dust in all the lines. | So. You say it standing, with your hat off, where I can see you. | Good. No, it's not good. But it's how it's done. | I will walk home the long way. Don't you walk with me.
 ## kit
 any|You did that for ME? I didn't even, like, WIN anything!
 any|*They're bouncing. They stop. They hug you, really fast, and they're off again before it's finished.
@@ -657,7 +664,7 @@ home|Okay so I ran this morning and I got to the split and I went the old way ar
 agn|You and {A}?! Again?! | I did a lap. I heard, and I did a whole lap.
 pend|Hey. I heard about {A}. | I'm not going to make you do anything. I had like nine ideas, and I threw them all out. | We could just lie on the ground.
 gone2|I stayed. I want you to know that I actually stayed. | And I'm not running right now. I'm walking. It's way harder. | Bye. God. Okay. Bye.
-part|*They're not moving. You've never seen that before. | Usually I'm the one who, yeah. | It really sucks from here. I should call, like, five people. | Thanks for not just fading out on me.
+part|*They're not moving. You've never seen that before. | Usually I'm the one who, yeah. | It really sucks from here. I should call, like, five people. | Can I still wave? If I see you? I'd want to wave.
 ## celeste
 any|I'm not certain what one says. | "Thank you," I believe. Yes. That's the one.
 any|*She takes off her glasses, and cleans them. They were clean.
@@ -702,6 +709,7 @@ agn|You and {A}. A second edition. | They're generally better. The first ones ar
 pend|I'd heard, about {A}. I've been wondering how to put it, and I see that I've put the kettle on. | One needn't be cheerful. I've a very dull book. I could read it at you.
 gone2|I reread it, you know. One shouldn't expect a different ending, and one always does. | I don't lend a book a third time. | You may keep the ribbon.
 part|*She takes her glasses off. She doesn't clean them. She holds them. | Well. That's a sentence with a full stop in it. | I spent eleven years with someone who couldn't write one. | Thank you. I'd like the shop to myself now, I think.
+parto|*She takes her glasses off. She doesn't clean them. She holds them. | Well. That's a sentence with a full stop in it. | I spent eleven years with someone who couldn't write one. | I believe that I'll stand here a minute. You go on. I've lost my place.
 ## omar
 any|Well. Hey. | You're not supposed to look after the operator. It's on a sign.
 any|*He clicks the clicker, once. "That's for you," he says. "That's one."
@@ -745,7 +753,7 @@ home|So I got off. | I was at the bottom, end of shift, and I always ride it onc
 agn|I saw two lights on at {A}'s. I mean, I look at everybody's. But I saw it. | I rang the thing. I'm not supposed to ring the thing.
 pend|I heard about {A}. | You don't have to talk. You can ride it around with me. | There's a bit in the middle where it doesn't feel like it belongs to anybody. I'll go slow there.
 gone2|I got off for you. | And I've been standing at the bottom, and I looked up, and it was going without me. | I'm going to get back on. I'm okay up there. I know what I'm doing up there.
-part|*He's got his hand on the rail, and there isn't a rail. | Okay. End of the line. | Sorry. I make that joke all day. It's never been about anything. | Thanks for telling me to my face. Most people just wave.
+part|*He's got his hand on the rail, and there isn't a rail. | Okay. End of the line. | Sorry. I make that joke all day. It's never been about anything. | Can I still look for your light? When I go over? I won't click. I'll only look.
 ## vivian
 any|Oh, that's lovely. That's a lovely bit of business. | Who gave you that? You made that up?
 any|*She claps, once, with her hands up by her ear, like somebody catching a moth.
