@@ -7,14 +7,14 @@ const hasSave=()=>{try{return !!localStorage.getItem(KEY)}catch(e){return false}
 const load=()=>{try{S_={...fresh(),...JSON.parse(localStorage.getItem(KEY))};return true}catch(e){return false}};
 const bikeU=()=>({...S_.up,col:S_.col,bag:1,tent:!S_.tent});const redoll=()=>{doll=makeDoll(S_.look,bikeU())};
 const hour=()=>S_.min/60,night=()=>hour()<6.3||hour()>=18.6;
-const have=k=>(S_.bag[k]||0)>0,give=(k,n=1)=>{S_.bag[k]=(S_.bag[k]||0)+n;if(S_.bag[k]<=0)delete S_.bag[k]};
+const have=k=>(S_.bag[k]||0)>0,give=(k,n=1)=>{if(n<0&&/^q_/.test(k)&&k!=='q_key')S_.done++;S_.bag[k]=(S_.bag[k]||0)+n;if(S_.bag[k]<=0)delete S_.bag[k]};
 const pay=n=>{S_.money+=n};const note=(s)=>{if(!S_.notes.includes(s)){S_.notes.unshift(s);if(S_.notes.length>40)S_.notes.pop();toast('Noted: '+s,'it_page')}};
 const cap=()=>2+(S_.up.rack?2:0)+(S_.up.basket?1:0);
 // weather is fixed by the day, so everyone sees the same rain
 const weather=()=>S_.f.fair&&S_.f.fair[S_.day]&&hour()>5?'clear':S_.day===1?(hour()>17?'rain':'clear'):['clear','rain','fog','clear','clear','rain'][hash(S_.day,5)*6|0];
 // ---- riding. The bike has a heading and a speed; your thumb says where you would like to go.
 let nearLine=null;
-function trailHelp(x,y,ax,ay){let best=null,bd=30;for(const k of['trail','bikeN','bikeS','lakeloop','linear','over','ridge']){const L=lines[k];for(let i=0;i<L.length;i+=2){const dx=L[i][0]*16-x,dy=L[i][1]*16-y;if(dx>30||dx<-30||dy>30||dy<-30)continue;const d=Math.hypot(dx,dy);if(d<bd){bd=d;best=[L,i]}}}
+function trailHelp(x,y,ax,ay){let best=null,bd=30;for(const k of['trail','bikeN','bikeS','lakeloop','linear','over','ridge','wild','salt','salt2','lane3','ridge2','balch']){const L=lines[k];for(let i=0;i<L.length;i+=2){const dx=L[i][0]*16-x,dy=L[i][1]*16-y;if(dx>30||dx<-30||dy>30||dy<-30)continue;const d=Math.hypot(dx,dy);if(d<bd){bd=d;best=[L,i]}}}
  if(!best)return null;const[L,i]=best;const s=(d)=>{const j=clamp(i+d*5,0,L.length-1),p=L[j];return[p[0]*16-x,p[1]*16-y]};const f=s(1),b=s(-1),df=f[0]*ax+f[1]*ay,db=b[0]*ax+b[1]*ay;const p=df>=db?f:b,n=Math.hypot(...p);if(n<8)return null;return[p[0]/n,p[1]/n,bd]}
 const surf=(x,y)=>cellAt(x,y);
 function move(dx,dy){const r=S_.on?4:3;let hit=0;const t=(x,y)=>room?roomBlocked(x,y):blocked(x,y,r);
@@ -62,7 +62,7 @@ function npcStep(dt){const h=hour();for(const p of npcs){if(p.lock)continue;let 
  if(S_.jump)S_.jump=0}
 const dist2=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
 // Ansel (or whoever) riding along beside you
-let buddy=null;function buddyStep(dt){const b=buddy;if(!b)return;if(b.over){if(room||T-b.over>40||Math.hypot(you.x-b.x,you.y-b.y)>230){const n=npcs.find(n=>n.id===b.id);if(n)n.lock=0;buddy=null;S_.jump=1}return}const L=lines.trail;const p=L[Math.round(b.i)];const tx=p[0]*16,ty=p[1]*16+5;const d=Math.hypot(you.x-tx,you.y-ty),yi=nearestI(you);if(d>900||room){npcs.find(n=>n.id===b.id).lock=0;buddy=null;S_.jump=1;return}const lead=(b.i-yi)*b.s;let want=d>220?0:lead>9?45:lead<-6?165:Math.max(56,you.v*1.02);if(d>150)want=lead>0?0:170;b.v+=(want-b.v)*Math.min(1,dt*2);const st=b.v*dt/ (16/3);b.i=clamp(b.i+b.s*st,0,L.length-1);b.x=tx;b.y=ty;b.ph=(b.ph||0)+b.v*dt/8.5;const q=L[clamp(Math.round(b.i+b.s*3),0,L.length-1)];b.a=Math.atan2(q[1]-p[1],q[0]-p[0]);
+let buddy=null;function buddyStep(dt){const b=buddy;if(!b)return;if(b.over){if(b.li<b.lines.length&&T-b.over>1.4){b.li=b.lines.length;bark(b.id,b.lines[b.lines.length-1])}if(room||Math.hypot(you.x-b.x,you.y-b.y)>250){const n=npcs.find(n=>n.id===b.id);if(n)n.lock=0;buddy=null;S_.jump=1}return}const L=lines.trail;const p=L[Math.round(b.i)];const tx=p[0]*16,ty=p[1]*16+5;const d=Math.hypot(you.x-tx,you.y-ty),yi=nearestI(you);if(d>900||room){npcs.find(n=>n.id===b.id).lock=0;buddy=null;S_.jump=1;return}const lead=(b.i-yi)*b.s;let want=d>220?0:lead>9?45:lead<-6?165:Math.max(56,you.v*1.02);if(d>150)want=lead>0?0:170;b.v+=(want-b.v)*Math.min(1,dt*2);const st=b.v*dt/ (16/3);b.i=clamp(b.i+b.s*st,0,L.length-1);b.x=tx;b.y=ty;b.ph=(b.ph||0)+b.v*dt/8.5;const q=L[clamp(Math.round(b.i+b.s*3),0,L.length-1)];b.a=Math.atan2(q[1]-p[1],q[0]-p[0]);
  b.t=(b.t??2)-(d<64&&you.v>20?dt:0);if(b.t<0&&b.li<b.lines.length){bark(b.id,b.lines[b.li++]);b.t=5.4}if(b.i<=0||b.i>=L.length-1||Math.abs(b.i-b.end)<4){const f=b.done,n=npcs.find(n=>n.id===b.id);b.over=T;b.v=0;if(n)n.lock=1;f&&f()}}
 const nearestI=o=>{let k=0,bd=1e9;const L=lines.trail;for(let i=0;i<L.length;i+=3){const d=Math.hypot(L[i][0]*16-o.x,L[i][1]*16-o.y);if(d<bd){bd=d;k=i}}return k};
 // overheard talk floats over whoever is talking

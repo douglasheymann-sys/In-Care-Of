@@ -68,3 +68,38 @@ rest|"Just resting my eyes," he says. He's standing up.
 warm|He's got newspaper up his jumper. He crackles.
 dry|There's a bit of roof missing over the wing. He's holding an umbrella over the aeroplane.
 mend|He's taped his spectacles. They're on at a slant. He's got his head at a slant, to match.
+## oona
+food|There's a tin of soup by her knee. It hasn't been opened. She's turned it round so that she can read the back.
+water|She's licking her lips, and then she's licking the rain off a leaf, as if that was the same thing.
+rest|She's asleep with her eyes open. The pencil's gone off the edge of the page, and on down her leg.
+warm|Her hands have gone the color of the inside of a mushroom. She's sitting on them, one at a time.
+dry|Her hat's stopped being a hat. It's more of a sponge with a view.
+mend|The hand lens has come out of its frame. She's holding it in with her thumb, and she's only got one other thumb.
+## rafael
+food|His stomach makes a noise, and he turns to look for the bird.
+water|He clears his throat, and then he checks the meter to see how it looked.
+rest|He's got the headphones on, and they aren't plugged into anything.
+warm|He's breathing on the microphone to keep it warm. He hasn't thought of doing his hands.
+dry|His coat's round the recorder. The recorder's fine.
+mend|There's a cable held together with a clothespin. He's standing very still, so that it'll stay that way.
+## bea
+food|There are nine granola bar wrappers on the dash, and she's giving the tenth to a kid.
+water|She's telling a man in sandals to drink more water. Her own bottle's on the hood. It's got a spider in it.
+rest|She's leaning on the gate. If you opened the gate, she'd go with it.
+warm|She's given away her gloves. You can see them, going off up the trail, on somebody else.
+dry|The rain's running off her hat, and down the back of her neck. She's holding a tarp over the sign-in book.
+mend|The truck's good door has stopped being the good one. She's getting out through the window, as if she liked it.
+## tomasz
+food|His lunch is on the wall, in a cloth, with a stone on it. It's been there since noon. The stone's very well chosen.
+water|There's dust in his beard, and dust in his voice.
+rest|He's leaning on the shovel. He's been leaning on it for a long time, for a man who doesn't lean.
+warm|He's got the bad hand inside his shirt, like Napoleon. He sees you looking, and he stands up straighter, like Napoleon.
+dry|He's dressed for the rain in 1970.
+mend|The handle of his father's hammer has split. He's wound his own bootlace round it. His boot's open.
+## kit
+food|They're eating a packet of ketchup. It's just the ketchup.
+water|They've stopped sweating. They think that's good. It isn't good.
+rest|They ran past you, and turned round, and ran past you again. They didn't know that it was you twice.
+warm|They're bouncing. It isn't the happy one. Their lips are blue.
+dry|There's a noise when they walk like somebody eating soup.
+mend|The sole's come off one shoe. It's flapping. They've started saying hello to it.

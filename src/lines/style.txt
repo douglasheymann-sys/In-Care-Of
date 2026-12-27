@@ -78,6 +78,46 @@ match|There's nothing on you that I'd take off the list.
 cold|You're not dressed. | I mean, you're dressed. You're not dressed for OUT.
 wet|My dear, you're wet through. | There's a blanket. It's been washed. It smells of aeroplane, I'm afraid.
 match|You look as if somebody'd packed for you who loved you. | …Did you do that yourself?
+## oona
++wild|You could lie down in that, and I'd lose you. | That's the nicest thing I say about a coat.
++old|That's got years in it. | Is that a mend? Oh, that's a gorgeous mend.
+-loud|You're like a fly agaric. | It's a compliment! It's just also a warning.
+-neat|It's lovely. | *She's holding both of her hands out to the sides, so that they won't touch it.
+cold|You've gone the wrong color, love. You've gone blewit.
+wet|You're coming up nicely.
+match|I'd draw you, in that. I'd get the color wrong, and I'd mind.
+## rafael
++soft|That makes no sound at all. | Turn round? …None. That's a remarkable garment.
++neat|You've ironed that. | I can hear it. It's a crisp sort of a silence.
+-sport|You sound like a bag of chips. | A very fast one.
+-loud|*He's put his glasses on to look at it. He takes them off again. | It has a lot of treble.
+cold|Your teeth are in six-eight.
+wet|You squelch. | It's a lovely squelch. I'd have paid for that, once.
+match|I don't usually look at clothes. | I'm looking.
+## bea
++sport|I could see you from a helicopter. | I'm not flirting. That's a safety thing. It's a bit of both.
++work|That's got pockets. | That's got pockets in the pockets. Who ARE you?
+-old|Is that warm? It doesn't look warm. | It's got a hole in it that's shaped like Idaho.
+-soft|It's so pretty. | You go out there in that, and I'm going to find it on a bush.
+cold|Nope. Here. Arms up. | *You're wearing a ranger's fleece before you've agreed to it.
+wet|I've got a poncho in the truck that has your name on it. | It says "Visitor." But I meant you.
+match|I had a whole safety talk, and it's gone.
+## tomasz
++work|This is a coat for a person who does something. | The elbows are honest.
++old|My uncle had one. He was buried in it. | It's good. It's very good. He looked wonderful.
+-loud|I can see you from Gdańsk.
+-sport|It's plastic? | You're wearing a bag. It's a handsome bag.
+cold|In that? In November? | You're either in love, or from Florida.
+wet|Come under. Stone dries. You don't.
+match|*He looks at you, and he straightens his cap. | I should have shaved, he says.
+## kit
++sport|YES. Okay. Those are fast sleeves.
++loud|I love that. | I'd see you coming round the bend, and I'd go, "There's my guy."
+-old|Is it heavy? | It looks like it's got a sofa in it.
+-neat|You look like you're gonna fire somebody. | You look great! I just feel like I've got a meeting.
+cold|You're blue! Jump. Come on. Jump with me. | It works! It kinda works.
+wet|You're soaked. High five. | *It makes a noise like a fish.
+match|Whoa. | *They've run into a post. They act as though they were always going to.
 ## town
 local|That's a {R} coat if ever I saw one. | You'll be voting next.
 away|You didn't get that round here. | That's {R}, that is. You can tell by the buttons.

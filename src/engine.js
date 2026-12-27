@@ -15,8 +15,10 @@ const fonts={};function fontImg(col){if(fonts[col])return fonts[col];const c=doc
  return fonts[col]=c}
 // the few letters the font sheet lacks are a plain letter with a mark over it
 const ACC={233:101,237:105,225:97,241:110};for(const k in ACC)G[k]=G[ACC[k]];
+// quarters and halves, for a road that measures itself
+const FRA={188:['X.....X...','XX...X....','.X..X.....','.X.X..X.X.','...X..X.X.','..X...XXX.','.X......X.'],189:['X.....X...','XX...X....','.X..X.....','.X.X..XX..','...X....X.','..X....X..','.X....XXX.'],190:['XXX...X...','.XX..X....','..X.X.....','XX.X..X.X.','...X..X.X.','..X...XXX.','.X......X.']};for(const k in FRA)G[k]=10;
 const tw=s=>{let a=0;for(const c of s)a+=G[c.codePointAt(0)]||3;return a};
-function text(s,x,y,col='cream',al){if(al==='c')x-=tw(s)/2;if(al==='r')x-=tw(s);x=R(x);const f=fontImg(col);for(const c of s){const k=c.codePointAt(0),p=F['f'+(ACC[k]||k)];if(ACC[k]){if(k===241)rect(x+1,y+1,3,1,col);else{rect(x+2,y+1,1,1,col);rect(x+3,y,1,1,col)}}if(p)g.drawImage(f,p[0],p[1],p[2],p[3],x,R(y),p[2],p[3]);x+=G[k]||3}}
+function text(s,x,y,col='cream',al){if(al==='c')x-=tw(s)/2;if(al==='r')x-=tw(s);x=R(x);const f=fontImg(col);for(const c of s){const k=c.codePointAt(0),p=F['f'+(ACC[k]||k)];if(ACC[k]){if(k===241)rect(x+1,y+1,3,1,col);else{rect(x+2,y+1,1,1,col);rect(x+3,y,1,1,col)}}if(FRA[k])FRA[k].forEach((r,j)=>{for(let i=0;i<10;i++)if(r[i]==='X')rect(x+i,y+1+j,1,1,col)});if(p)g.drawImage(f,p[0],p[1],p[2],p[3],x,R(y),p[2],p[3]);x+=G[k]||3}}
 const wc=new Map();function wrap(s,w){const k=w+s;if(wc.has(k))return wc.get(k);const o=[];let l='';for(const q of s.split(' ')){const t=l?l+' '+q:q;if(tw(t)>w&&l){o.push(l);l=q}else l=t}if(l)o.push(l);if(wc.size>300)wc.clear();wc.set(k,o);return o}
 function para(s,x,y,w,col,lh=11){const l=wrap(s,w);l.forEach((q,i)=>text(q,x,y+i*lh,col));return y+l.length*lh}
 function box(x,y,w,h,fill='navy',edge='cream'){x=R(x);y=R(y);w=R(w);h=R(h);rect(x+2,y,w-4,h,'ink');rect(x,y+2,w,h-4,'ink');rect(x+3,y+1,w-6,h-2,edge);rect(x+1,y+3,w-2,h-6,edge);rect(x+3,y+2,w-6,h-4,fill);rect(x+2,y+3,w-4,h-6,fill)}

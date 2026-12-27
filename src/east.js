@@ -34,13 +34,13 @@ function eastThings(){
  build('f_store',204,121.6,{room:'ridge'});build('home1',204,88);build('home5',204,164);build('home7',203,199.6);
  build('f_shed',220.5,148.4,{room:'shed'});build('f_hut',219,97.6,{room:'hut'});build('cab',269,178.6,{room:'lane3'});
  build('f_yard',293,46.6,{room:'yard'});build('f_slip',293,51.9,{room:'slip'});build('f_hall',292,35.7);build('home0',298.4,35.7);build('home2',280.6,47.4);build('home4',281,54);
- add('van',246.6,58,{sh:14,sw:52,id:'van'});add('stonehouse',246,233.4,{sh:20,sw:74,id:'stoneh'});add('tank',291,74,{sh:20});add('tank',291,80.6,{sh:20});
+ add('van',246.6,55.6,{sh:14,sw:52,id:'van'});add('stonehouse',246,233.4,{sh:20,sw:74,id:'stoneh'});add('tank',291,74,{sh:20});add('tank',291,80.6,{sh:20});
  add('brtower',310,73.4,{sh:6,sw:40});add('brtower',322,73.4,{sh:6,sw:40});add('lgate',328,69.6,{sh:10,id:'brclosed'});add('bench',328.4,66.2,{sh:5});
  add('lgate',263.4,232.6,{sh:4,sw:20});add('lgate',259.8,66.8,{sh:4,sw:20});
- for(const[n,x,y]of[['sg_leif',266.4,233.4],['sg_leif',250.6,64.6],['sg_wild',226.6,63.8],['sg_wild',219.4,246.4],['sg_germ',209.6,54.6],['sg_sky',215.6,63.4],['sg_linn',289.6,57.6],['sg_salt',215.4,118.4],['sg_salt',294.4,117],['sg_lane3',216,176.8],['sg_corn',218.6,243.6],['sg_scap',198,49.6],['sg_scap',134,42.6]])add(n,x,y,{sh:4});
+ for(const[n,x,y]of[['sg_leif',267.4,230.2],['sg_leif',250.6,64.6],['sg_wild',226.6,63.8],['sg_wild',219.4,246.4],['sg_germ',209.6,54.6],['sg_sky',215.6,63.4],['sg_linn',289.6,57.6],['sg_salt',215.4,118.4],['sg_salt',294.4,117],['sg_lane3',216,176.8],['sg_corn',218.6,243.6],['sg_scap',198,49.6],['sg_scap',134,42.6]])add(n,x,y,{sh:4});
  add('tap',273,236.5,{sh:4,id:'tap'});add('fixit',264.6,237,{sh:4,id:'fix'});add('tap',208.4,121.8,{sh:4,id:'tap'});add('fixit',253,58,{sh:4,id:'fix'});add('tap',288.6,46.8,{sh:4,id:'tap'});add('tap',262.6,176.6,{sh:4,id:'tap'});
- add('kiosk',273.4,241.6,{sh:6,id:'board3'});add('bench',281,241.8,{sh:4});add('bench',207.4,206,{sh:4});add('picnic',270.4,232.6,{sh:8});add('bench',262.4,125,{sh:4});add('bench',246.4,60.2-.6,{sh:4});
- for(const[x,y]of[[261,183.4],[262,119.6],[250,232.8],[223.4,151.4],[251.6,56.4]])add('firepit',x,y,{sh:6});
+ add('kiosk',273.4,241.6,{sh:6,id:'board3'});add('bench',281,241.8,{sh:4});add('bench',207.4,206,{sh:4});add('picnic',270.4,232.6,{sh:8});add('bench',262.4,125,{sh:4});add('bench',250,55.4,{sh:4});
+ for(const[x,y]of[[261,183.4],[262,119.6],[250,232.8],[223.4,151.4],[253.6,56]])add('firepit',x,y,{sh:6});
  for(const[x,y]of[[258.8,183.8],[263.2,183.6],[264.2,120],[248,231.2]])add('log',x,y,{sh:4});
  for(const[x,y]of[[204,60.4],[215,82],[208.6,110],[215.8,132],[208.4,150],[214.6,170],[208.6,186],[215,204],[210,226],[222,57.6],[270,55.4],[284,59],[288.6,43],[297.2,48],[297.2,66],[297.2,96],[297.2,120],[297.2,150],[297.2,180],[297.2,210],[266.8,236.9],[282,236.9],[266,241.8],[290,241.8]])add('lamp',x,y,{sw:4,sh:3,light:1});
  for(const[k,x,y]of[[0,267,237.2],[2,280.4,237.2],[1,290,52.2],[0,296,52.2],[2,205.8,121.8]])add('flowers'+k,x,y,{s:0});

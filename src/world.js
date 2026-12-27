@@ -79,7 +79,7 @@ function greenway(x0,y0,x1,y1,ends=[],skip=[]){const hz=x1-x0>y1-y0,L=hz?x1-x0:y
  for(let q=3;q<L-2;q+=8){const p=(hz?x0:y0)+q;if(no(p))continue;const cx=(x0+x1)/2*16,cy=(y0+y1)/2*16;if(hz){sym(BIKE,p*16,cy-3,0);sym(SHAR,p*16+22,cy-3,1)}else{sym(BIKE,cx-5,p*16,0);sym(SHAR,cx-3,p*16-9,0)}}
  for(let q=7;q<L-3;q+=11){const p=(hz?x0:y0)+q;if(no(p))continue;HUMP.push(hz?[p*16,y0*16,7,(y1-y0)*16]:[x0*16,p*16,(x1-x0)*16,7]);if(hz){dc(p,y0+.2,7,(y1-y0)*16-6,'#6b7190');for(let k=0;k<4;k++)dc(p+.06,y0+.35+k*(y1-y0-.4)/4,5,3,'line')}else{dc(x0+.2,p,(x1-x0)*16-6,7,'#6b7190');for(let k=0;k<4;k++)dc(x0+.35+k*(x1-x0-.4)/4,p+.06,3,5,'line')}}
  for(const[a,b]of ends)planter(a,b)}
-greenway(28,30,78,32,[[76.6,31.3]],[[28,30.5],[67.5,71.5]]);greenway(13,57,76,59.5,[[14.6,58.6],[74.8,58.6]],[[44,47],[58.5,61.5]]);greenway(28,32,30.5,44,[[29.25,43.2]]);greenway(67.5,32,70,44,[[68.75,43.2]]);greenway(44,50,47,57,[[45.5,51.2]]);greenway(58.5,50,61.5,66.5,[[60.1,51.4]],[[57,59.5]]);
+greenway(28,30,78,32,[[76.6,31.3]],[[28,30.5],[67.5,71.5]]);greenway(13,57,76,59.5,[[14.6,58.6],[74.8,58.6]],[[44,47],[58.5,61.5]]);greenway(28,32,30.5,44,[[29.25,43.2]]);greenway(67.5,32,70,44,[[68.75,43.2]]);greenway(44,50,47,57,[[45.5,51.2]]);greenway(58.5,50,61.5,66.5,[[58.9,51.4]],[[57,59.5]]);
 greenway(112,294,151,296,[[149,295.3]],[[127,130]]);greenway(155,294,198,296,[[157,295.3]],[[175,178]]);greenway(112,331,180,333,[[113.6,332.3]],[[127,130],[151,154],[175,178]]);for(const x of[127,175]){greenway(x,296,x+3,305,[[x+1.5,304]]);greenway(x,311,x+3,331,[[x+1.5,312.6]],[[319.5,323]])}greenway(151,311,154,331,[[152.5,312.8]],[[319.5,323]]);
 const onGreen=(x,y)=>GREEN.some(r=>x>r[0]&&y>r[1]&&x<r[2]&&y<r[3]);
 for(let y=264;y<292;y+=2.4)dc(194.4,y,3,20,'white');
@@ -91,7 +91,7 @@ eastPaint();
 function add(n,x,y,o={}){x*=16;y*=16;const f=F[n];if(!f){console.error('no sprite',n);return}const e={n,x,y,w:f[2],h:f[3],...o};objs.push(e);if(o.s!==0){const w=o.sw||f[2]-6,h=o.sh||8;solids.push([x-w/2,y-h,w,h])}return e}
 const doors=[];
 function build(n,x,y,o={}){const f=F[n],e=add(n,x,y,{b:1,sw:f[2]-6,sh:Math.min(40,f[3]*.62),...o});e.lights=(M.w[n]||[]).map(([a,b])=>[a-f[2]/2,b-f[3]]);if(o.room){const dx=M.d[n]-f[2]/2;doors.push({x:e.x+dx,y:e.y,room:o.room,e,name:o.name})}return e}
-build('v_hall',31.5,43.8,{room:'hall'});build('v_hard',38.5,43.8,{room:'hard'});build('v_june',45,43.8,{room:'june'});build('v_coffee',50.7,43.8,{room:'coffee'});build('v_thrift',56,43.8,{room:'thrift'});build('v_cuts',61,43.8,{room:'cuts'});
+build('v_hall',33.7,43.8,{room:'hall'});build('v_hard',39.8,43.8,{room:'hard'});build('v_june',45.5,43.8,{room:'june'});build('v_coffee',50.7,43.8,{room:'coffee'});build('v_thrift',56,43.8,{room:'thrift'});build('v_cuts',61,43.8,{room:'cuts'});
 build('home3',73.3,43.8,{room:'dellhome',id:'dellhome'});build('v_market',51.5,56.8,{room:'market'});build('v_marit',65.5,56.8,{room:'marit'});build('home5',72.5,56.8);build('home1',33,56.8);build('home7',39,56.8);build('v_school',19.5,56.8,{room:'school'});
 [[32.5,'home2'],[38,'home0'],[45,'home6'],[52,'home4'],[58.5,'home7'],[64,'home1'],[74.5,'home2']].forEach(([x,n])=>build(n,x,29.8));
 build('v_museum',95.5,43.8,{room:'museum'});build('v_cabin',75.5,21,{room:'cabin'});build('fuelshed',124.5,50.3,{sh:22});add('tower',34,24,{sw:32,sh:10});
@@ -101,7 +101,7 @@ build('h_taco',116,304.8,{room:'taco'});build('h_salon',122.5,304.8,{room:'parlo
 build('h_bike',122.5,318.8,{room:'spokes'});build('home5',116,318.8);build('home2',182,318.8);build('home0',188.5,318.8);build('home4',194,318.8);
 [[115,'home7'],[122,'home3'],[133.5,'home6'],[147,'home1'],[157,'home2'],[163.5,'home5'],[170.5,'home0']].forEach(([x,n])=>build(n,x,330.8));
 [[116,'home1'],[122,'home6'],[134,'home4'],[147,'home2'],[158,'home7'],[165,'home3']].forEach(([x,n])=>build(n,x,293.8));
-build('h_hangar',184.5,288.3,{room:'hangar'});add('ctower',178.8,287.6,{sh:12});add('plane',194.6,282,{sh:16});add('plane',188.5,292.6,{sh:14});build('h_plant',188.8,331.6,{id:'plant'});build('h_nature',133.5,340.2,{room:'nature'});add('blind',160.5,347.4,{sh:16,id:'blind'});
+build('h_hangar',184.5,288.3,{room:'hangar'});add('ctower',178.8,287.6,{sh:12});add('plane',194.6,276,{sh:12,sw:126});add('planeside',190.6,293,{sh:12,sw:126});build('h_plant',188.8,331.6,{id:'plant'});build('h_nature',133.5,340.2,{room:'nature'});add('blind',160.5,347.4,{sh:16,id:'blind'});
 for(const[x,y]of[[133.4,304.4],[136,305.2],[146,305.2],[148.6,304.4],[131.2,300.6]])add('sequoia',x,y,{sw:10,sh:8});
 [['redwood',70.5,19],['redwood',79.5,19.6],['redwood',73,15.5],['redwood',78,14.8],['redwood',69,23.5],['redwood',81,23.4]].forEach(a=>add(a[0],a[1],a[2],{sw:8,sh:6}));
 add('fount',141,314.6,{sh:14});[[134.6,313],[134.6,317],[147.4,313],[147.4,317]].forEach(([x,y],i)=>add('stall'+(i==1?3:i),x,y,{sh:12,id:i==1?'teostall':0}));add('kiosk',151.2,312.2,{sh:6,id:'board2'});add('station',163,319.8,{sh:6});
@@ -116,11 +116,11 @@ for(let i=0;i<26;i++)add('pumpkin',115+hash(i,1)*22,259+hash(i,2)*10.6,{s:0});fo
 for(let y=262;y<282;y+=2.2)for(let x=166;x<190;x+=2.4)if(y>271&&x>178&&y<285&&x<191)add('hazel',x,y,{sw:4,sh:4});
 for(const[x0,x1,y]of[[114,138,257.6],[158,186,259.6],[165,179,278.9],[130.5,140.5,173],[141.5,151.5,173]])for(let x=x0;x<x1;x+=1)add('fence',x+.5,y,{sw:16,sh:4});
 for(let x=127.5;x<149.5;x+=3)add('trrail',x+1.5,207.25,{s:0});solids.push([127.5*16,206.6*16,22*16,8],[127.5*16,209.7*16,22*16,6]);
-for(const y of[80,81,82,83,84,85,86,87]){solids.push([58.3*16,y*16,6,16],[61.2*16,y*16,6,16])}
+for(const y of[81.6,82.6,83.6,84.6,85.4]){solids.push([58.3*16,y*16,6,16],[61.2*16,y*16,6,16])}
 for(const[x,y]of[[27,49.6],[36,43.9],[48,43.9],[58,49.7],[70.6,43.9],[82,44],[88,49],[104,44.3],[42.6,56.9],[57.6,56.9],[30,33],[50,33],[66.8,33],[55,66.4],[66.6,66.6],[125,252],[138.6,256],[146,251.8],[126.4,305.2],[131,310.8],[150.8,305.2],[154.8,310.8],[162,305],[174.4,305.2],[179,310.6],[187.6,305],[195.4,305],[126.4,331],[150.6,331],[174.6,331],[126.4,319],[155,319.2],[175,319.2],[180.6,330],[196.6,330],[176.6,293.8],[191,288]])add('lamp',x,y,{sw:4,sh:4,light:1});
 for(let i=0;i<26;i++){const a=i*.242,x=112+Math.cos(a)*13.4,y=62+Math.sin(a)*9.5;if(cellAt(x*16,y*16)!==2&&!(Math.abs(x-112)<1.6&&y>68))add('reed'+i%2,x,y+.4,{s:0})}
 for(let i=0;i<90;i++){const x=116+hash(i,31)*60,y=342+hash(i,32)*15,c=cellAt(x*16,y*16);if(c===15||c===14)add('reed'+i%2,x,y,{s:0})}
-[['car_d',29.8,41],['car_u',69.5,38],['car_d',44.8,53],['car_u',129.6,301],['car_d',128,327],['car_u',153.6,326],['car_d',176,313],['truck_d',197.4,326],['car_d',183,334],['car_u',186.4,334.6]].forEach(([n,x,y])=>add(n,x,y,{sh:18}));
+[['car_d',26.4,37.6],['car_u',71.8,38],['car_d',42.6,54],['car_u',126,299.6],['car_d',125.4,327],['car_u',155.8,326],['car_d',173.4,315],['truck_d',197.4,326],['car_d',183,334],['car_u',186.4,334.6]].forEach(([n,x,y])=>add(n,x,y,{sh:18}));
 for(const[k,x,y]of[[0,42,44],[1,48,44],[2,53.4,44],[1,59.4,44],[0,31,57],[2,37,57],[1,75,57],[0,131.6,252],[2,139,252],[1,119,305],[0,161.6,305],[2,168,305],[0,136,306],[1,146,306],[2,97.6,44.2],[0,92,44.2],[1,116,331],[2,146,331],[0,159,331],[1,72,30],[0,43,30],[2,57,30]])add('flowers'+k,x,y,{s:0});
 for(const[x,y]of[[34,33.4],[56,33.4],[74,60.6],[36,60.8],[140,297.6],[160,298],[118,297.4]])add('garden',x,y,{s:0});
 for(const[x,y,a,b]of[[42,112,26,14],[124,126,10,8],[80,184,28,12],[56,160,6,6],[112,106,40,18]])solids.push([x*16-a/2,y*16-b,a,b]);
@@ -136,7 +136,7 @@ eastThings();
 const nearT=(x,y,r,f)=>{for(let j=-r;j<=r;j+=8)for(let i=-r;i<=r;i+=8)if(f(cellAt(x+i,y+j)))return true;return false};
 const bx=objs.filter(o=>o.b||o.w>26&&!o.n.startsWith('sg_'));
 const clear=(x,y)=>!objs0.some(o=>Math.abs(o.x-x)<o.w/2+14&&y>o.y-o.h+2&&y<o.y+34);let objs0=objs.slice();const grid0={};objs0.forEach(o=>{for(let j=(o.y-o.h-40)>>7;j<=(o.y+80)>>7;j++)for(let i=(o.x-o.w/2-20)>>7;i<=(o.x+o.w/2+20)>>7;i++)(grid0[i+','+j]??=[]).push(o)});
-const free=(x,y)=>![[42,112],[124,126],[80,184],[56,160],[112,106]].some(([a,b])=>Math.abs(x-a*16)<32&&y>b*16-50&&y<b*16+58)&&!(grid0[(x>>7)+','+(y>>7)]||[]).some(o=>Math.abs(o.x-x)<o.w/2+13&&y>o.y-Math.min(o.h,60)&&y<o.y+(o.b?56:/^(sg_|kiosk|lboard|board)/.test(o.n)?74:20));
+const free=(x,y)=>!(x>253*16&&x<266*16&&[[229.4,237],[177,188],[119,130],[60,71]].some(([a,b])=>y>a*16&&y<b*16)&&Math.abs(x-260*16)<72)&&![[42,112],[124,126],[80,184],[56,160],[112,106],[178,92],[186,150],[170,186],[200,134]].some(([a,b])=>Math.abs(x-a*16)<32&&y>b*16-50&&y<b*16+58)&&!(grid0[(x>>7)+','+(y>>7)]||[]).some(o=>Math.abs(o.x-x)<o.w/2+13&&y>o.y-Math.min(o.h,60)&&y<o.y+(o.b?56:/^(sg_|kiosk|lboard|board)/.test(o.n)?74:20));
 // a tall tree must not stand in front of a road: if its crown would cover one, a shorter one grows there
 const ROADC=new Set([2,3,4,5,7,18]),covers=(x,y,h)=>{for(let q=40;q<h;q+=10)if(ROADC.has(cellAt(x-8,y-q))||ROADC.has(cellAt(x+8,y-q)))return true;return false},SHORT={fir0:'fir1',fir1:'fir2',oak:'maple0',maple0:'maple1',maple1:'bush0'},short=(n,x,y)=>{while(SHORT[n]&&covers(x,y,F[n][3]))n=SHORT[n];return n};
 for(let j=1;j<TH*16/22;j++)for(let i=0;i<TW*16/25;i++){const h=hash(i,j),x=i*25+(j%2)*12+(hash(i,j+999)-.5)*16,y=j*22+(hash(i+999,j)-.5)*12,c=cellAt(x,y);if(c===19&&(x>3680&&x<4640&&(y>1056&&y<1840||y>2080&&y<2768||y>3008&&y<3664)))continue;

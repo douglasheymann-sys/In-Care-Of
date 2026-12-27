@@ -138,3 +138,73 @@ drop|Splendid effort! | *He's clapping. He's got his gloves on, so it doesn't ma
 near|Do you know, I've just noticed that I'm not minding. | I generally mind something.
 top|*He stands with his hands behind his back. He's looking at the height of it. He's working it out. | About eleven hundred feet. | It's as high as I've been in six years.
 ask|How does it look? > *He takes a while. | It looks like I left it. | I'd rather thought that it'd have been put away.|Take his arm > *He puts his hand over yours. Neither of you says anything about it. He's shaking a bit. It's a stiff climb.|We could go higher. > We could. | *He looks up, and not at you, and then at you. | You know, I believe that we could.
+## oona
+start|I'm slow. I'm warning you. | I'm not slow, I just stop.
+up|Hang on! | …No. It's a leaf. Go on.
+up|You can tell how high we are by the moss. | It goes a bit posh.
+up|I've got my knee in my mouth. | Is that right? Is that how you do it?
+up|There's a chicken-of-the-woods up there the size of a sofa. | I'm not stopping. I'm just telling you with my whole body.
+up|*She's singing. It isn't the humming. There are words. She sees you notice, and does the next verse to her handlebars.
+steep|It's all right. It's all right. | *She's talking to the bike. | She's never been told that she can.
+crack|*She's off, and she's sitting in the ditch. She's got her hand flat on the ground. | I'm just asking how far it is.
+wait|You came back down. | You'd got all that way up, and you came back down.
+drop|I found a lovely thing while you were gone. | It's a rock. I was being brave about it.
+near|I can see sky between the trunks. | That's the top. The woods always let on.
+top|*She's lying on her back, with her arms out. | You can feel it going round. | Not the bike. The whole thing.
+ask|Lie down next to her > *You look up. The trees all lean in, as though they've got a question. "They do that," she says. "They want to know who's asking."|What can you smell? > Rain. By about nine tonight. | And you. You're a bit like a hot penny. It's nice.|You were singing. > I was not. | *She was. | …It's "The Holy Ground." Mam does it at the sink. Don't tell anyone till I've got the high bit back.
+## rafael
+start|Go first. | I'd like to have you on the right.
+up|You change gear just before you need to. | I'd know that click anywhere.
+up|Nine hundred and forty feet. | The air's thinner. You lose the top end.
+up|*He's not talking. He's breathing in four, and out four. After a bit, so are you.
+up|There's a truck behind us. A long way off. It's a diesel. | …You didn't hear it? | You did. Good. Good, I'm glad.
+up|I did this once with forty pounds of tape. | I was thirty-six, and nobody loved me.
+steep|This is where it goes to strings. | In the film. | I won't do it. I said I wouldn't.
+crack|*He's stopped with his head down. He's got his fingers on his own neck. | I'm only counting myself in.
+wait|I couldn't hear if you'd gone. | *He laughs, but not very much. | I looked up, and you hadn't.
+drop|You went round the bend, and there was just the road. | I had a good listen to it. | It's a very long road.
+near|Hear it? It opens out. | There's no wall to come back off. That's a summit.
+top|*He takes the headphones right off, and gives them to you. | You have a go. | I just want to stand in it.
+ask|What does it sound like? > Like a very large room, with somebody kind in it. | *He looks surprised. "I'd usually say something about the wind," he says.|Put the headphones on > *You can hear a dog in Linnton. You can hear a flag. You can hear him, standing next to you, being happy.|Take his hand > *He turns so that you're on the right. Then he turns back. "Either side," he says. "Either side's fine."
+## bea
+start|Helmet. Water. Somebody knows where we are? | …It's me. I know where we are.
+up|Watch the gravel on the inside.
+up|I wrote a sign for this hill. "It's worth it." | They said I needed a study.
+up|You're doing great. That's not the ranger. That's me.
+up|Car back. | *There isn't one. She just likes saying it.
+up|My mom's gonna ask what I did today. | I'm gonna say, "I went up a hill, and nobody was at the top of it needing anything."
+steep|Okay. This is the bit where I usually start telling jokes. | *She doesn't. She just goes up it, next to you.
+crack|*She's got one foot on the ground, and she's looking at the radio. It hasn't said anything. | I'm okay. I just don't know how to go up something slowly.
+wait|You stopped. | I'm the one who stops. | …It's nice down here. On this end of it.
+drop|I had you in sight till the maple. | After the maple I just had to believe in you.
+near|Two more bends. | Unless it's changed its mind.
+top|*She takes the hat off. It's a small ceremony. | All that out there, and I don't have to count any of it.
+ask|Count it with her > One river. Two bridges. One idiot in shorts. | *She leans on you. | Two of us. All in.|Do you ever come up here off duty? > This is the first time. | I didn't know if it'd let me.|Put her hat on > *It comes down over your ears. She looks at you for so long that you check your brakes. | Regulation, she says. Her voice isn't.
+## tomasz
+start|I'll arrive. | I don't say when. I'm only saying that you can order for two.
+up|A road's a wall that somebody's laid down for a rest.
+up|You see that culvert? 1938. | They did a pretty arch. For water.
+up|Slow is fine. | Nobody ever said, "What a beautiful bridge. It must've been very quick."
+up|*He's pedaling with his hands off the grips, opening and closing them. He sees you see it. He puts them back.
+up|I had a donkey, when I was small, who went up a hill like this. | He'd stop, and think about God. And then you'd go home for supper.
+steep|If I die, there's soup in the blue pot.
+crack|*He's leaning on a milepost, looking at how it's set. | Whoever did this one was in love. Look. He's done the back.
+wait|You're waiting for an old man. | …Don't say, "You aren't old." Say, "Yes, I am." I liked it better.
+drop|Go, go. You went well. | I had a very interesting conversation with a ditch.
+near|There's the light under the trees. | It's like when they open the oven.
+top|*He takes his cap off, and wipes his head, and he looks at the river until he's got his breath. | They asked me to put a bench here. I said, "It has to be good enough to be quiet on."
+ask|Where would you put the bench? > Here. | *He's standing you on the spot, with his hands on your shoulders. He looks past your ear, to check the line. "No," he says. "Yes. Here."|Is this like home? > The top's the same. | Everywhere it's the same, the top. You look back at where you've been, and it's so small, and you made such a fuss.|Give him your arm on the way down > *He looks at the arm. He's never been given one, only asked for one. He takes it as if it's been dressed and squared.
+## kit
+start|I'm gonna walk my bike. | I'm kidding. I'm gonna go so slow. I promised.
+up|This is SO weird. On a bike you can just, like, look at stuff.
+up|Is this moderate? | I think that this is moderate. How do people stand it?
+up|Hey, Kevin. | *They're waving at the hill.
+up|I'm not racing. I'm just near the front.
+up|You're breathing really good. | That's a real compliment. I've said it to, like, two people.
+steep|Okay. Don't laugh. I'm gonna shift DOWN.
+crack|*They've got off. They've got two fingers on their wrist, and they're looking at the trees. | One, two, three. | …Four. Okay. I'm good. I'm not just saying it.
+wait|You're not even pretending to fix your chain. | You just stopped. For me. | Everybody else does the chain thing.
+drop|Man, you went. | I got to be the one that watches somebody go. It sucks. I should send some flowers.
+near|I could totally sprint it. | …I'm not gonna. Did you see that? Did you see me not do it?
+top|*They sit down. On the actual ground. They pat it. | It's still here when you stop! The view! | Did you KNOW that?
+ask|How does it feel to come second? > We tied. | We both know that you won. But we tied.|Can I listen? > *They take your hand, and they put it there. It goes one, two, three. There's a gap in it that you could fall down. Then four. "See?" they say. "She always shows up."|Race you down > Oh, you're evil. | *They think about it. They've got both hands over their mouth. "No," they say. "I want to see the cows."

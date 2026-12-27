@@ -718,8 +718,26 @@ for i in range(2):
     T[f'fern{i}']=t
 t=A(20,8);t.l(1,5,18,3,'wood',4);t.r(0,3,3,5,'tan');t.r(6,2,8,1,'t3');T['log']=outline(t)
 t=A(12,10);t.r(1,3,10,7,'wood');t.d.ellipse((0,0,11,5),fill=rgb('tan')+(255,));t.p(5,2,'wood');T['stump']=outline(t)
-t=K(50,18,1.6);t.r(0,4,50,14,'white');t.r(20,0,10,18,'white');t.r(22,1,6,9,'glass');t.r(0,8,50,2,'red');t.r(46,2,4,8,'red');t.r(30,10,14,2,'grey');T['planeside']=outline(t)
-t=K(46,42,1.75);t.r(20,4,7,34,'white');t.r(2,14,42,8,'white');t.r(2,14,42,2,'red');t.r(14,34,19,4,'white');t.r(21,8,5,6,'glass');t.r(17,2,13,2,'grey');T['plane']=outline(t)
+def lightplane(stripe,stripe2):
+    # a four-seat high-wing, to the ruler: 8.3 m long (141 px), 2.7 m tall, 11 m of wing seen from 30 degrees up, so the span lies back into the picture
+    t=A(146,96);d=t.d;W_,S_,D_=rgb('white')+(255,),rgb('wat3')+(255,),rgb('grey')+(255,)
+    d.polygon([(66,2),(92,2),(92,30),(66,30)],fill=(206,214,226,255));d.line([(66,2),(66,30)],fill=D_)                      # far wing
+    d.polygon([(6,18),(16,18),(27,45),(12,47)],fill=W_);d.polygon([(6,18),(10,18),(16,34),(9,36)],fill=rgb(stripe)+(255,))   # fin
+    d.polygon([(6,40),(24,40),(24,46),(6,46)],fill=(206,214,226,255))                                                       # far tailplane
+    d.polygon([(8,42),(60,30),(98,30),(108,38),(134,42),(137,50),(130,57),(96,62),(60,60),(10,49)],fill=W_)                  # body
+    d.polygon([(10,47),(60,55),(96,58),(131,54),(130,57),(96,62),(60,60),(10,49)],fill=(196,206,220,255))
+    d.polygon([(62,33),(96,33),(105,41),(62,41)],fill=rgb('glass')+(255,));
+    for x in(74,86,96):d.line([(x,33),(x,41)],fill=W_)
+    d.polygon([(64,34),(70,34),(66,40),(63,40)],fill=rgb('white')+(255,))
+    d.polygon([(16,45),(62,48),(134,47),(135,50),(62,52),(14,47)],fill=rgb(stripe)+(255,));d.line([(16,48),(62,53),(130,52)],fill=rgb(stripe2)+(255,))
+    d.rectangle((78,42,91,56),outline=(206,214,226,255));d.rectangle((88,49,89,50),fill=D_)                                  # door
+    d.rectangle((137,45,141,51),fill=D_);d.rectangle((141,34,142,62),fill=rgb('ink')+(255,));d.rectangle((141,34,142,37),fill=rgb('gold')+(255,));d.rectangle((141,59,142,62),fill=rgb('gold')+(255,))
+    d.line([(84,58),(80,68)],fill=D_,width=3);d.line([(126,56),(127,66)],fill=D_,width=2)                                    # legs
+    for x,y in((79,70),(127,68),(92,65)):d.ellipse((x-5,y-5,x+5,y+5),fill=rgb('ink')+(255,));d.ellipse((x-2,y-2,x+2,y+2),fill=D_)
+    d.line([(80,56),(78,82)],fill=D_,width=2)                                                                               # strut
+    d.polygon([(64,31),(93,31),(93,88),(90,92),(68,92),(64,88)],fill=W_);d.line([(65,31),(65,90)],fill=(206,214,226,255),width=2);d.rectangle((66,60,68,88),fill=(196,206,220,255));d.rectangle((68,80,92,85),fill=rgb(stripe)+(255,));d.rectangle((92,31,93,88),fill=(240,246,252,255))   # near wing
+    return outline(t)
+T['planeside']=lightplane('red','orange');T['plane']=lightplane('wat2','wat3')[:,::-1]
 t=K(40,34,1.35);t.r(2,12,36,20,'wood3')
 for x in range(2,38,4):t.r(x,12,1,20,'wood')
 t.r(6,17,28,4,'ink');t.r(0,8,40,5,'moss');t.r(2,4,36,5,'t1');T['blind']=outline(t)

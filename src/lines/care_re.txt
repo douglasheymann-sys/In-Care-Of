@@ -169,6 +169,91 @@ fuss|Oh, now, really. | Really, you needn't. | …Is there any more?
 deep|I'd forgotten that it goes both ways. | One thinks of it as a thing one does.
 deep|I'll tell you what it is. It's having someone notice before I've had to be ill.
 again|You're spoiling me. | I shall write to someone about it.
+## oona
+food|*She looks at it. She doesn't smell it, and you can see her not smelling it. She eats.
+food|I had a, no. That was yesterday. | Or it was a drawing of a sandwich.
+water|I've been looking at wet things since eight. | *She drinks the lot.
+water|*It goes down her chin, and into her collar. She's only slightly muddier than before.
+rest|I'll just put my cheek on the moss. | *She's gone. There's a ruler in her hand.
+rest|Ten minutes. If something comes up, wake me. | I mean out of the ground.
+warm|Oh, that's my toes! | I'd forgotten that I'd brought them.
+warm|*She puts her hands inside your sleeves, to the elbow, without asking. They're like two trout.
+dry|It's only rain. | *She comes in under it, though, and she stays there after it's stopped.
+dry|You've put me in a drying rack. | That's fair.
+mend|It focuses! | *She looks at your ear with it. She looks at your ear for some time.
+mend|You've done it with string. | I love it. I won't ever be able to undo it.
+fuss|Ah, don't. I'm grand. | *She's patting your arm, as if it's you who needed it.
+deep|I spend all day looking for what's holding things up. | It's this. It's you turning up with a sock.
+deep|Nobody's minded me since the ferry. | I'm not sad. I've just got something in my eye, and it's spores.
+again|You did that this morning. | Do it again.
+## rafael
+food|*He eats with his eyes shut. He's listening to it. "Excellent crust," he says.
+food|I'd set the timer. | *He looks at the timer. It's been going for two days.
+water|I heard you fill that. From up here. | I thought, that's for me. I didn't dare to hope.
+water|*He drinks it, and holds the cup to his ear, as if it might have the sea in.
+rest|I'm only resting my ears. | *His ears rest for forty minutes. They snore.
+rest|If you hear a varied thrush, wake me. | *You hear two. You let him sleep.
+warm|You can't hear cold. It's most unfair. | It just arrives.
+warm|*He puts his palms flat on it, and shuts his eyes. | That's a low G, that warmth.
+dry|The machine first. | *You do the machine first. Then he lets you do him.
+dry|It sounds better from under here. | It sounds like being applauded by very small people.
+mend|*He plugs it in, and listens. His shoulders come down an inch. | There's nothing there. That's the nicest nothing I've had all week.
+mend|You soldered that? | You've got very steady hands. I'd heard as much.
+fuss|Please, there's no need to raise your, | …You didn't. I'm sorry. It's only that I thought you'd begun to.
+deep|You came round to this side to say it. | You always do. I'd wondered if you knew.
+deep|I've recorded everything that I was afraid of losing. | I don't know how you'd get this on a tape.
+again|Take two. | No, it was perfect. I'd just like two.
+## bea
+food|I ate. | *You both look at the granola bar wrapper. It's from Tuesday. | I ate on Tuesday.
+food|*She eats it leaning on the truck, watching the road, and then she stops watching the road.
+water|I tell four hundred people a day to drink water. | *She drinks. | Huh.
+water|You checked my bottle. | That's my move.
+rest|I can't, there's a car at the, | *You tell her whose car it is. She sits down as if somebody'd cut a string.
+rest|Fifteen minutes. If the radio goes, | *The radio goes. You answer it. She doesn't wake up.
+warm|I'm not cold. This is just what color I am. | …Okay. Give me that.
+warm|*She stands with her back to it, like a horse. "Don't tell anyone that I'm enjoying this."
+dry|The hat does most of it. | *You point out the rest of her. "Yeah," she says. "The rest is on me."
+dry|I've given away six ponchos today. | *She looks at the one that you've got. "That's one of mine," she says.
+mend|I'd got that held on with hope. | You've used a screw. That's a whole other approach.
+mend|You fixed the door. The bad door. | *She gets in through it, and gets out, and gets in again.
+fuss|I'm good. Go and help somebody who's, | No? Okay. | Okay.
+deep|I don't know how to be the one in the blanket. | Do I just sit here? Is there a form?
+deep|Nobody comes looking for the ranger. | *She's got your sleeve. She hasn't noticed.
+again|You got me already. I'm got.
+## tomasz
+food|Sit. If I eat, you eat. | *He cuts it exactly in half. He checks it by eye. He gives you the half with more in it.
+food|It's twelve o'clock? | It's four. So. I was only four hours patient.
+water|Ah. | *He drinks it like a man putting out a small fire.
+water|There's dust in there since the morning. | You've turned it into plaster.
+rest|I'm not asleep. I'm letting the mortar think. | *The mortar thinks for half an hour.
+rest|You've put the good chair for me. | It's my chair. But you've put it.
+warm|Give me the hand first. No. The other one. That one's the bad one. | *You hold it until it opens.
+warm|In my country, this would be a spring day. | *He moves closer to the fire. "I'm not in my country," he says.
+dry|A cap's a roof. | It's a small roof. | *He lets you put up the bigger one.
+dry|Wet stone's beautiful. | A wet mason's only wet. Thank you.
+mend|*He turns it over. He looks for a fault. You wait. | …I'd have used the same screw.
+mend|Who taught you this? | *He puts it in the place where he keeps his father's chisels.
+fuss|You mustn't. You've got your own work. | *He's embarrassed. He's straightened the whole bench.
+deep|There was always one more plate, at home. | I never once thought that it could be for me.
+deep|I've held up a lot of things. | You came round to the other side, and you leaned.
+again|I'm mended. | But if you've got the time, then I'm a little bit broken again.
+## kit
+food|*It's gone. You didn't even see it go. "Was that a sandwich?" they say. "That was SO good. What was it?"
+food|I had a gel at noon. | It was "Unflavored." It wasn't lying.
+water|*They pour half of it on their head. You make them drink the other half.
+water|Oh my God. Water. | I keep forgetting that it's, like, the main one.
+rest|I'm just gonna stretch. | *They lie down flat in the road. You move them out of the road. They don't wake up.
+rest|If I sit, I won't get up. | *They sit. They don't get up. It turns out that it's fine.
+warm|I'm not cold when I'm moving. | I'm not moving. | …Oh, WOW, I'm cold.
+warm|*They get the whole of themselves into your jacket. You're still wearing it.
+dry|You can't get wetter than wet. That's, like, science. | *You put the hood up for them. They go quiet. "It's nice in here," they say.
+dry|My shoes are lakes. | *You tip them out. There's a very small frog. Everybody's fine.
+mend|You sewed it! | With THREAD? | I was going to use tape. I always use tape.
+mend|*They run on the spot to test it. They run on the spot for quite a long time. "It's perfect," they say. "I just got into it."
+fuss|I'm fine! I'm good. I'm, seriously. | *Their eyes have gone to the road.
+deep|You got me to stop, and I didn't even notice. | How do you DO that?
+deep|I kinda don't know what to do with my face right now. | It's a good thing. It's just a lot of being looked after.
+again|Again? | I mean, I'm not gonna say no.
 ## back
 marit|She looks at you once, top to toe, the way she'd look at a wheel. She goes to the back. There's soup. "Sit," she says.
 marit|"When did you last drink something?" she says. She's already filling the bottle.
@@ -190,3 +275,13 @@ linh|"You're slower," she says. "Since Tuesday." She gives you the whole egg.
 linh|She takes your hands and puts them round the flask, and holds them there. She counts to sixty. You can see her lips move.
 graham|"Sit," he says, and it's a tone you haven't heard before. There's a pie. It's got a leaf on it, in pastry. He made the leaf.
 graham|He puts a blanket over your knees, and a cup in your hand, and Leonard in your lap. "He's very good with invalids," he says.
+oona|"You're all stalk," she says. She sits you on the log, and she gives you her own lunch, and she doesn't look away until it's gone.
+oona|She puts you down on the racks side of the shed, where it's warm, with a sack under your head. "Things come up when they're ready," she says.
+rafael|"You're a semitone down," he says. There's a flask, and there's bread. He's cut it so it won't crunch.
+rafael|He puts the headphones on you. There's nothing playing. It's just quiet in there. He holds them on with both hands.
+bea|"Okay. Tailgate. Now," she says, and you've got a granola bar in each hand, and a bottle between your knees.
+bea|She puts her hat on you, and pulls it down over your eyes. "I've got the road," she says. "I've got all of it."
+tomasz|He doesn't ask. He takes the bag off your shoulder, and puts a glass of tea where the bag was going to go. There's bread. There's a pickle. "First this," he says.
+tomasz|"A tired man lays a crooked wall," he says. He puts you in the good chair, and turns it to the river, and sweeps round you.
+kit|"Dude. When did you EAT?" they say, and there are nine kinds of snack on the ground, and they're ranking them for you.
+kit|They sit down next to you. Kit does. They sit right down on the ground. "See?" they say. "It's not even hard."

@@ -15,6 +15,10 @@ night|A call I didn't pick up.|a phone that rings out|I leave mine face up, now.
 night|That I always leave first.|a suitcase|I'm good at goodbyes. / I've got a whole routine.|It gets nice, and then I hear it getting nice. / And I start looking at maps.|I've got a list. The people I went off and left. / I used to think that they'd be all right. Now I think about what their faces did. / I don't want to put anybody else on it.
 night|That nobody'd notice if I stopped.|a light left on|I leave a light on in the tent. / It's silly. It's only canvas.|I was sick for a week, once, in the city. Properly sick. / When I came out, the only thing that had changed was the milk.|That's why I ride, I think. People look out for the mail. / Even if it's a bill. Even if they don't know my name. / Somebody's standing at a window at ten past two because of me.
 ## marit
+night1.1|You've got it with you. The phone. | …It's all right. You don't have to put it away.
+before1.1|Hm. | You lift things from the knees. I'd wondered.
+before1.2|Hm. | Explains the voice you use on dogs.
+before1.3|Hm. | You've never sold me anything. | …The good pump. All right.
 ask.before|You held that wrench like it was something else. | What did you do, before?
 ask.home|You eat standing up. | Who taught you that?
 ask.love|You put your helmet on the hook next to mine. Then you moved it. | Was there somebody?
@@ -71,6 +75,9 @@ night2.3|What day'd you run out of milk?
 night3.1|I've got a tape. Dad's. It's labeled "carburetor." | It's not a carburetor. I know roughly, too.
 night3.2|Put me on it, then. | I'm telling you now what my face'd do. So you'd not have to wonder.
 ## dell
+night1.1|I've got one of those. A call. | I've still got the number in my wallet. It's gone soft.
+before1.1|Oh, that makes sense! | You've got the walk. There's a walk.
+before1.2|No! Fourth? I've got them in ninth! | You, you had them when they were still good.
 ask.before|So what were you, before? | You've got sort of an indoor face. I mean that nicely.
 ask.home|You did the dishes without anybody asking you. | Who raised you? I'd like to send them a chair.
 ask.love|You don't have to, but. Was there a somebody? | You do a thing with your ring finger.
@@ -128,6 +135,10 @@ night2.3|The milk. | Oh, that's, no. No, I hate that. I'm going to be thinking a
 night3.1|Forty seconds is long. Nobody's mad for forty seconds. | They run out by about ten.
 night3.2|Can I just say, I'd be really bad at it. Being left. I'd come after you with something you forgot. | You'd have to have forgotten something. Could you forget something?
 ## june
+night1.1|Face up. | Right. Well, it can go here, by the scale, where we'd both see it.
+before1.1|HA. No. Really? | So you've seen everybody's grandmother with her teeth out. You'll do.
+before1.2|FOURTH grade? | I'd rather do Christmas Eve. I'd rather do two.
+before1.3|HA. No. Really? | I'd have let you do it to me.
 ask.before|What were you, before you were this? | I'm guessing. I've got money on "priest."
 ask.home|Who fed you? | It's what I ask instead of "who raised you." It comes to the same thing.
 ask.love|And was there a somebody? | You can say "mind your own rolls, June."
@@ -184,6 +195,7 @@ night2.3|I'd have been up those stairs with soup by the Tuesday. | You'd have be
 night3.1|Don't you play that on your own. | Not ever. You come here, and I'll turn everything off. Even the fridge. I'll turn off the FRIDGE.
 night3.2|Well, I'm hard to leave. I run after people. I've got the knees for it. | *She's joking. Her hand's flat on your sleeve, and it isn't joking.
 ## ansel
+night1.1|Huh. | I'll hear it, if you don't. I hear most things.
 ask.before|You walk like you used to be indoors. | What was it?
 ask.home|Who showed you how to sit still? | Somebody did.
 ask.love|You step round some things. | There somebody at the bottom of that?
@@ -242,6 +254,7 @@ night2.3|I had a week like that, up at the top cabin. | A jay came by. That was 
 night3.1|*He thinks about it for so long that the light changes. | You could play it up here. There's a lot of room for it.
 night3.2|I'd know you'd gone. I'd not come after you. | I'd keep the path open, though. I'd want you to know that's what I was doing.
 ## roz
+night1.1|Somebody rang you, and you let it ring. | Hon. Everybody in this truck's done that one.
 ask.before|All right, sugar, what'd you do for a living before you took up legs?
 ask.home|Who hauled you up? | Everybody gets hauled by somebody.
 ask.love|There's a somebody back there. I can hear 'em rattle. | You want to tell me, or you want me to turn the radio up?
@@ -300,6 +313,10 @@ night2.3|I had pneumonia in a motel in Barstow. | You know who knocked? The ice 
 night3.1|I've got Eddie's last one. I play it when I'm feeling too good. | It says, "Where's the big wrench?" You never know, sugar. It might only be the wrench.
 night3.2|You write me down on that list, and I'll come and find you, and cross it out in front of you. | I've got the rig. I've got the time. I know every road you'd pick.
 ## teo
+night1.1|You put it down like that on my bench. Face up. I thought it was so you'd see the time. | …I'll keep the wet stuff off it.
+before1.1|I can see that. | You hold doors as if there's a bed coming.
+before1.2|I can see that. | You waited till I'd finished my sentence. Nobody does that.
+before1.3|I'd never have guessed that. | You always let people say no.
 ask.before|Can I ask you something? | What did you do, before you came past every day?
 ask.home|You said "excuse me" to a bucket. | Who brought you up? I think I'd like them.
 ask.love|You looked at the white ones, and then you looked at something else. | Were they for somebody?
@@ -356,6 +373,9 @@ night2.3|I'd have come. I wouldn't have knocked. I'd have left something on the 
 night3.1|I think you should have it somewhere there are things growing. | It's only a thought. They don't listen, but they don't stop, either.
 night3.2|I'd be on it for a long time. I'm slow to get over things. I'm still sad about a fern. | I'm not saying don't. I'm saying it'd be a proper sad. You'd be worth one.
 ## priya
+night1.1|Oh. That's why you look at it, and then you look at it again. | I thought you had really bad notifications.
+before1.1|Nights! You did NIGHTS! | Okay. What did you eat at four a.m.? Don't lie to me.
+before1.2|Oh, you'd have been SO good. | I had a fourth-grade teacher. I still do my sevens like she said to.
 ask.before|Okay, what was your thing? Before? | Everyone's got a before. Mine had a dental plan.
 ask.home|Who were your people? | I'm asking everything really fast because I've got nine minutes.
 ask.love|Was there a somebody? Is there? Was? | You don't have to say. I'll just invent one. He's called Greg.
@@ -413,6 +433,10 @@ night2.3|The MILK. | Okay. New rule. If you're sick, you text me one letter. Any
 night3.1|You could make a transcript! A machine does it! You'd only have to read. | No. I heard it as I said it. Okay. I could sit there, and you could not play it, and we'd eat something.
 night3.2|I'm really easy to leave, is the thing. I'm asleep for most of it. | You'd have to leave a note on a bun. I'd eat it before I read it. | Please don't, though. I'd like it if you didn't.
 ## hollis
+night1.1|I'll leave a rest there, then. | Every tune's got one. In case somebody rings.
+before1.1|Oh, that's GOOD. | Wheels. I should've known. You corner like somebody with a patient.
+before1.2|Oh, that's GOOD. | You counted us, just now. When we came in. I saw your lips go.
+before1.3|Oh, that's GOOD. | I had you down as a retired bishop.
 ask.before|What did you do before you were the talk of the town? | Take your time. I'll guess badly.
 ask.home|Who called your steps? | When you were little. Everyone's got a caller.
 ask.love|Every dancer's got a partner they're not mentioning. | You leave a gap on your left. Did you know that?
@@ -469,6 +493,8 @@ night2.3|A week. And only the milk had moved. | I'd like a word with that street
 night3.1|I've got a tape of him counting in. "Two, three." And then I stop it. | I've never let it get to the tune. So I can't tell you to. I can sit there and not press it, along with you.
 night3.2|I'm not good at jokes about this, it turns out. | I had a girl leave. She'd told me at the start that she would. I built a whole set round it. | You could just stay for one more. That's all anyone ever does. One more.
 ## linh
+night1.1|I saw. You check it, and then you check the sky. | It's a good order.
+before1.3|I'd have thought something quieter. | You do leave room at the end, though. For a person to hang up.
 ask.before|You approach things from the side. | You were trained to. By what?
 ask.home|You fold your wrappers. | Who did that?
 ask.love|You leave a pause, sometimes, where a name would go. | Is it a name?
@@ -527,6 +553,9 @@ night2.3|Nobody was counting. | It's not the same as nobody caring. But it feels
 night3.1|I have a recording that I haven't opened. It's Daniel's. The label says "wrens." | It's forty minutes. I think that yours is shorter, but I don't think that's the point.
 night3.2|I'd have a gap on Thursdays. | I'd fill it in with "weather." For about a year. And then I'd have to put the real reason, because I do, in the end.
 ## graham
+night1.1|Ah. | We'd call that keeping a listening watch. One does it for as long as there's anybody up.
+before1.1|Splendid. | I expect that you were the only one who told them where they were going.
+before1.2|Splendid. | Anne taught the juniors. She could stop a riot with a cardigan.
 ask.before|If it isn't an impertinence. What was your line, before the post? | I've always thought of it as the post.
 ask.home|You wipe your feet at a hangar. | I'd like to shake somebody's hand for that. Whose?
 ask.love|One does notice. You set out two mugs, and put one back. | I only mention it because I do the same.
@@ -583,3 +612,298 @@ night2.2|I was forever posted. It's a splendid excuse. | It was Anne who said, "
 night2.3|After the funeral there were casseroles, and then there weren't. | I got to know the milk rather well myself.
 night3.1|I've one from Anne. It's about curtains. I had it played to me by a kind young person in a shop. | I was dreading it so. And it was curtains. I've never been so happy in my life. I had to buy a telephone.
 night3.2|I should find it extremely hard to forgive you. For about a day. | And then I'd be on the runway with a lamp, like a fool, in case you'd only gone round again. I thought you ought to have the facts.
+## oona
+ask.before|You knelt down right away, that first day. Straight on the wet. | Were you someone who looked after people? Or is it just that you've got bad trousers?
+ask.home|You sniffed that before you ate it. | Who taught you to do that?
+ask.love|You always leave the good bit of the log. | Who are you leaving it for?
+ask.why|It's a funny size for you, that bike. | Did it grow, or did you?
+ask.night|I saw your light going at three. I was up looking at the glowing ones. | What gets you up?
+early|Oh. | I'm not, I'll want to sit down for that one. Can you hang on to it for me? I'm not saying no.
+early|You've handed me a whole root there. | Let me find something to put it in.
+late|You told me a thing, a while back, and I went and talked about slugs. | I've been carrying it round. I want to say it properly.
+before1.1|Which one sang best?
+before1.2|Aw, you'd have been lovely. | I'd have eaten the crayons.
+before1.3|Say "Your call is important to us." | …Oh, that's horrible. That's really good.
+before2.1|People always ask the one with the mud on. | It's because you look as though you live there.
+before2.2|They can smell it. Kids. | They're like little pigs, I mean that in the best way.
+before2.3|I had a script. "You weren't to know." | Everybody had the same one. I'd like to meet whoever wrote it.
+before3.1|I send a card that's got nothing in it. | Yours has got something in it, and no address. | I think if we put them together, we'd have one whole letter.
+before3.2|You noticed, though. You dug down, and you saw it. | You only didn't know who to give it to. | I'd have given a lot for somebody who wrote it down.
+before3.3|She said that you sounded nice. | You were being the worst that you've ever been, and there was still something in there that was all right to eat. | I think about that a lot. For me, I mean.
+home1.1|That's how you'd raise a good loaf. | Warm, and a bit of shaking.
+home1.2|Forty kinds! | Go on. Rank them. I've got till dark.
+home1.3|I'm not making a face. | This is only what it does. …Six? I couldn't load one.
+home2.1|You were kind to her, and you were nine. | You read slower. I'm going to have to go and look at a tree.
+home2.2|It's a good trick, being new. | I did it nine times. You get to be cheerful, and then you get to leave before it wears off.
+home2.3|Triangles. | It's only a cut. It takes one second. | I bet that she never knew she'd done it.
+home3.1|She had it read twice. | Nobody asks for a thing twice if it wasn't good. | "See you soon" was good. It was the best thing she had all week. You fed her.
+home3.2|Mam does that. She asks about the mushrooms, and she waits. | It isn't really mushrooms. | Pick up one time. You could just tell him about a pie.
+home3.3|You wanted to know which kind they were. | There's only one way to be sure, and it's a terrible way. | It wasn't the window, love. They were scared. You were only small, and you'd dug all the way down.
+love1.1|Who got the odd one? | There's always an odd one.
+love1.2|Did you do a joke? | I bet you did a joke, and everyone said, "Aw."
+love1.3|What color was their coat? Everyone's got a coat.
+love2.1|Things die back from the middle. You'd never see it. | It looks lovely from the path.
+love2.2|It's never louder. | It's just a day, and it's got a bus in it.
+love2.3|Oh. | The smell goes, and then you're only wearing it. | I've got a cushion like that.
+love3.1|You laughed because you could breathe. | It's not wicked. I laughed at a traffic light, once, coming back from the hospital. It was green. That was all it'd done.
+love3.2|You said the kind one. You'd been practicing the kind one for ten years. | Next time, somebody ought to ask you when you're tired.
+love3.3|Forty dollars. | It was a normal day, that's all. You talked like people who were going to have supper. | We went swimming. I'll tell you, sometime.
+why1.1|You've got nice slow brakes on that. | I noticed. I thought, that's somebody who thinks about it.
+why1.2|It's got a good voice. | I'd oil it, but only half.
+why1.3|I'd have bought a lamp.
+why2.1|I can't do dinner parties. | It's the plates. It's when they're all put down at once. | So. Hands. I know about hands.
+why2.2|A week's a long time, isn't it? | It's a very long week.
+why2.3|That's what's awful, when they're nice. | You'd nearly rather that they threw something.
+why3.1|He brought YOU a card. | He came and said, "I'm all right," and he had a drawing with him. | I've been waiting twelve years for that card. Keep it somewhere dry.
+why3.2|No's a real thing. It isn't poison. | It just tastes like it for ages. | You kept the tires up. If he sees it, he'll see that.
+why3.3|I open every letter by the door, with my coat on. In case I've got to go. | Come and do one here. A little one. A gas bill. I'll read you out the Latin for "overdue."
+night1.1|I leave mine on Mam. I mean, on the loud one.
+night1.2|Is it a good routine? Is there a wave? | I'd like to see the wave.
+night1.3|It's not silly. | I thought that it was foxfire, the first night. I nearly sat down and waited.
+night2.1|I was washing up. | We're always doing something. That's what a day's made of.
+night2.2|I used to go when they started leaving me a towel.
+night2.3|You could be dead a year up here, and be a very nice habitat. | …That was meant to be cheering. I'd notice. I'd notice by six.
+night3.1|You know roughly. | I know roughly. I know what's on all of those plates. | It might be only somebody saying what they wanted from the shop. We could sit in the shed. I'd hold the phone, and you'd hold a jar.
+night3.2|Their faces were all right by the weekend. Mostly. | And there's a few who still set a place. | You could write to one. You don't have to put anything in it.
+night3.3|I'm in a plot from ten to two. I can't see the road. | I get up on my knees at ten past, when it's you. | I've been putting it down as "stretching."
+back.before|I found a thing in the plot, and I thought of {k}. | I don't know why. It was only small, and it was holding on.
+back.home|I've been turning {k} over. | It looks different from underneath.
+back.love|I was going to tell a joke, and I thought about {k}, and I didn't want the joke.
+back.why|I passed one just like yours today. It made me think of {k}. | I rang my bell at it. I haven't got a bell. I said, "Ding."
+back.night|If it's {k}, tonight, come by the shed. | It's warm. You don't have to talk. The jars don't.
+## rafael
+ask.before|You're very good at coming into a room. No bang, no "hello, hello." | Where did you work?
+ask.home|You hum when you think that nobody's here. It isn't on the radio. | Whose is it?
+ask.love|There's a word that you say more quietly than the others. | It's "we."
+ask.why|I know the sound of a new bike, and the sound of an old one. | Yours has been somebody else's troubles. What happened?
+ask.night|I was up on the ridge at four. I heard you turn over. In a tent. Three hundred yards away. | It was a very wide-awake sort of a turn.
+early|I'd want to hear that properly. | Not today. Today I've got the wrong ears on.
+early|Wait. Keep that one. | You only get to say it for the first time once. I'd like us to have better weather.
+late|You said something to me, before I'd earned it. I left it running. | I've just played it back.
+before1.1|In F, hospital elevators. The good ones. | I've used one as a spaceship.
+before1.2|It's a third of a second before the crash. | They breathe in.
+before1.3|*He's delighted. He makes you do it again. | You smile on the consonants.
+before2.1|"Somebody'll be right with you." | You said it like you say it now? | Then they'd have believed you. I think it'd have helped them wait.
+before2.2|They hear it in the vowels. You can't act a vowel.
+before2.3|How much did they pay you for the sad ones? | No, I'm asking. I did a widow's kitchen for a commercial, once. It was for soup.
+before3.1|There's a man in every city that I've recorded, in the next room, calling for somebody. | I always cut him. I thought that he spoiled it. | You kept yours. Bring it here. We'll look at the handwriting.
+before3.2|I taped a marriage ending. I had it for a week before I did anything, and what I did was wrong. | A form isn't nothing. | It's just very quiet. Somebody turned round, in the end. We don't know that it wasn't you.
+before3.3|I believe her. | You did sound nice. That was the real part. The words were somebody else's. | You took off the headset. It took me a lot longer.
+home1.1|Which cycle? | No, it matters. Spin's in D.
+home1.2|From up there, it's a different note. The horn. | You'd have felt it in your ribs.
+home1.3|Every house has a hum. Six of them. | You'd have known which one you were in with your eyes shut.
+home2.1|My mother came in behind the beat. My whole childhood, I slowed down for her. | I didn't know that anybody else had done that.
+home2.2|New's a sort of a hush. | You walk in, and it all stops, and you've got about two seconds to be somebody.
+home2.3|I've got eleven seconds of my daughter with a dog. | You've got a sandwich. | It's the same thing. You'd know it anywhere.
+home3.1|Twice. | She played it back. | I know what it is to play a thing back. You don't do it for the information.
+home3.2|He waits. | Do you know how hard that is? He's giving you the whole track, and he's keeping off it. | I'd answer. I'd say, "I don't know, Dad." It's a very good opening line.
+home3.3|You heard them, through the wall. | You got it right. That's what is so hard. You heard "we love this one," and it was the loudest thing that you'd ever heard. | I'd have broken a window, too.
+love1.1|Forks are worse. | We had a cello.
+love1.2|Of course it did. | You've got a lovely mic technique. It hides everything.
+love1.3|Then I won't make one. | *He doesn't. He goes on looking at you with the same face that he had before.
+love2.1|I know that tape. It's four years long, and there's nothing on it. | You keep checking that it's running.
+love2.2|They don't get louder. I used to put that in. | It was my job. Violins. In life, there's just a door.
+love2.3|I've got a scarf that's Marisol's. | It only smells of the shoe box, now. | …I still open the box slowly.
+love3.1|It was relief. It comes out as a laugh. It's the same muscles. | I've got a tape of a widow laughing. I never told her. I ought to have said, "I know what that is."
+love3.2|You had one line, and you'd rehearsed the other one. | I say "I'm listening" in my sleep. I've been told. | You could say it now, if you like. Out loud. Only so that it's been in some air.
+love3.3|It's not the last thing. | It's only the last thing on the tape. There was all of that other time, before it, when nobody'd pressed the button.
+why1.1|You flinch at the two-note ones. The trucks. | I'd wondered.
+why1.2|It's a B flat. I'd oil it with something thin. | Don't lose the rattle. That'll be him.
+why1.3|Lamps have got a hum. Sixty cycles. | People don't know why they're sad in a room, and it's a lamp.
+why2.1|It plays by itself, doesn't it? The whole scene. | You only touch the key, and it's rolling.
+why2.2|They're warmer, the calls from no place. | They ring from closer to the mouth.
+why2.3|I know that street. | I walk around people on my good side, and I hope they'll think that it's manners.
+why3.1|I'd have liked to have been in that room. | Two people, saying sorry, both of them at the same time. | That's the best sound there is. It's a mess. You can't cut it.
+why3.2|Eleven yeses. | And he'll remember the one. So do you. | You kept the bell. If he's ever within half a mile, I'll know it before you do. I'll put my finger up.
+why3.3|I've got a drawer. It's the letters from the audiologist. | There are three that I haven't opened. | …Bring yours. We'll open one each. I'll do the paper noise. I'm very good at it.
+night1.1|It must ring on the wood. | Put a cloth under it. It won't sound so much like bad news.
+night1.2|Every departure's got a rhythm. | Zip, zip, keys. I'd know it from the porch.
+night1.3|I've recorded that. | The light. It buzzes. Very slightly. It's about the friendliest thing on this hill.
+night2.1|I was wearing headphones. | I'm nearly always wearing headphones. I've missed a lot of calls by listening.
+night2.2|It gets a floor to it, doesn't it? You start to hear the room. | And then you think, "Oh. This is somewhere." And you run.
+night2.3|A whole week with nobody else's sounds in it. | You start to make some. You put the cup down harder.
+night3.1|I've got a message, too. It's from Inés. It's only breathing, and a door. | I can't get the high end anymore. I don't know if she said something. | You could listen to mine. And I could listen to yours. We'd tell each other. Only if it was all right.
+night3.2|I was one. I was the one that goes. | I heard the door, from the outside. I thought it was a very good door. | Nobody tells you that it sounds different on the inside. You could go back and ask them. I did. She was quite rude. It was wonderful.
+night3.3|At ten past two there's your bell, and there's a towhee who shouts at it. | I've got it on every Tuesday since you came. | If it wasn't there, there'd be a hole in the tape. Exactly that size. I'd never be able to patch it.
+back.before|I heard a corridor in something, today. It made me think of {k}. | It was only the wind in a pipe. I let it run.
+back.home|I had {k} going round my head. | It's in a minor key, but it's not a sad one.
+back.love|I was thinking about {k}. | I don't have a question. I just wanted you to know that it's still in the room.
+back.why|There was a squeak in the trees, and I thought of {k}. | It turned out to be a squirrel. He denied it.
+back.night|Is it {k}, again? | Come and sit on this side. I've got a tape of the sea. It's the wrong sea, but it means well.
+## bea
+ask.before|You check the exits. You did it in the coffee shop. | I do it, too. Where'd you pick that up?
+ask.home|You coil a rope like somebody showed you. | Who was it?
+ask.love|You signed the book "one," and then you looked at it. | Who's the other one?
+ask.why|I've got to ask about the bike. It's not for the form. | …There isn't a form.
+ask.night|Your lamp was on at two, and at four. I do a loop. | I'm not in uniform. What's up?
+early|Okay. That's a big one. | I'm on till six, and I'd do it badly. Don't let me off the hook, though.
+early|I heard you. | I'm going to be really honest. I nearly gave you a leaflet.
+late|You told me something, early on, and I changed the subject to parking. | That's on me. I'd like another go.
+before1.1|I knew it. | You park that bike as if it had somebody in it.
+before1.2|How many? Twenty-eight? | And you didn't lose any. I'm going to need to shake your hand.
+before1.3|I've got one as well. "Folks, the trail's closing." | You'd sell a lot more gates than me.
+before2.1|I say that. On the radio. | "Somebody's on the way." | You say it, and then you run. So that it's not a lie.
+before2.2|They bring you things. | I had a kid give me a rock, the week that I came back. He said, "It's just for holding."
+before2.3|They gave me one for the families. | It said, "Avoid the word 'found.'"
+before3.1|It's on Edie's envelope, too. "In care of," and it doesn't say who. | I've thought that they left it off by accident. | Now I think they'd left it for whoever picked it up. | That's you. You didn't lose it. You're just still walking.
+before3.2|I signed for a square. She wasn't in it, and then she was. | You filled in the form. You did it right, and it wasn't enough. | I don't have the end of this. I only know what it's like to have done it right.
+before3.3|You said it, and then you got up and you walked out. | Do you know how many people have finished that call, and had lunch?
+home1.1|That explains the towels. | You fold a towel like it's a flag.
+home1.2|Did you wear a belt? | …Sorry. It just comes out.
+home1.3|I'm not making a face. | I'm counting. I'm only making sure that they all had smoke alarms.
+home2.1|Nine years old, and you were covering for her. | You'd have been a good ranger. We're mainly covering for people.
+home2.2|They'd put you at the end of the row. | I'd have found you. I'd have had a wagon.
+home2.3|I cut mine straight across. | I'm going to go home and do triangles. I don't care. I'm thirty-eight.
+home3.1|It was the Wednesday. | I'd have given you a helicopter. I'd have closed the roads. | She knew that you were on your way. I've sat with a lot of people who were waiting. It's a different face, when somebody's on their way.
+home3.2|Mom does it on the emergency line. | I say, "Hang up, Mom," and I stand there, smiling at a phone. | He's checking in. That's all it is. You could just say, "All in."
+home3.3|You were seeing if they'd come and look for you. | I hid from you once, at the culvert. For one second. | They should have stood there in the glass, and said, "Okay. That's one window." I'd have said that.
+love1.1|Did you get the good spoon? | Tell me that you got the good spoon.
+love1.2|They let you up there with a microphone and a secret? | That's how accidents happen.
+love1.3|I'm not going to do the voice. | Three years. Okay. Thank you for telling me.
+love2.1|There's no scene. | You go back with a flashlight, and there's not a skid mark. That was Paul and me.
+love2.2|Ten years on the same platform. | I'd have moved you along. "Folks. Is somebody getting on?"
+love2.3|I've got a mitten in a drawer that isn't anybody's. | I know that it's not the same. I just thought I'd say.
+love3.1|I took my ring off, and I slept like a log. | One night. I've never told Paul. | I think your chest just knew before you did.
+love3.2|You were asked a question by somebody in a doorway, in a hurry. | Nobody gets that right. I train people for a year to get that right. | You wanted them to be okay. It's written all over it.
+love3.3|You think that it's the last thing you said. | Edie's daughter said, "Wear your scarf, Mom, for God's sake." She told me. | I said, "Did she?" And she did. She was wearing it. I'd bet you anything that they heard what you meant.
+why1.1|You go wide on the blind bends. | I clocked it. I thought, okay, that one knows.
+why1.2|I need you to oil that. It's a safety device. | …Leave a bit of the squeak.
+why1.3|Everybody's got lamps. | I've got eleven flashlights. I'm part of the problem.
+why2.1|I had a truck, that year, that I couldn't turn left in. | I went right for five months. You can get anywhere. It just takes a while.
+why2.2|"Look after it for a week." | You did. You're over-delivering.
+why2.3|I had a town like that. After. | I did my shopping in Scappoose.
+why3.1|He was all right. You SAW him be all right. | You know what I'd give? | Hang that card up. I don't care if it's got a car on it. | Put it somewhere you've got to walk past.
+why3.2|You held a line. That's all that was. | People hate you for it, and they're alive to hate you. | I'll keep an eye out for him. I don't need a photo. I'll just look for somebody who stops at the bike.
+why3.3|Drawers. | Well. I showed you mine. | We could do yours on a Tuesday. Nobody ever needed rescuing on a Tuesday. I'll bring the granola bars.
+night1.1|Mine's on my chest. | Like a cat.
+night1.2|Is there a checklist? | I shouldn't be impressed.
+night1.3|I see it from the ridge. | I've got it on the map. It just says "ok."
+night2.1|Everyone's watching something. | I was eating a sandwich when Edie's call came in. I finished it. I thought that it'd be nothing.
+night2.2|That's when I start a new sign.
+night2.3|A week. | Nope. Not here. You'd get about nine hours, and then you'd get me, with a tourniquet.
+night3.1|I'll sit with you. I've done it for people. I'm good in that chair. | We'd play it once. I'd have the radio off. | And then it's a thing that you know. You can walk around something, if you know where its edges are.
+night3.2|I'd have been out looking for you. | I'd have had forty people in a line, with their arms out. | If you've got to go, sign out. That's all I ask. Write it in the book. I can stand anything if it's in the book.
+night3.3|Ten past two. The culvert. You ring twice, for the bend. | If I don't hear it by quarter past, I've got my hat on. | I've had my hat on four times. You'd stopped to look at a heron.
+back.before|There was a kid at the gate, asking what's in your bag. I thought of {k}. | I said, "Mail."
+back.home|I had {k} on my mind on the evening loop. | I went all the way round, and I'd forgotten to be worried about anything.
+back.love|I was thinking about {k}. | I've got no advice. I threw out the leaflet.
+back.why|Something squeaked, and I said, "That's {k}." Out loud. | To a family from Ohio.
+back.night|If it's {k}, and it's late, there's a light on at the station. | I'll say I was up anyway. I will have been.
+## tomasz
+ask.before|You're strong, but in a strange place. Here. | What did you lift?
+ask.home|When you eat, you put your arm round the plate. A little. | Who was at the table?
+ask.love|You look at a pair of old people on a bench as if they'd got your seat. | Forgive me. Was there somebody?
+ask.why|A person doesn't choose a bicycle. It isn't comfortable. | What was behind you?
+ask.night|There's one good hour, for stones and for bad thoughts. It's four o'clock. | I saw that you keep it, too.
+early|That's a cornerstone. | We haven't dug the ditch yet. | Put it here. Next to me. It won't be stolen.
+early|I hear you. | I'm going to answer you slowly. It may take until the plums.
+late|You gave me something heavy, and I didn't know you enough to take the other end. | I have it now.
+before1.1|A bed has four wheels, and one of them's always a liar. | I know. I've got a cart.
+before1.2|Eleven years. | A priest gets a medal for less.
+before1.3|You'd have sold me it. | I'd have insurance on my cat.
+before2.1|It was true. | You didn't say who, and you didn't say when. It's how they taught us to talk about God.
+before2.2|I had an apprentice who smiled at me for a month. | I thought he was happy. He was looking for another job.
+before2.3|I had a little book, too. "In times of sorrow, page forty." | I'd read it in a nice voice. There was an old woman who said, "Turn the page, Father, I've heard that one."
+before3.1|You've got a letter that was never sent, and I've got two hundred that came home. | We should open a very sad post office. | He asked you, because he saw that you'd be ashamed if you didn't. It's a compliment. It's a heavy one.
+before3.2|A wall isn't one stone. | You put yours in. It was small, and it was the right way round. | Another one went on top. That's the whole trade. Nobody sees which was yours.
+before3.3|She told you that you sounded nice. | I believe she was forgiving you. While you were still doing it. | It's very hard to be forgiven by somebody who's quicker than you.
+home1.1|In my house, the stove was in the wall. | You slept with your back on it, like bread.
+home1.2|One day you'll tell me which is the best pie. | I'll go there. I'll take a bus.
+home1.3|I know this face that you mean. | I'm not making it. I was only thinking about six doors.
+home2.1|I read letters for people. In the kitchen. | There was one woman who always said, "My glasses." | She didn't have any glasses. None of us ever said.
+home2.2|You learn to come into a church quietly. Even when it's a gas station.
+home2.3|Triangles. | My mother drew a cross on the bread, before she cut it. | I'm a grown man, and I look for it.
+home3.1|You were a day late, with a card in front of you that said "soon." | I was seven years late, and I'd got a ticket. | She wasn't alone. She had your word in the room. Read twice. It's how we do the important ones.
+home3.2|I'd have given my right hand for a telephone that rang. | It's not such a good hand. But all the same. | Pick it up, my friend. Say, "Father, I'm on a hill, and I'm out of breath." It's enough.
+home3.3|My father wrote my own address on it, and he sent it back. | I've been breaking windows ever since, very politely. | You were asking a question. I'd have mended the glass, and I'd have said, "Yes. Even so."
+love1.1|We were polite, too. | It's like dying from good manners.
+love1.2|Of course it did. | A man with a stone on his foot makes a very sincere speech.
+love1.3|I'll take my cap off, then. | *He does. He holds it for a while. That's all.
+love2.1|Frost does that. It's a little water, in a little crack. | You hear nothing. In April, the wall's on the grass.
+love2.2|I bought eleven tickets for a tram. | I never went anywhere. | I understand you very well.
+love2.3|You wear out the person, and you're left with the wool. | We buried my grandmother's shawl. It was the shawl that we cried at.
+love3.1|I walked out of the seminary, and I bought an ice cream. | It was the best ice cream of my life. I've confessed to a lot of things. I never confessed to that. | You were alive. It's allowed.
+love3.2|You gave a good answer to the wrong question. | They asked, "Is there any reason?" You heard, "Do you want me to be happy?" | It's not a lie. It's a very expensive truth.
+love3.3|"Fine, go, then." | In Polish we've got fifty ways of saying it. They all mean, "Take a coat." | They'd have known. You don't live with a person and only hear the words.
+why1.1|Your hands know more than you do. | It's good that you listen to them. I didn't, and now they shout.
+why1.2|You can hear that it was loved. | It's worn on one side. Like a doorstep.
+why1.3|I've got a good lamp. I had.
+why2.1|I've got a knee that won't go on a ladder. | There's no reason. It just remembers something.
+why2.2|A week. | God also said that he'd be back soon. | …I'm sorry. It's an old joke. We tell it at Easter.
+why2.3|I know this one. They forgive you, and you've got to carry it home.
+why3.1|You'd broken his bicycle, and he brought you a car. | I'd build a chapel for that boy. | It'd be a small one. It'd have a rack outside.
+why3.2|A wall that says yes to everything is a heap. | You held. It's what it's for. | Leave the bell as it is. If he comes, he won't look for you. He'll listen for something he knows.
+why3.3|I've got a box under my bench, and it's been to Poland. | Yours has only been to the kitchen. | Bring it. I'll make some coffee, with mud in it. We'll open one, and we'll say something rude about the electricity.
+night1.1|A telephone's like a dog. | You don't really own it. You're just listening for when it wants to go out.
+night1.2|You fold it all very small. | I saw the way you pack. It's beautiful. It worried me.
+night1.3|In the window, on Christmas Eve. For the traveler. | You leave it on for yourself. It's more efficient.
+night2.1|The ones who love us call when the soup's on. | It's how you know that it's them.
+night2.2|Yes. There's a door, and there's a draft. | I know a man who's lived in that draft for thirty years.
+night2.3|It was only milk. | I had a cat at the door, at least. He'd have waited a full day before he ate me.
+night3.1|There's a letter of mine that didn't come back. | I could have asked my mother. For seven years, I didn't. | You don't open it to find out what they said. You open it so that they can stop saying it.
+night3.2|You think you've left a hole in each place. | You leave a hole, and the others lean in. It isn't good, but it stands. | Stay long enough here that it'd fall down. That's all. I'm asking you. I've got my cap in my hand.
+night3.3|At ten past two, I put down my hammer, and I look at the road. | I say to the cat that it's for my back. | There's a hollow in the step where I stand. You did that.
+back.before|I was cutting a long one, today, and I thought about {k}. | It came out very straight.
+back.home|I told the cat about {k}. | Not your name. He won't say anything.
+back.love|{K}. | I had it in my hand all the morning, like a small stone. It's gone smooth.
+back.why|I heard something that needed oil, and I thought, {k}. | I stood up. I'd got all of the way to the road.
+back.night|If it's {k}, tonight, then come and sit. | There's a stool. It's an ugly one, but it's never let anybody down.
+## kit
+ask.before|You're never late. It's kinda spooky. | What'd you do before?
+ask.home|Who used to pick you up? Like, from stuff? | I'm only asking 'cause you always look at the parking lot.
+ask.love|You had two forks in your bag. | Is there a guy? A girl? A person?
+ask.why|Okay, why the bike? | You could've just run. I'm kidding. Kind of.
+ask.night|I go by at five, and you're always already up. | That's not normal. I should know.
+early|Whoa. Okay. | I'm gonna be weird about that if I do it now. Can I, like, take it for a lap?
+early|That's a big one. | I don't want to just go, "Aw, man." You deserve more than "Aw, man."
+late|Hey. That thing that you told me, and I went and did a cartwheel. | I've had it with me for, like, sixty miles.
+before1.1|Did you ever ride on one? Down the hall? | Don't lie.
+before1.2|I'd have been under a desk. | You'd have been so nice about it.
+before1.3|Do me. Sell me one. | …Oh my God. I need insurance.
+before2.1|There was a lady at the finish who used to say that. "Somebody'll be right with you, hon." | She had oranges. I'd have died for her.
+before2.2|They'd go so easy on you. I'd have hated it.
+before2.3|He had one, too. "What did you leave out there?" | I think he'd got it out of a magazine.
+before3.1|You've had it all this time? | You ran him the last bit, man. | You just haven't got to the line yet. It's not over. I'm, like, an expert on that.
+before3.2|I had one of those. She said, "You're allowed to sit down." | I didn't do it for eleven years. But I heard it. | So, like. The kid heard you. Trust me on that.
+before3.3|You just got up and walked. In the middle. | I know that walk. | Did anybody give you a hot dog? Somebody should've given you a hot dog.
+home1.1|That sounds so good. | I'd be asleep right now. Standing up.
+home1.2|FORTY? | I ate, like, one kind of chicken.
+home1.3|I'm not making it! | …Okay, I was. I was thinking about six different toilets.
+home2.1|You slowed down for her. | Nobody ever did that for me. I didn't know it was a thing you could do.
+home2.2|Nine schools. | I only went to one, and I didn't meet anybody.
+home2.3|The triangles, though. | I'd have moved in with the sandwich.
+home3.1|You were on the way. | Like, that counts. You were running, and you were on the way, and she'd got your note. | I've had a guy stand at the finish with a stopwatch. I'd have traded it for a card.
+home3.2|Mine sent me splits. | Yours is asking if you're happy. | I'm not telling you what to do. I'd just sort of love to hear someone pick up.
+home3.3|I stopped ten feet before the end, to see what his face would do. | Same thing. Same exact window. | They should've come and sat down in the glass with you.
+love1.1|You get four and they get four? | What about the serving one? Who gets that guy?
+love1.2|You're kidding. | Were you wearing a suit? That's brutal.
+love1.3|I haven't got a face for that. I'm just gonna stand here.
+love2.1|Like when you're running, and you look down, and you're walking.
+love2.2|Ten YEARS? | I can't wait for toast.
+love2.3|I've got my dad's stopwatch. I took it. | It doesn't go. I don't know why I've still got it.
+love3.1|I laughed. | In the hot dog line. I had a number on, and I'd wrecked my whole life, and I laughed so hard that I got mustard on it. | You're okay. You were just out.
+love3.2|You froze. | It's ten feet. It's always, like, ten feet. | I'm not gonna say that you can go back and run it. You can't. But you don't have to stand there.
+love3.3|My sister said, "Whatever, go be fast." The last time, before we didn't talk for a year. | She said it like you'd say, "Be careful." | They heard "be careful." I'd put money on it.
+why1.1|You look over your shoulder, like, a lot. | I figured it was me.
+why1.2|It's a good squeak. | It sounds like a really small dog that's pleased to see you.
+why1.3|Did you get to keep a lamp?
+why2.1|My chest does that. | I'll just be lying there, and it goes, "Nope."
+why2.2|A week's, like, a joke. | He knew that it was a joke, right?
+why2.3|They come up to you with the head on one side. | I ran at night for a year.
+why3.1|He brought you a CARD? | He got hit by a car, and he went to a store, and he stood there, and he picked one out for you. | That's the most hardcore thing I ever heard. Is he okay? Does he run?
+why3.2|You held out for eleven. | That's not "one no." That's you, dragging him for eleven laps. | He'll know that bell. You don't forget something like that. I can hear a stopwatch in a parking lot.
+why3.3|I've got a card in my shoe that says what's wrong with me. | It's the same as your drawer. It's just smaller, and it smells. | We could, like, do it together. You open a letter, and I'll sit down. Both of us being so brave.
+night1.1|I put mine in the freezer. | It rang in there. The peas were freaking out.
+night1.2|I've got a move. I point behind you, and then I'm gone.
+night1.3|I use it. | Your light. I come round by the bend, and I go, "Okay. That's a person."
+night2.1|You were watching TV. That's just a thing that people do. | I hear.
+night2.2|My feet start going. | I'll be, like, in a hug, and my feet are jogging.
+night2.3|The MILK? | Oh, that's so sad. That's the saddest thing I ever heard. I hate that milk.
+night3.1|You wanna play it while we're moving? | Like, I'd run next to you. You'd have one ear in. | And if it's bad, then there'll be a hill. And if it isn't, there'll still be a hill, but you'll be, like, crying up it.
+night3.2|I'm on people's lists. I'm, like, top of Colorado. | I think you just send a cow. | Jules sends me a cow. It doesn't say anything. It's just, "Hey. Cow." You could start with a cow.
+night3.3|Ten past two, I'm on Kevin. I'm at the top. I can see you on the road, and you're, like, this big. | I always go, "There they are." Out loud. | I'd run every road in Oregon. I'm not even being nice. It'd be so easy. You're really slow.
+back.before|I was on the back half of Saltzman, thinking about {k}. | I missed my turn. I've never missed my turn.
+back.home|I told Coach about {k}. The plant. | He's grown, like, an inch.
+back.love|{K}. I dunno. | I just keep seeing it. I wanted to say that I hadn't dropped it.
+back.why|I heard a squeak, and I yelled, "Hey!" | It wasn't you. It was a guy with a stroller. But I'd been thinking about {k}, so.
+back.night|If it's {k}, just text me "up." | I'll be up. I'll text you "up."

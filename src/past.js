@@ -10,7 +10,7 @@ const mine1=s=>new Promise(r=>{dlg={...(dlg||{}),k:'you',s,n:0,t:.05,r,ch:null,h
 const meSay=async l=>{for(const s of l)await mine1(s)};
 const hearLine=(id,d,n)=>{const L=PAST[id],h=S_.past[d]+1;return pickOf(L[d+n+'.'+h]||L[d+n],1).split('|')};
 async function tellPast(id,d,asked){const r=st0(id),L=PAST[id],K=kn_(id);r.pD=S_.day;if(asked)await speak(id,L['ask.'+d][0].split('|'),'warm');
- if(!pastOf(d)){const h=PHIST[d],i=await ask0(...h.map(x=>x.l),'Not today');if(i>2||i<0){await act(pron('{n} nods. {they} won’t ask twice. You could always say it another time.',id).replace(/\. they/g,'. They').replace(/\. he /g,'. He ').replace(/\. she /g,'. She '),'warm');return}(S_.past??={})[d]=i;await mine1(h[i].l)}
+ if(!pastOf(d)){const h=PHIST[d],i=await ask0(...h.map(x=>x.l),'Not today');if(i>2||i<0){await act(pron('{n} nods. {they} won’t ask twice. You could always say it another time.',id).replace(/\. they/g,'. They').replace(/\. he /g,'. He ').replace(/\. she /g,'. She '),'warm');return}(S_.past??={})[d]=i;await mine1(h[i].l)}else if(!K[d]){if(asked&&await ask0('Tell '+pron('{them}',id),'Not today')!==0){await act('It goes by. It’ll come round again.','warm');return}await mine1(pastOf(d).l)}
  else if(asked&&await ask0('Tell '+pron('{them}',id),'Not today')!==0){await act('It goes by. It’ll come round again.','warm');return}
  const h=pastOf(d);let n=(K[d]||0)+1;
  for(;n<=3;n++){const cap=tellCap(id);S_.min+=4+n*4;if(n===3)Snd.play('close');await meSay(h.d[n-1]);K[d]=n;

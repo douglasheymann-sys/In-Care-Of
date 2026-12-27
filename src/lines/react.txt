@@ -128,6 +128,71 @@ joke+|*He laughs so hard that he has to put his hand on the wing.
 joke+|Oh, very good. | Anne would've thrown something.
 joke+|I say. | Leonard liked that one.
 joke-|Ha. | Yes. Rather.
+## oona
+share+|Oh, that's a lovely one. | Is there more of it underneath?
+share+|*She's put her pencil behind her ear. She's got one there already.
+share+|I'm going to be thinking about that in the plot. | They'll all hear about it.
+share-|That's, hang on, there's a beetle. | …I'm so sorry. Say it again. I'd only the one ear on you.
+quiet+|*You both watch a snail get to the end of a stick, and consider it.
+quiet+|You can hear it, can't you? | The damp getting on with things.
+quiet+|I didn't fill that in. | I'm quite proud of myself.
+quiet-|Did I say something? | I say a lot of things. One of them's bound to be wrong.
+joke+|*She laughs so hard that she has to hold on to a tree. The tree's rotten. It's a whole business.
+joke+|That's terrible. | I'm putting it on a label.
+joke-|Ha. | *She's gone back to the ruler. Her ears are red.
+joke-|Not that one. | You weren't to know. …Listen to me. "You weren't to know."
+## rafael
+share+|Thank you. | I'd like to keep that one. Not on the machine.
+share+|*He's turned all the way round, so that his right side's to you. He doesn't nod until you've finished.
+share+|You went down on the last word. | That's how I know that it's true.
+share-|Say that again? | …No, never mind. I got it. It was about a, yes.
+quiet+|*Nobody says anything. He looks very happy. He looks as though you'd handed him something.
+quiet+|That was forty seconds. | I didn't count. I just know.
+quiet+|You've got a very good quiet. It's got a door in it.
+quiet-|Are you still, | *He looks up, quickly. You are. "Good," he says.
+joke+|*There's no sound at all. His shoulders are going up and down. He has to take his glasses off.
+joke+|I'd put a rim shot there, but I've got my professional pride.
+joke-|I missed it. | It was the wind. Don't tell it again, it's never as good.
+joke-|Hm. | *It's a very polite "Hm." It's been ironed.
+## bea
+share+|Okay. | I'm really glad you told me that. I'm not going to do anything about it. I'm just glad.
+share+|*She's stopped scanning the trees. She's only looking at one thing.
+share+|You did that by yourself? | I'd have sent a truck.
+share-|Copy. | …Sorry. "Copy." Who says "copy"? I heard you.
+quiet+|*She turns the radio down. Then she turns it off. You both look at it.
+quiet+|This is good. | Nobody's on fire.
+quiet+|I'm just going to stand here. | It's not a patrol. I've just got nowhere that I'd sooner be.
+quiet-|What? What is it? Is it your ankle? | …You were just being quiet. Okay.
+joke+|*It's a honk. It's a real one. It comes back off the other side of the valley.
+joke+|I'm stealing that. | I've got a group of Rotarians at two.
+joke-|Ha. | *She's smiling, and she's checked her watch. She isn't wearing a watch.
+joke-|I'd normally do one back. | I haven't got one for that.
+## tomasz
+share+|So. | *He puts down what he's holding. He never does that. | Go on.
+share+|I'll put that somewhere dry.
+share+|That's a good stone. You've been carrying it badly, but it's a good stone.
+share-|Yes, yes. It's like this for everyone. | …No. That's what they used to say to me. Tell me again.
+quiet+|*He nods, very slowly, as if you'd said something wise. You go on not saying it.
+quiet+|This is how my father was with people that he liked.
+quiet+|There. You see? It holds by itself.
+quiet-|You're cold? You're hungry? | It's only that in my house, somebody quiet was somebody hungry.
+joke+|*He doesn't laugh. He picks up the hammer. About a minute later his whole back starts to shake.
+joke+|I'll tell that to Graham. | He'll say, "I'm thinking." He'll be thinking until July.
+joke-|I don't understand it. | I understand all the words.
+joke-|*He looks at you kindly. It's the way that he looks at concrete.
+## kit
+share+|No WAY. | *They've stopped bouncing. | Then what?
+share+|That's so good. | I'm gonna think about that for, like, nine miles.
+share+|You just told me that. | Like it was nothing. That wasn't nothing.
+share-|Yeah, no, totally. | *Their foot's going. | Sorry. I got about half of that. The half was great.
+quiet+|*They sit in it with you. They last almost a minute. You can see what it costs. They look delighted.
+quiet+|Is this, like, a thing? Are we having a quiet? | I love it. I'm gonna ruin it. Sorry.
+quiet+|*They've matched your breathing. They don't know that they've done it.
+quiet-|Okay well I'm gonna go round again! | *They're thirty yards off. They stop, and look back.
+joke+|*They lie down on the road to laugh properly.
+joke+|Oh my God. Say it to Kevin. | *They make you say it to the hill.
+joke-|Ha! Yeah. | *It was a good laugh. It just didn't get to the eyes.
+joke-|You did the thing that I do. | It's weird from this side.
 ## you
 1|You tell the one about the cow outside Manning that watched you change a tire and gave you nothing.
 1|You mention that you can't whistle. You demonstrate.
@@ -210,6 +275,26 @@ graham2|There are two cups out. He's pretending that there are always two cups o
 graham3|He's introduced you to the aeroplane. Formally. By your first name.
 graham4|He leaves the kettle where it is. He's never once not made tea.
 graham5|There's a new hook by the door, next to the coat. It's got nothing on it yet.
+oona2|She's cleared you a bit of log. She's put a sign on it. It says "Reserved (Large Mammal)."
+oona3|There's a jar on the shelf in the shed with your name on it. There's a leaf in it. It's from your wheel.
+oona4|She's stopped being cheerful. It's as if somebody had put down a tray.
+oona5|She hands you a slice of apple, off the knife, and goes on talking. It's the knife from the drawer.
+rafael2|He's written your name on the spine of a tape. It's in pencil. The tape's not a bird.
+rafael3|He's fixed the loose board on the porch. "I don't need the notice," he says. "I know when it's you."
+rafael4|He's standing with his left side to you. He's never done that. You see him decide to.
+rafael5|The headphones are on their nail. There's dust on them. He's looking at your mouth, and he isn't hiding it.
+bea2|She's stopped telling you about the bathroom.
+bea3|There's a second granola bar. It's the kind that you like. You never said.
+bea4|She's put a key on the desk, a small brass one. It's for the drawer. She's looking out of the window.
+bea5|She's got her hat off, and her hair's come down out of its braid, and the radio's in the other room, talking to nobody.
+tomasz2|There are two glasses on the bench. He's pretending he needs them both.
+tomasz3|He's moved the good chair. It used to face the river. Now it faces the other chair.
+tomasz4|His hand's on the table, open. He isn't hiding it. He's looking at it with you.
+tomasz5|There's a new stone in the wall by the door, a bit crooked. He's cut something on the side that nobody'll see. It's the shape of your bell.
+kit2|They came past, and then they came back. They've never come back.
+kit3|They're sitting down. It isn't for long. But they looked for somewhere to do it, and it was next to you.
+kit4|They've taken their left shoe off. There's a card in it. It's been folded so small that it looks like a stone.
+kit5|There's a chair in the van. A real one. "It's for you," they say. "Or it's for me. I haven't decided. It's a CHAIR."
 ## silence
 all|You've talked yourselves out. It's a good sort of out.
 all|Nobody says anything for a while. Something with an engine goes by, and then it's gone.
