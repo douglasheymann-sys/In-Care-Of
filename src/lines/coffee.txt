@@ -390,7 +390,7 @@ sip2|I drink it cold, in the van, at four. | Coach gets the rest. He's, like, se
 sip3|I wasn't allowed it. When I was racing. | It was on the list. "Coffee, soda, sleepovers." | I had my first one at twenty-two, and I ran to Wyoming.
 sip4|I'm not meant to have it now, either. The doctor said "limit." | I said, "Like, a mile?" | …I didn't tell you, because you were being so nice with the kettle. ? Do you want to stop? > Can we just do a small one? | A little tiny one. And you have the big one, and I'll watch.
 sip5|This is, like, a third of a cup. | It's the best coffee I ever had. I think it's because I'm not going anywhere after it.
-mine|*There are two cups. One's enormous. One's an eggcup. | That one's mine, they say, about the eggcup. | They clink it on yours so carefully. Then they get back in, and put their cold feet on you, and don't move for an hour.
+mine|*There are two cups. One's enormous. One's an eggcup. | *"That one's mine," they say, about the eggcup. | *They clink it on yours so carefully. Then they get back in, and put their cold feet on you, and don't move for an hour.
 ## celeste
 take|A square of chocolate, on the side. | Not in it. I like to be able to see where I am.
 see|You weigh it. | *She's stopped pretending to sew.

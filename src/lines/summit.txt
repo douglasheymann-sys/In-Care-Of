@@ -10,12 +10,12 @@ bench|“I came up to scatter my brother. The wind changed. He'd have loved it.�
 bench|“Bird list: 1 raven, and he was laughing.” It's signed with an L.
 bench|Handwriting that leans. “Stopped for lunch. Someone had left two cups out. I had mine, and I washed them both.”
 bench|“I have lived here for sixty years, and I never came up. Fool.”
-bux|“From the bottom: nine minutes. From the top: a lifetime. — G.” There's a small drawing of a tennis ball.
+bux|“From the bottom: nine minutes. From the top: a lifetime. G.” There's a small drawing of a tennis ball.
 bux|“My legs have resigned.”
 bux|“We were going to break up. We've got to get down first. Ask me tomorrow.” There's a second one under it. “Still going.”
 bux|“To whoever leaves the water bottle here. Thank you. I was in a bad way.”
 bux|Handwriting that leans. “It's quieter at the top than it ought to be. Rang the bell. Got one back.”
-bux|“Dad, I did it without getting off. — A.”
+bux|“Dad, I did it without getting off! A.”
 pum|“Pumpkin Ridge. No pumpkins. I want that noted.”
 pum|“You can see both my ex-husbands' houses from here.”
 pum|“I run the patch. I come up when they've all gone home. It looks like somebody spilled a lamp.” J.
@@ -43,6 +43,6 @@ zoom|“I've lived at the bottom for thirty years, and I shake my fist at them e
 marq|“The tram went over my head nine times. I waved nine times. Somebody waved back on the sixth.”
 marq|“I work up at the hospital. I take the hill on the days when somebody didn't make it. You'd be surprised how much it helps.”
 marq|“Fourteen percent. FOURTEEN.”
-marq|“Baby girl, 4:12 a.m., seven pounds. I ran down and then I ran back up. I don't know why. — her dad”
+marq|“Baby girl, 4:12 a.m., seven pounds. I ran down and then I ran back up. I don't know why. Signed, her dad”
 marq|Handwriting that leans. “You can see every house from here that I've been to. All of them had a light on. Even that one.”
 marq|“To the lady who gave me half an orange: I got the job.”

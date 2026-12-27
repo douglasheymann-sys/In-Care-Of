@@ -1,5 +1,5 @@
 ## marit
-+work|That's a proper coat. | *She turns up your cuff to look at how it's been sewn. | Somebody meant that.
++work|That's a real coat. | *She turns up your cuff to look at how it's been sewn. | Somebody meant that.
 +old|My brother had one like that. | …Suits you better.
 -loud|I heard you before I saw you. | You weren't talking.
 -neat|You'll get grease on that. | *She moves the grease.
@@ -109,7 +109,7 @@ match|I had a whole safety talk, and it's gone.
 -sport|It's plastic? | You're wearing a bag. It's a handsome bag.
 cold|In that? In November? | You're either in love, or from Florida.
 wet|Come under. Stone dries. You don't.
-match|*He looks at you, and he straightens his cap. | I should have shaved, he says.
+match|*He looks at you, and he straightens his cap. | I should have shaved.
 ## kit
 +sport|YES. Okay. Those are fast sleeves.
 +loud|I love that. | I'd see you coming round the bend, and I'd go, "There's my guy."

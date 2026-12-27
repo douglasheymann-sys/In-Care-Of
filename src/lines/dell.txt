@@ -54,14 +54,14 @@ I wrote you down for the chili. | It's not for anything. It's just chili. There'
 Somebody asked if I ever wanted kids. | I said I've got forty. | Then I went out and sat in the lumber.
 You can say if I'm talking too much. ? You're not. > Okay. | You'd tell me, though. | Okay.
 ## 3
-My dad ran this shop before me. | Same broom. | He'd stand right there. He'd say "again."
+!My dad ran this shop before me. | Same broom. | He'd stand right there. He'd say "again."
 "Again." That's it. That was the whole curriculum. | I say "nearly." | It took me years to notice that's what I do. I say "nearly" so I don't say "again."
 Ansel and I had a band. | It was two guys and one amp. ? What were you called? > "And Sons." | We thought that was so funny. We had a van with it already painted on.
-I was married to the idea of being married for a bit. | Her name was Carrie. She was great. She said it was like living with a really nice hotel. | I didn't get it. I said "thank you."
+!I was married to the idea of being married for a bit. | Her name was Carrie. She was great. She said it was like living with a really nice hotel. | I didn't get it. I said "thank you."
 My mom taught me pie. | She'd let me do the edges. She said a pie's just a letter with a lid on.
 I built my dad's bed. The last one. It goes up at the end, with a crank. | He said it squeaked. | It did not squeak.
 I didn't fall out with Ansel over a bearing. | We just needed something small enough to be angry about.
-You remembered about the mustard. | I said it one time. I don't know what to do with that. I went and told Porter.
+I don't take mustard. I tell everybody it's an allergy. | It isn't an allergy. | I've never told anybody that. I don't know why I'd tell you. It just got out.
 I know how it looks. Forty kids, everybody waving. | You can be waved at all day and nobody's come in.
 When I was ten I ran away. I got to the end of the drive, and I sat there with a suitcase. ? Did someone come and get you? > My dad came out and handed me a rake. | It was October. | I did the leaves.
 I hear you stop your bike before you get to the door. You sort of stand there a second. | I do that. At other people's doors.
@@ -92,7 +92,7 @@ My sister wanted to put him in the home. I said I'd do it. | I did it for eleven
 I hated him a bit. | I've never said that. I'm sort of looking at the door. | I hated him, and I cut his toenails, and I loved him, and I'd do it again.
 I get this feeling at about four, on a Sunday. | Like there's a phone ringing in a house I used to live in.
 I nearly went. To Portland. After the funeral. | I packed the truck. And then Mrs. Dunning's step was loose. | I'm not kidding. It was a step.
-I don't know what I like. | You asked me what I wanted on the pizza, and I made a joke. I went home and I thought, I don't know. I'm forty-one. I genuinely don't know.
+I don't know what I like. | Some guy asked me what I wanted on a pizza, and I made a joke. I went home and I thought, I don't know. I'm forty-one. I genuinely don't know.
 I'm scared of the kids growing up and it turning out I was just nice.
 There was a boy. Danny. Six years ago. | I knew something was wrong at home. I asked him if he was okay, and he said yep. Just like I say it. ? What happened? > I let him have the yep. | He's all right now. He's in Bend. But it was two more years, and I'd heard it. I know that yep. It's mine.
 If I'm not useful, I don't know what I'm doing in the room. | I mean physically. I don't know where to stand.
@@ -120,7 +120,7 @@ I said no to a committee. | I said, "No, I've got somebody at home." | They didn
 Can I just lie here and be no use at all? | How's that? Is that okay? | I'm going to try it for five minutes. Time me.
 When you kiss me I stop talking. | I heard Roz say it's a public service.
 I made you something. | It's not a birdhouse. | It's a very tall birdhouse. ? Dell. It's a bed. > It's a bed. | It goes up at one end. It doesn't squeak. I checked. It really doesn't.
-You got mad at that man in the store. For what he said to me. | I'd have let it go. | I stood behind you and I thought, oh. This is what it's like back here.
+You get mad for me. You know that? I'll tell you what some guy said to me at the counter, and I'm laughing, and you're not. | I'd have let it go. | I look at your face and I think, oh. That's what it's like back here.
 Put your feet on me. | They're freezing. | Keep them there. I'm honestly so happy about your awful feet.
 I had a dream my dad came in the shop. He looked at the bed. | He didn't say "again." | He just worked the crank, up and down, for a while.
 I don't want a sandwich ready for you every day because I'm scared you'll go. | I want it because you do the face. When you see it. | I checked. It's really just the face.
@@ -174,7 +174,7 @@ You're the only one who asks what I'm making and then waits for the end of the s
 I tell the kids it's okay to start over. | I've never done it. | I just thought somebody ought to say so.
 I still set two alarms. | The second one was for his pills. | It goes off, and I lie there, and I say "okay, Dad."
 ## 4
-I don't think I've ever been picked. | I've been handy. | It's different. You can feel the difference in your chest.
+^I don't think I've ever been picked. | I've been handy. | It's different. You can feel the difference in your chest.
 I've got this voice for the phone. | Big. | Then I hang up, and it takes a second to find the other one.
 I went to a doctor about my chest. | He said, "Is there any stress?" | I said "Nope!" so loud that the nurse came in. ? What was it? > It was that. | It was just all of that, in a row.
 He'd call out at night. My dad. | He'd call for my mother. | So I'd go in, and I'd be my mother. I'd say, "I'm here, Ray." | I never told her.

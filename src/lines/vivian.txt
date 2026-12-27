@@ -73,7 +73,7 @@ I wear the headlamp, and they think it's a joke. "There goes Viv, the miner!" | 
 I practice. | I do my apartment, in the dark. I do the stairs. | I did the whole of Alder with my eyes shut, and somebody gave me a dollar.
 I know how many steps there are to everything that I love.
 The eye doctor's got the worst lighting I've ever been in. | I told him so. I said, "How can anybody get good news in here?" | He didn't have a comeback for that. I wish he'd had a comeback.
-I can't read the cue sheets. | I say to Ruby, "Read me that one, honey, I want to hear how it sounds." | She thinks that it's a method.
+^I can't read the cue sheets. | I say to Ruby, "Read me that one, honey, I want to hear how it sounds." | She thinks that it's a method.
 My mother lost hers at seventy. | She never said. She started describing things. "That's a lovely green tree, that one." | It was a mailbox. I was so mean to her about it.
 There's a thing that happens at the edges, when you're tired. Little sparks. | They're gorgeous. I'd kill for them. I can't work out how to rig them.
 There's a girl who does the front of house. She smiles at me, and I've been smiling at a coat stand. | For a month. | She told Ruby that I'm the warmest person in the building. I am. It's just that I'm very warm to a coat stand.
@@ -85,11 +85,11 @@ I've got an offer from New York. A big one. It came in on heavy paper. | I had t
 I used to be able to tell you the time by the color of that brick. | Now I ask. | I say, "What time is it?" like a tourist.
 I'm so angry. Do you want to know how angry I am? | I threw a wrench. | I missed. Of COURSE I missed.
 I keep dropping things, and I say, "Oh, I'm so clumsy." | I was a dancer until I was sixteen. I've never been clumsy in my life. | I'd rather that they thought it.
-I don't want a cane. | I want a follow spot.
-I tell people that you're my assistant. | You carry the thing, and you say where the stairs are. | You've never once asked for a credit.
+^I don't want a cane. | I want a follow spot.
+^I tell people that you're my assistant. | You carry the thing, and you say where the stairs are. | You've never once asked for a credit.
 Everyone's so beautiful, on the edges. | I'd never have looked. I was always looking at the middle.
 I burned my hand on a lamp. I went to where it should have been. | It HAD been there. I'd moved it, I'd forgotten. | I ran it under the tap, and I called it "you son of a bitch" for about ten minutes. I don't think that I meant the lamp.
-I haven't told my sister, I haven't told Ruby. I told the ghost light. | And then I told you. So you're in good company. It never repeats a thing.
+^I haven't told my sister, I haven't told Ruby. I told the ghost light. | And then I told you. So you're in good company. It never repeats a thing.
 I can still do blue. | Blue goes last, they say. | I'm holding on to that. I'm going to be up to my neck in blue.
 ## 4
 What am I, if I can't? | Don't say, "You're still you." | I've MET me. I'm the one in the booth.
@@ -99,8 +99,8 @@ I'm not brave. | I'm just loud, in the dark.
 I turned down New York. | I said that I had a conflict. | I'm the conflict.
 I dream in it. All of it. The middle, too. | I had a dream about a teaspoon. I could see the whole teaspoon. | I woke up, and I bawled.
 If it gets to be too much. If I get mean. | I was mean to my mother. I'd like to give you a safe word. | It's "house lights." You say that, and I'll stop.
-I had a lamp swing past Ruby's head by about this much. | She thinks that it was the wind. We're INDOORS.
-Somebody's got to run it when I can't. | I'm writing it all down. "Like a stove that's been left on." "Like when somebody forgives you, but they're still in the car."
+^I had a lamp swing past Ruby's head by about this much. | She thinks that it was the wind. We're INDOORS.
+^Somebody's got to run it when I can't. | I'm writing it all down. "Like a stove that's been left on." "Like when somebody forgives you, but they're still in the car."
 I don't want to be looked after. | I'd like to be looked AT. | There's a difference. You'd never think that there was, but it's about forty feet.
 You're going to be a voice. | One day, you're only going to be a voice, and some hands. | It's a good voice. I could do a lot with that voice.
 I lay on the stage last night, and I did sunrise. By myself. I felt it on my face. | They're hot, you know? | I never thought of that. All that time, I never once felt it from down there.
@@ -131,7 +131,7 @@ I know it's you by your socks. | You've got one that whispers.
 I was mad at you this morning, and I went and stood in the hall until I'd calmed down. | It was the closet. | …I stood in the closet for twenty minutes. I'd got my dignity. I'd got a coat on my head.
 It's under B. | In the cue book. I did you a cue. | It says, "Like when you hear the wheel ticking, two blocks off, and you put the kettle on."
 ~Ruby called the show. | I sat with you, and I listened to it. | I could hear the blue. I'm telling you that I could hear it.
-Do me the sunset. | *You do her the sunset. You do it badly. You get stuck on the pink. | "What kind of pink?" she says. She's got her head on your knees.
+Do me the sunset. | *You do her the sunset. You do it badly. You get stuck on the pink. | *"What kind of pink?" she says. She's got her head on your knees.
 I picked it. The last thing. | I'm not going to tell you. | You've got a crumb on it.
 ~I've got a cane. | I taped it. Black gaff, with a white tip. | It's the chicest thing I've ever owned. A man held a door, and I said, "Thank you, I'm the lighting designer."
 ~They're naming the booth after me. | I told them that I'm not dead. | They said it's only that they'd like you to be able to find it.

@@ -82,7 +82,7 @@ night1.1|I've got one of those. A call. | I've still got the number in my wallet
 before1.1|Oh, that makes sense! | You've got the walk. There's a walk.
 before1.2|No! Fourth? I've got them in ninth! | You, you had them when they were still good.
 ask.before|So what were you, before? | You've got sort of an indoor face. I mean that nicely.
-ask.home|You did the dishes without anybody asking you. | Who raised you? I'd like to send them a chair.
+ask.home|You swept up without anybody asking you. | Who raised you? I'd like to send them a chair.
 ask.love|You don't have to, but. Was there a somebody? | You do a thing with your ring finger.
 ask.why|How come a bike? | I'd have gone for a, well, no, I wouldn't. I've got a truck I'm scared of.
 ask.night|You look wrecked. | Not bad wrecked. Is it a thinking-too-much thing? I've got that. I've got a workbench for it.
@@ -389,7 +389,7 @@ why3.3|I had all the cards. After. In a seed tray. | It was a year. Then I did t
 night2.2|I've been thinking of asking you to put something in the ground here. | Not for a reason. Only you'd have to come back and look at it.
 night2.3|I'd have come. I wouldn't have knocked. I'd have left something on the step, every day, until you had to move it to get out.
 night3.1|I think you should have it somewhere there are things growing. | It's only a thought. They don't listen, but they don't stop, either.
-night3.2|I'd be on it for a long time. I'm slow to get over things. I'm still sad about a fern. | I'm not saying don't. I'm saying it'd be a proper sad. You'd be worth one.
+night3.2|I'd be on it for a long time. I'm slow to get over things. I'm still sad about a fern. | I'm not saying don't. I'm saying it'd be a real sad. You'd be worth one.
 ## priya
 night1.1|Oh. That's why you look at it, and then you look at it again. | I thought you had really bad notifications.
 before1.1|Nights! You did NIGHTS! | Okay. What did you eat at four a.m.? Don't lie to me.
@@ -693,7 +693,7 @@ why3.3|I open every letter by the door, with my coat on. In case I've got to go.
 night1.1|I leave mine on Mam. I mean, on the loud one.
 night1.2|Is it a good routine? Is there a wave? | I'd like to see the wave.
 night1.3|It's not silly. | I thought that it was foxfire, the first night. I nearly sat down and waited.
-night2.1|I was washing up. | We're always doing something. That's what a day's made of.
+night2.1|I was doing the dishes. | We're always doing something. That's what a day's made of.
 night2.2|I used to go when they started leaving me a towel.
 night2.3|You could be dead a year up here, and be a very nice habitat. | …That was meant to be cheering. I'd notice. I'd notice by six.
 night3.1|You know roughly. | I know roughly. I know what's on all of those plates. | It might be only somebody saying what they wanted from the shop. We could sit in the shed. I'd hold the phone, and you'd hold a jar.
@@ -1206,7 +1206,7 @@ ask.home|You eat like you're expecting to be moved along. | Whose table was it?
 ask.love|You looked at that old couple on the bench. You looked at them like a bill you'd already paid. | Who was that?
 ask.why|A bicycle's a funny thing to be left with. | What was there before it?
 ask.night|You've got a look, first thing. Like something that's been out in a frost. | What is it that you sit up with?
-early|Mm. That's got a deep root on it. | I don't want to snap it. You leave it where it is, and we'll come back with a proper spade.
+early|Mm. That's got a deep root on it. | I don't want to snap it. You leave it where it is, and we'll come back with a real spade.
 early|I heard you. | I'm going to let that settle. It's a bit soon to be pulling on it.
 early|*She wipes her hands down her apron, and looks at them, and wipes them again. | I'd start taking care of you. I'd be off before you'd finished the sentence. Give me time to learn to hush.
 early|You don't put a new one straight in the ground in weather like this. | You let it stand by the wall, and get used to the place. That's all this is.
@@ -1235,7 +1235,7 @@ love1.2|At the wedding. | I SANG at mine. We ought to go on the road.
 love1.3|They tilt their heads. | "How are you doing?" As if you were a fern.
 love2.1|It'll look all right for a long time. A cut stem. | You can keep it in water, and change the water, and it'll look lovely.
 love2.2|You were waiting to be picked. | Mm. I know that bench. I've left a dent in it.
-love2.3|You wear a thing until it's only a thing. | I've got a bathrobe. I'm not going to say whose it was. It's a terrible dressing gown.
+love2.3|You wear a thing until it's only a thing. | I've got a bathrobe. I'm not going to say whose it was. It's a terrible bathrobe, and it's staying.
 love3.1|You laughed. | I got home from that dentist's, with the magazine, and I went out to the kitchen, and I looked at those eleven hundred pots. And I thought, "I don't ever have to water another one of you." | I was so happy. I was happy for the entire length of a song. Nobody's ever going to hear that from me but you.
 love3.2|They stood there, and they held out the shears, and they asked you. | And you said, "Don't mind me." | I've said that all my life. I said it at a government desk. I'd like us to make a promise. The next one who asks, we're going to MIND.
 love3.3|Forty dollars. | It wasn't about the ticket. You were cross because you thought there'd be a supper to be cross at. | That's what it is to love somebody. It's being that sure. It's no sin that you were sure.

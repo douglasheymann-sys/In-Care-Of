@@ -11,7 +11,7 @@ dry|[roof/gutter/leak/drain/shelf/tarp/draft/damp/ridgeline] You did that? | *Sh
 dry|[roof/gutter/leak/drain/shelf/tarp/draft/damp/ridgeline] I'd been stepping over that since April.
 mend|It's not how I'd do it. | *She works it back and forth, three times. | It's all right.
 mend|People bring me things to fix. | They don't generally go the other way.
-fuss|Stop hovering. | *She eats it, or drinks it, or wears it. She does it facing the wall.
+fuss|Stop hovering. | *She lets you do it, though. She looks at the wall the whole time you're doing it.
 fuss|I've got arms.
 deep|You keep doing that. | I keep noticing.
 deep|I don't know what to do with it. | …Don't stop.
@@ -30,7 +30,7 @@ dry|[roof/gutter/leak/drain/shelf/tarp/draft/damp/ridgeline] I've fixed everyone
 mend|Would you look at that. | No, look at it. That's a good join. I'm getting emotional about a join.
 mend|I never get to be the one who holds the light. | I like it over here.
 fuss|I'm blushing. Am I blushing? | I can feel it in my neck.
-deep|Nobody's done for me since, like. | *He looks at the ceiling for a while. | It's a good ceiling. I put it up.
+deep|Nobody's looked after me since, like. | *He looks at the ceiling for a while. | It's a good ceiling. I put it up.
 deep|You didn't make a list, or anything. | I'd have made a list. I'd have told you about the list.
 again|You just DID that. You're going to spoil me. | Keep going.
 ## june
@@ -361,10 +361,10 @@ water|I tell everybody else. | "Water at the roots, and in the morning." Listen 
 rest|There's a tray wants turning. | *You turn the tray. When you look round, she's got her boots off.
 rest|*She sleeps on the peat sacks with one hand open. You've never seen it open before.
 warm|[cup/soup/blanket/bottle/brick] Mm. | You had that by the fire. You thought about it before you came.
-warm|My feet are cold. I didn't say so. | How'd you know that? I never told my feet that they could talk.
+warm|[sock/feet/boot/shoe/water bottle/blanket] My feet are cold. I didn't say so. | How'd you know that? I never told my feet that they could talk.
 dry|[coat up/hang] I'm not sugar. | *But she stands there and lets you hang up the coat.
 dry|[towel] Put it round the both of us. | It's a big towel. Don't be foolish.
-mend|You sharpened them. | *She tries the edge on a leaf. It falls without a sound. She looks at you a good while.
+mend|[sharpen/blade/edge/pruner] You sharpened them. | *She tries the edge on a leaf. It falls without a sound. She looks at you a good while.
 mend|You sewed that glove. | With green thread. You went and found green.
 fuss|All right. I'm not a cutting. You can let go.
 deep|I keep on waiting to find out what it's for.

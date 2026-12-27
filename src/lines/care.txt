@@ -25,7 +25,7 @@ food|i:butter i:chant in|h|Cook mushrooms in butter|You find a pan. It smells li
 food|i:cheese|q|Cut a piece of cheese|You hold it out on the knife, and turn the handle round first.
 food|i:honey|f|A spoon of honey|You say that it's medicine. You've no idea if it's medicine.
 food|$4 town|f|Go and get lunch|You're gone for ten minutes, and you come back with two paper bags and a story about the line.
-food|$6 town|f|Buy {them} a proper dinner|You sit across from each other. For a while the only sound is forks.
+food|$6 town|f|Buy {them} a real dinner|You sit across from each other. For a while the only sound is forks.
 food|$3 town morn|f|Fetch breakfast|You carry it down the street with one hand on top so it stays warm.
 food|$5 h|f|Bring a paper plate from Rosa's|She's put extra on. She looked past you to see who it was for.
 food|$2 v|f|Fetch the last roll from June's|"It's the ugly one," you say. It's a beautiful roll.
@@ -57,7 +57,7 @@ water|tap|h|Fetch cold water from the tap|You run it till it's cold, and carry i
 water|out tap|f|Wet a cloth and hand it over|{n} puts it on the back of {their} neck and says a word you didn't expect.
 water|in|q|Put a glass of water by {them}|You set it down where a hand will find it. A hand finds it.
 water|in|h|Put the kettle on|You find the cups by opening every cupboard but the right one.
-water|in|q|Top up the jug|It's a small thing. You do it every time, and it's always empty.
+water|in|q|Fill the water jug|It's a small thing. You do it every time, and it's always empty.
 water|in morn|h|Bring the first cup of the day|You leave it where the steam will be the first thing noticed.
 water|in t2|h|Make it the way {they} {takes/take} it|You didn't ask. You see {n} notice that you didn't ask.
 water|$2 town|f|Go and buy something cold|You run the last bit so that it's still cold when it gets there.
@@ -160,7 +160,7 @@ warm|camp|c|Bring {them} in by your fire|You give {n} the side where the smoke i
 dry|i:tarp out|h|Put up the tarp|Four knots, two trees. The rain gets louder, and it stops being about you.
 dry|i:tarp|q|Leave {them} your tarp|You fold it small, and put it where it'll be seen when the sky goes dark.
 dry|i:tarp in leak|h|Tarp the bad corner|You go up and see to it. It's four nails, and a word you don't repeat.
-dry|i:rope i:tarp leak|h|Rig a proper roof|You run a ridgeline and get it drum-tight. {n} flicks it. It sings.
+dry|i:rope i:tarp leak|h|Rig a real roof|You run a ridgeline and get it drum-tight. {n} flicks it. It sings.
 dry|i:rope wet|h|String a line to dry things on|By noon it's all socks. It looks like a very small navy.
 dry|i:duct leak|h|Tape the leak|It's not a repair. It's a promise to come back and do a repair.
 dry|i:duct wet|f|Mend {their} boot with tape|It's silver. It's horrible. It's dry.
@@ -185,11 +185,11 @@ dry|out trail wet|c|Show {them} the good hollow log|You both fit. You both say y
 dry|night|q|Leave your lights with {them}|You ride home slowly by the moon, ringing at things.
 x|night|q|Check the locks|You do it on your way out, and rattle each one, so {n} hears that it's done.
 dry|night out|c|Walk {them} to the door|You wait at the gate until there's a light on upstairs.
-dry|t2|f|Offer {them} your spare key to the camp|It's a tent. You've tied a key to the zip. It's a very funny key.
+dry|t2 leak in|f|Offer {them} your spare key to the camp|It's a tent. You've tied a key to the zip. It's a very funny key.
 dry|t2 in leak|h|Put a shelf up out of the damp|It's level. You've checked it with a marble.
 dry|t3 in leak|h|Paint over the damp|You do it twice. You leave a small sun behind the wardrobe, where nobody'll look.
-dry|t3|q|Stack {their} firewood|Bark side up. You do the whole cord, and you go home and can't lift a cup.
-dry|t4|c|Say {they} can always come to you|You say it once, quite quietly. You see it go in.
+dry|t3 leak in|q|Stack {their} firewood|Bark side up. You do the whole cord, and you go home and can't lift a cup.
+dry|t4 leak in|c|Say {they} can always come to you|You say it once, quite quietly. You see it go in.
 dry|t4 in|h|Put {their} name on the mailbox|It had been a strip of tape. You do it with a brush, and you take your time.
 dry|t5 in|c|Hang your coat up next to {theirs}|It's only a coat on a hook. You both look at it.
 dry|t5 camp|h|Make the tent bigger|You sew in a panel. It's a different green. That's the part where {n} goes.

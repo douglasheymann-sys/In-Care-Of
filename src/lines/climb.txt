@@ -275,7 +275,7 @@ wait|You stopped. | I'm the one who stops. | …It's nice down here. On this end
 drop|I had you in sight till the maple. | After the maple I just had to believe in you.
 near|Two more bends. | Unless it's changed its mind.
 top|*She takes the hat off. It's a small ceremony. | All that out there, and I don't have to count any of it.
-ask|Count it with her > One river. Two bridges. One idiot in shorts. | *She leans on you. | Two of us. All in.|Do you ever come up here off duty? > This is the first time. | I didn't know if it'd let me.|Put her hat on > *It comes down over your ears. She looks at you for so long that you check your brakes. | Regulation, she says. Her voice isn't.
+ask|Count it with her > One river. Two bridges. One idiot in shorts. | *She leans on you. | Two of us. All in.|Do you ever come up here off duty? > This is the first time. | I didn't know if it'd let me.|Put her hat on > *It comes down over your ears. She looks at you for so long that you check your brakes. | *"Regulation," she says. Her voice isn't.
 book|*She checks the book for litter, and tidies it, and only then writes “B.”, and passes you the pencil.
 end|I'm off the clock till that gate. | *She goes through every puddle there is between here and the gate.
 top2|Somebody's carved a heart in the bench. | I have to report that. | *She looks at it a while longer. | …Monday.
@@ -428,9 +428,9 @@ crack|*The song's stopped. She's got both her hands on the bars, and her head do
 wait|I told you to go on. | And you just stood there. | *She wipes her face with her glove. "Good," she says.
 drop|You got to the top, then. | I heard that you did. The birds went up.
 near|I can feel the wind come over. | That's what that is, that cool. That's the other side.
-top|*She gets to the top, and gets off, and she sings the last line out over the edge of it, all the way open. Down on the flat, a dog answers.
+top|*She walks out to where the road stops being road, and she sings the last line out over the edge, all the way open. Down on the flat, a dog answers.
 ask|Take the low part > *You take the low part. She leans on your shoulder, and then she leans a bit more.|What do you need? > *She gives you the look that she gives a cane with a good bud on it. | Water. A sit-down. And you. | I'll have them in any order.|You were strong > I was slow. | I was slow, and I sat down twice, and you were there both times. | You can tell people THAT.
-book|*She writes the two of you down as a cross: her letter, a small ×, and yours. “That's how you do it with roses,” she says. “Then you wait and see.”
+book|*She writes the two of you down as a cross: her letter, a small x, and yours. “That's how you do it with roses,” she says. “Then you wait and see.”
 end|*She sings going down, too. It's a different song. She won't tell you what it is, and then at the bottom she says it's about a hill.
 top2|*She's got clippers in her sock. She's tidied up the bramble by the marker before you've got your helmet off. | What? It was going to have somebody's eye out.
 end2|I'm going to say something nice to you at the bottom. | *She takes her time about getting there. She keeps looking over to see you wait for it. | *It's worth it.

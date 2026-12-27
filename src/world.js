@@ -109,7 +109,7 @@ add('kiosk',57.2,69.4,{sh:6,id:'board1'});add('fixit',63.2,69.6,{sh:4,id:'fix'})
 add('sg_vern',55.5,92,{sh:4});add('sg_ander',53.5,71.5,{sh:4});add('sg_lake',95,51,{sh:4});add('sg_hawk',75.8,43.4,{sh:4});add('sg_stub',109,181.2,{sh:4});add('sg_hood',106.4,173.4,{sh:4});add('sg_bux',120,204.6,{sh:4});add('sg_banks',131.6,247.6,{sh:4});add('sg_hill',148.6,290.8,{sh:4});add('sg_nobike',144.6,340,{sh:4});add('sg_wet',137,335.6,{sh:4});add('sg_teo',163.6,287,{sh:4});
 add('roztruck',77.5,56.6,{sh:10});add('bench',75.3,53.4,{sh:6});add('bench',141,174.7,{sh:5,id:'overlook'});add('bench',109,75.4,{sh:5});add('bench',35,47.95+1.6,{sh:4});add('bench',160,318.9,{sh:4});add('bench',116,49.6,{sh:5});
 add('firepit',71.5,77,{sh:6,id:'parkfire'});add('log',69.6,77.4,{sh:4});add('log',73.6,77.2,{sh:4});add('log',71.5,79.2,{sh:4});
-add('railcar',98,131,{sh:14,id:'railcar'});add('logs',76.6,110.4);add('stump',80.6,112.6);add('branch',79,107.5,{s:0,id:'limb'});add('logs',42.6,127.6);add('crate',69.4,57.4);add('board',46.9,44.2,{sh:3});add('crate',42,44.1);
+add('railcar',98,131,{sh:14,id:'railcar'});add('logs',76.6,110.4);add('stump',80.6,112.6);add('branch',79,107.5,{s:0,id:'limb'});add('logs',42.6,127.6);add('crate',69.4,57.4);add('board',46.9,44.2,{sh:3,id:'bakeb'});add('crate',42,44.1);
 add('dahl0',168.5,281.2,{s:0});add('dahl1',171.8,281.2,{s:0});add('dahl2',175,281.2,{s:0});add('dahl1',168.5,283,{s:0});add('dahl2',171.8,283,{s:0});add('dahl0',175,283,{s:0});add('dahl0',168.5,284.8,{s:0});add('dahlx',171.5,284.9,{s:0,id:'dahlx'});
 for(let y=274;y<279;y+=1.1)for(let x=113.5;x<136;x+=3)add('corn',x,y,{s:0});
 for(let i=0;i<26;i++)add('pumpkin',115+hash(i,1)*22,259+hash(i,2)*10.6,{s:0});for(let i=0;i<6;i++)add('bale',159+hash(i,3)*26,262+(i%3)*3,{sh:6});

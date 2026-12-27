@@ -86,7 +86,7 @@ I'm not scared of dying. | I'm scared of the bit before. In a chair by a window,
 The company sent me a clock. | For thirty-one years. | It runs slow. I wrote and told them. I said it was perfect.
 I never stopped anywhere long enough to find out if I was good at it.
 You ever drive past your own life? | I did. | It had the porch light on.
-That bag I keep packed. | You know I check it? Every night. I put my hand on it. | Like you'd check a stove.
+^That bag I keep packed. | You know I check it? Every night. I put my hand on it. | Like you'd check a stove.
 Everyone I ran with is dead or in Arizona.
 I say "somebody ought to," and I look round, and it's me, and I'm fifty-two, and it's raining.
 I called Eddie. | Last year. I got his wife. | She said, "Are you Roz? He still tells the car wash." ? Did you talk to him? > I said wrong number. | She said, "Okay, Roz."

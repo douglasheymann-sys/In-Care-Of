@@ -89,17 +89,17 @@ Imani told me about the form, and the one line. | I told her about page five. | 
 I keep the first printing behind the glue. | I'm not hiding it. | …I'm hiding it.
 I used to correct his proofs in green. | He said that red was unkind. | He was perfectly right. He's right about a good many things, that's what was so tiring.
 It's a strange thing to be good at. Making something last that you didn't make.
-There's a gap on that shelf. It's for the twentieth. | It's been a gap since January. | It's a very patient gap.
+^There's a gap on that shelf. It's for the twentieth. | It's been a gap since January. | It's a very patient gap.
 When I'm nervous I turn to the back. | I did it with you. | It wasn't there. I got quite dizzy.
 You brought me water, and you stood there until I'd drunk it. | Nobody's supervised me since 1989. | I didn't hate it.
 He never lost his temper. He'd only go quiet, and then he'd publish.
 I took the folder out of the book in my head a hundred times. | It never occurred to me to go and look in the box. | That's the difference between us, I expect.
 ## 4
-I'm afraid of it. The page. | I can mend anything that's happened. | I don't know how you sit in front of something that hasn't.
-What if I sit down to write, and it turns out that he was right to take me out?
+^I'm afraid of it. The page. | I can mend anything that's happened. | I don't know how you sit in front of something that hasn't.
+^What if I sit down to write, and it turns out that he was right to take me out?
 I left the dedication on the counter, in that shop. I'd torn it. The whole page. | I've never torn a page in my life. | I went back, and paid for it, and I couldn't say what I'd done. I said, "It was damaged."
 I've a letter from him. It came last spring. | He's got a new one. He can't get the end. | He asks if I'd "glance at it."
-I glanced at it. | I'm not proud. I had the ending by the time I'd taken my coat off. | It's in that drawer. I haven't sent it. I haven't burned it.
+^I glanced at it. | I'm not proud. I had the ending by the time I'd taken my coat off. | It's in that drawer. I haven't sent it. I haven't burned it.
 I lie awake, and I think, "Somebody'll do my obituary, and they'll put 'wife of.'"
 My grandmother couldn't write her name. | She made an X. She'd sew it into the spine, inside, where no one'd look. | I only found out because one broke.
 I've put my X in every book in this room. | I've never told anyone that. | You'd have to destroy it to find out.
@@ -119,7 +119,7 @@ I was so angry when I gave away that book. I slammed the little door. | I'd forg
 Don't tell me that it's good. | Tell me where you stopped.
 If I wrote it all down, and nobody wanted it. | I'd have to be a person who'd wanted something. | That's what the drawer's for. The drawer's never said no.
 I'm not frightened that you'll leave. People do. It's in most of them. | I'm frightened that I'd bind it up afterwards. So nicely. And put it on the shelf.
-I did it. Last night. I wrote a page. | I've put it under the press, with a weight on. | I think I thought that it might get out.
+~I did it. Last night. I wrote a page. | I've put it under the press, with a weight on. | I think I thought that it might get out.
 You needn't fill the silence. | I've had silence from an expert. I know the difference now. His was a door. Yours has got a chair in it.
 I said "I" in it. Four times. | I counted. It looks like a row of fence posts.
 You left your glove here. | I've had it open on the desk all day, like a book I can't get into. | It's inside out. That's you all over.
@@ -127,7 +127,7 @@ I had a pain in my side all winter, and I didn't tell a soul. | It was a stitch.
 Sit there. Where I can see you not reading it.
 I'd like to be somebody's first page. | Only once. I don't need the dedication.
 ## 5
-I sent him his ending back. | I'd written, "She wouldn't do that." And I signed it.
+~I sent him his ending back. | I'd written, "She wouldn't do that." And I signed it.
 *There's a page on the pillow. It's in pencil. At the bottom, it says, "Refreshments will be served."
 You're on page five. | It's one line. Don't make a fuss. | …Oh, go on, then. Make a fuss.
 I love you. | I tried it six ways. That one's got the fewest words in it.
