@@ -133,9 +133,9 @@ warm|i:pillow in|h|Fill a hot-water bottle|You wrap it in the pillowcase. It's a
 warm|t1|q|Stand on the windy side|You just move over. It's a good ten degrees better behind you.
 warm|t1|f|Lend {them} your jacket|It's got your day in it, and your road. The sleeves come down over {their} hands.
 warm|t1|h|Rub {their} hands between yours|You do it hard, the way you'd do a child's. Then not so hard.
-warm|in|h|Shut the window that sticks|It takes a shoulder. {n}'s been meaning to do that since spring.
+warm|in town|h|Shut the window that sticks|It takes a shoulder. {n}'s been meaning to do that since spring.
 warm|in|h|Find the draft|You go along the wall with a wet finger. It's behind the shelf. You stuff it with a sock.
-warm|in|q|Move the heater nearer|You use your foot, and you keep talking.
+warm|in town|q|Move the heater nearer|You use your foot, and you keep talking.
 warm|in|h|Hang {their} coat by the stove|When it goes back on, there's a sound you'd ride a long way to hear.
 warm|in|f|Fetch another sweater|You choose the ugly one. It's always the ugly one that's warm.
 warm|out|c|Walk faster together|You race to the next post. You let {n} win. You don't, in fact, let {them}.
@@ -185,12 +185,12 @@ dry|out trail wet|c|Show {them} the good hollow log|You both fit. You both say y
 dry|night|q|Leave your lights with {them}|You ride home slowly by the moon, ringing at things.
 x|night|q|Check the locks|You do it on your way out, and rattle each one, so {n} hears that it's done.
 dry|night out|c|Walk {them} to the door|You wait at the gate until there's a light on upstairs.
-dry|t2 leak in|f|Offer {them} your spare key to the camp|It's a tent. You've tied a key to the zip. It's a very funny key.
+rest|t2|f|Offer {them} your spare key to the camp|It's a tent. You've tied a key to the zip. It's a very funny key.
 dry|t2 in leak|h|Put a shelf up out of the damp|It's level. You've checked it with a marble.
 dry|t3 in leak|h|Paint over the damp|You do it twice. You leave a small sun behind the wardrobe, where nobody'll look.
-dry|t3 leak in|q|Stack {their} firewood|Bark side up. You do the whole cord, and you go home and can't lift a cup.
-dry|t4 leak in|c|Say {they} can always come to you|You say it once, quite quietly. You see it go in.
-dry|t4 in|h|Put {their} name on the mailbox|It had been a strip of tape. You do it with a brush, and you take your time.
+warm|t3 in|q|Stack {their} firewood|Bark side up. You do the whole cord, and you go home and can't lift a cup.
+rest|t4|c|Say {they} can always come to you|You say it once, quite quietly. You see it go in.
+mend|t4 in|h|Put {their} name on the mailbox|It had been a strip of tape. You do it with a brush, and you take your time.
 dry|t5 in|c|Hang your coat up next to {theirs}|It's only a coat on a hook. You both look at it.
 dry|t5 camp|h|Make the tent bigger|You sew in a panel. It's a different green. That's the part where {n} goes.
 dry|camp rain|c|Get {them} into the tent|You sit there knee to knee, listening to it try to get in.

@@ -74,7 +74,7 @@ const LMEM=[['A man on a ladder, painting VIEW LOTS on a sheet of tin. It’s ra
  ['A sign going up. HILLSIDE comes down and is leaned on a tree. Somebody pats it.','You see where they leaned it. There’s nothing there now but a very square patch of moss.'],
  ['A carrier, in a flat cap, on a bicycle older than yours. The bag says IN CARE OF, in white paint. They ring, without looking up. They’ve got a lot to get through.','You ring back. They laugh. It’s the laugh of somebody who’s been waiting years for the second half of a joke.'],
  ['The same carrier, sitting on a stone with a tin cup. There’s a second cup beside it. Nobody’s in it. It’s full.','You’ve seen that stone. You’ve put a cup on that stone.'],
- ['Snow, and one set of tire tracks, going out. You follow them till they stop. They don’t turn round. They just stop.','On the snow, where they stop, there’s a coil of blue string.'],
+ ['Snow, and one set of tire tracks, going out. You follow them till they stop. They don’t turn around. They just stop.','On the snow, where they stop, there’s a coil of blue string.'],
  ['Two people walking, not touching, in long coats. One of them is reading a letter out loud and the other’s trying to look as if they don’t mind.','At the bottom of the letter you can see who it’s from, and it’s from the one who’s reading it.'],
  ['A child with a lantern, at a bend, very serious, waving you by. “This way’s all right today,” they say. “I checked.”','You’ve gone fifty yards before you wonder who checks it.'],
  ['The carrier again. Older. They’ve stopped, with a foot down, and they’re looking along the road the way you’d look at a dog you’d had a long time.','“It doesn’t mean to lose people,” they say. “It gets lonely, and it forgets it’s a road.”'],

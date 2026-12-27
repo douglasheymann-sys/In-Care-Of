@@ -12,7 +12,7 @@ const TIES=[['marit','june',.8,'text'],['marit','roz',.7,'call'],['marit','dell'
  ['june','teo',.8,'text'],['roz','graham',.6,'call'],['ansel','linh',.7,'text'],['marit','hollis',.5,'call'],['roz','hollis',.6,'call'],['dell','hollis',.3,'call'],
  ['teo','hollis',.8,'call'],['teo','linh',.6,'text'],['teo','priya',.5,'text'],['priya','graham',.5,'call'],['hollis','priya',.6,'text'],['linh','graham',.7,'call'],['hollis','linh',.4,'text']];
 const tiesOf=id=>TIES.filter(t=>t[0]===id||t[1]===id).map(t=>[t[0]===id?t[1]:t[0],t[2],t[3]]);
-function news(k,a,x={}){const l=S_.news??=[];const o=l.find(n=>n.k===k&&n.a===a&&now_()-n.t<700);if(o)return o;const n={i:S_.ni=(S_.ni||0)+1,k,a,t:now_(),kn:{},said:{},...x};if(a)n.kn[a]=now_(),n.said[a]=1;else for(const w of {v:['roz','june'],h:['graham','hollis'],f:['bea','kit'],w:['omar','jonah']}[regHere()])n.kn[w]=now_()+20;l.push(n);if(l.length>26)l.shift();return n}
+function news(k,a,x={}){const l=S_.news??=[];const o=l.find(n=>n.k===k&&n.a===a&&now_()-n.t<700);if(o)return o;const n={i:S_.ni=(S_.ni||0)+1,k,a,t:now_(),kn:{},said:{},...x};if(k==='date'&&a)n.fr=!!st0(a).friend;if(a)n.kn[a]=now_(),n.said[a]=1;else for(const w of {v:['roz','june'],h:['graham','hollis'],f:['bea','kit'],w:['omar','jonah']}[regHere()])n.kn[w]=now_()+20;l.push(n);if(l.length>26)l.shift();return n}
 const awake=id=>!!(PLACE(id,hour())||at_(id,hour())),JUICY={kiss:1.6,stood:1.3,end:1.5,crash:1.8,drop:1.6,two:1.2,date:1.1,rude:.9,kind:.6,mend:.7,wood:.8,turned:.8};
 let spT=0;function spread(){const t=now_();for(const n of S_.news||[]){if(t-n.t>5*1440)continue;TIES.forEach(([a,b,f,how],j)=>{const ka=n.kn[a]<=t,kb=n.kn[b]<=t;if(ka===kb)return;const from=ka?a:b,to=ka?b:a;if(n.kn[to]||!awake(from)||!awake(to))return;if(hash(n.i*37+j,(t/20)|0)>f*.16*(JUICY[n.k]||.6))return;
   n.kn[to]=t+(how==='text'?2:8);n.by??={};n.by[to]=from;phoneAct(from,to,n);
@@ -41,7 +41,7 @@ const promNow=id=>(S_.prom||[]).find(p=>p.w===id&&p.day===S_.day&&hour()>=p.h-.6
 function promise(id,soft){const pl=WHO[id].plan,d=S_.day+1;(S_.f.fair??={})[d]=1;S_.prom=(S_.prom||[]).filter(p=>p.w!==id);S_.prom.push({w:id,day:d,h:pl.h,x:pl.x,y:pl.y,l:pl.l,soft});note(`${NAME(id)}: ${pl.l}, ${clock(pl.h)}${d===S_.day?' today':`, on day ${d}`}.`);return d}
 const clock=h=>`${(h|0)%12||12}${h%1?':'+String(R(h%1*60)).padStart(2,'0'):''} ${h<12?'in the morning':h<17?'in the afternoon':'in the evening'}`;
 function promTick(){for(const p of S_.prom||[]){if(p.day===S_.day&&hour()>p.h-2.2&&!p.rm){p.rm=1;sms(p.w,WHO[p.w].remind,TXO.remind,0,'remind')}
-  if(S_.day>p.day||S_.day===p.day&&hour()>=p.h+1.7){S_.prom=S_.prom.filter(q=>q!==p);const r=st0(p.w);if(p.soft){A_(p.w,.3);r.tried=1;continue}r.hurt+=1.9;r.tr-=1.6;r.why='stood';r.missed=(r.missed||0)+1;news('stood',p.w);sms(p.w,WHO[p.w].miss,TXO.miss,20,'miss');note(`You told ${NAME(p.w)} you’d be there. You weren’t.`);break}}}
+  if(S_.day>p.day||S_.day===p.day&&hour()>=p.h+1.7){S_.prom=S_.prom.filter(q=>q!==p);for(const m of S_.sms||[])if(m.w===p.w&&m.k==='remind')m.o=null;const r=st0(p.w);if(p.soft){A_(p.w,.3);r.tried=1;continue}r.hurt+=1.9;r.tr-=1.6;r.why='stood';r.missed=(r.missed||0)+1;news('stood',p.w);sms(p.w,WHO[p.w].miss,TXO.miss,20,'miss');note(`You told ${NAME(p.w)} you’d be there. You weren’t.`);break}}}
 // ---- the body
 const maxE=()=>S_.hurt&&S_.hurt.d>S_.day?82:100;
 function bodyTick(dt){const rn=wx_==='rain'&&!room&&!isDry(),cold=!room&&(night()||rn)&&warmth()<6,lo=(S_.food<15?2.1:1)*(S_.water<12?1.7:1)*(cold?1.25:1)*(rn?1.2:1)*(S_.hurt&&S_.hurt.d>S_.day?1.25:1);S_.en=clamp((S_.en??100)-dt*.05*lo*(S_.coffee>0?.35:1),0,maxE());
@@ -99,7 +99,7 @@ function traffic(dt){const busyT=night()?.45:1,here=!room&&!aboard;
     if(!why&&Math.abs(sd)<27&&ah<130&&ah>-24&&sd>0){loT=-4;lim=Math.min(lim,Math.max(44,c.want*.8))}
     // patience, then a wide pass when nobody is coming
     if(why&&ah<120&&c.v<c.want*.75)c.pt+=dt;else if(!c.pass)c.pt=Math.max(0,c.pt-dt*.5);
-    if(c.pt>2.2&&!c.pass&&!c.r.g&&!cars.some(o=>o!==c&&(Math.cos(o.a-c.a)<-.5||o.pass)&&Math.hypot(o.x-c.x,o.y-c.y)<330&&(o.x-c.x)*ca+(o.y-c.y)*sa>-20))c.pass=1;
+    if(c.pt>2.2&&!c.pass&&!c.r.g&&!cars.some(o=>o!==c&&(Math.cos(o.a-c.a)<-.5||o.pass)&&Math.hypot(o.x-c.x,o.y-c.y)<(c.pt>8?130:330)&&(o.x-c.x)*ca+(o.y-c.y)*sa>-20))c.pass=1;
     if(c.pt>6&&!c.pass&&T-(c.hk||-99)>9){c.hk=T;if(inView(c.x,c.y,0))Snd.horn(.45)}}
    else c.see=Math.max(0,c.see-dt);
    if(c.pass){loT=-23;if(ah<-46||ah>260||T-(c.pT??=T)>14){c.pass=0;c.pT=null;c.pt=0}if(ah>-30&&ah<150)lim=Math.max(why===2&&Math.abs(sd)<12?lim:Math.min(c.want,Math.max(30,ra+34)),0)}}

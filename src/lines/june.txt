@@ -86,7 +86,7 @@ I finished the shift. | Everyone always asks that. | I finished the shift, and I
 I still hear it in his voice. | When I laugh too loud. | It's not even a mean voice. That's what's so horrible.
 The notes in the bread were for him. | Every Thursday. | He used to be on the delivery route, for the restaurant supply. Now I don't know where he is. | I've been writing to a man who thought I was a lot, and I've been putting it in BREAD.
 I never wrote "come back." | I wrote things like "It rained," and "I saw a dog in a hat." | I just wanted someone who used to know me to know.
-I don't sleep, you know. In the afternoons. | I tell people I do. | I lie there and go over what I've said.
+^I don't sleep, you know. In the afternoons. | I tell people I do. | I lie there and go over what I've said.
 If you go quiet, I'll fill it up. | I'll fill it up with anything, and then I'll hate every word. | It'd help if you just said, "I'm only quiet."
 I'm so tired of being a treat. | People come in and get a bit of me, and they go home to somebody else.
 I made myself smaller for four years. | I practiced. I'd count how many things I'd said at dinner. | I got it down to six. He said, "You're in a good mood tonight."
@@ -105,16 +105,16 @@ I stopped putting notes in. | It's the third Thursday now. | I thought it'd feel
 I told Roz about table nine. | She didn't say anything. She got in the truck. | She'd looked up his address. I had to stand in front of the truck.
 I was in the middle of being hilarious, and you said, "June. How are you?" | And I just stopped. | I didn't have anything behind it. I'm so sorry about your shirt.
 I think I'm lonely the way some people are left-handed. | I've just built everything round it.
-Could you say it's not a lot? | No. Don't. I'd know I asked. | Just, some day, when I'm in full flow, sort of lean in.
+^Could you say it's not a lot? | No. Don't. I'd know I asked. | Just, some day, when I'm in full flow, sort of lean in.
 ## 5
-You leaned in. | I was doing the goose story, and you leaned IN.
+You leaned in, yesterday. | I was doing the goose story, and you leaned IN.
 I'm full of flour and I want to get in your lap. | I'm giving you four seconds to put that coffee down.
 Say my name again. | Not like you want something. | That's it. That's the one. Oh, I could eat that with a spoon.
 I slept. | In the afternoon. With the curtains open. | You were reading, and I could hear the pages, and I went out like a lamp.
 I've told you all of it now. The goose. The heels. The boat thing. | You've had the lot. ? Is that everything? > I think there's one more about a priest. | I'm keeping it for when we're old.
 You kissed me in front of the bread line. | They clapped. | Mr. Hatch hasn't clapped since the mill.
 I put a note in yours. | You ate it, didn't you. ? What did it say? > It said "don't eat this."
-I've got burns on every finger and you kissed them one at a time, like you were doing the till.
+I've got burns on every finger and you kissed them one at a time, like you were counting change.
 Come to bed. | I know it's noon. | That's my midnight. Come and be in my midnight.
 I didn't count to three. | Just now. When I hugged you. | I don't know what I got to.
 Nobody's ever stayed to do the dishes of me.
@@ -205,3 +205,4 @@ I'm the loudest I've ever been, and I'm not even tired. | Did you know it was th
 Marry me. | I'm joking. | I said it to see what it tasted like. It's got a bit of salt on it. It's good.
 Table nine rang. | I mean him. Simon. He'd heard I was happy. | I said, "I can't talk, I'm being a lot," and I hung up, and I ate a whole pie with you.
 There's more in the pan. | You know what I'm saying. | There's always going to be more in the pan.
+I love you. | *She claps both hands over her mouth. Now there's a floury hand on each side of her face. | I was going to put it in ICING.

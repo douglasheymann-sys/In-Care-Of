@@ -260,7 +260,7 @@ marit|"When did you last drink something?" she says. She's already filling the b
 dell|"You look like I feel," he says, and he gives you the good chair, and half of his sandwich, and then the other half.
 dell|He puts his coat round you, and goes on talking as if he hadn't.
 june|"You're GRAY," she says, and there's a roll in your hand, and then there's butter on it, and then there's a second one.
-june|She pushes you down onto a flour sack. "Ten minutes. I'm timing it. I'm good at timing it."
+june|She pushes you down onto the nearest thing that will hold you. "Ten minutes. I'm timing it. I'm good at timing it."
 ansel|He doesn't ask. He unscrews the thermos, and pours it, and puts it in your hand, and shuts your hand.
 ansel|He gives you the dry end of the log, and his hat, and stands where the wind's coming from.
 roz|"Get in the cab," she says. The heater's on. There's an orange, already peeled.

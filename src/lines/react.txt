@@ -1,6 +1,6 @@
 ## marit
 share+|Hm. | That's a thing to carry on a bike.
-share+|You could've said that sooner. | I'm not cross. It's only that I'd have put the kettle on.
+share+|You could've said that sooner. | I'm not mad. It's only that I'd have put the coffee on.
 share+|All right. | I've got that now. I won't drop it.
 share-|Well. | Pass me that rag.
 share-|Is that today, or a while ago? | …A while ago, then.
@@ -311,7 +311,7 @@ quiet-|Have I said something? | I sometimes have.
 joke+|*Her mouth doesn't move. The corner of her eye does. It's an enormous laugh, for her.
 joke+|I'm going to be cross about that at about three in the morning. | It's quite good.
 joke-|Yes. | I believe that's a pun. I'm sorry for your trouble.
-joke-|*She looks at you over her glasses, as though she's found a biscuit in a hymnal.
+joke-|*She looks at you over her glasses, as though she's found a cookie in a hymnal.
 ## omar
 share+|Thanks for telling me. | I'm not going to say anything. I'm just going to ride along with it for a while.
 share+|*He's turned round. He's got his back to the mountain, and he's looking at you.

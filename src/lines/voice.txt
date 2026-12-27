@@ -35,6 +35,7 @@ tmiss|Shop's open. That's all. It's just open.
 hi5|Hold this. | *It's her hand.
 hi5|You've got grease on your ear. | No, it's a good place for it.
 hi5|I heard you coming. That back brake. | I could fix it. Then I'd not hear you coming.
+cabin|*She goes round it once with her hands behind her back. She presses the door frame. She presses it again. | That'll outlast us. | *She hears what she's said. She goes and looks very hard at a hinge.
 ## dell
 any|Oh. Oh, that's, yep. | That's just what I'd have, if I'd thought of it.
 any|You went and did that. | I'm going to need a minute. I'm going to go and look at a plank.
@@ -72,6 +73,7 @@ tmiss|Made too much chili. Again. It keeps being the amount for two.
 hi5|Oh good, it's you! It could've been anybody. It's never anybody.
 hi5|I made a joke at breakfast and there was nobody there. | I've been saving it. It's not going to be worth it. Ready?
 hi5|I cut something on the first measure today. | I was thinking about you, and I didn't check. It fit. It FIT.
+cabin|You finished it. You FINISHED it. | *He's got his palm flat on the shelf, and he's gone quiet. | I make a lot of stuff for places I don't get to sit in. | Which one's my chair?
 ## june
 any|Oh, you! | *She hits you with a dish towel. It's how she says it.
 any|I was just about to do that! I wasn't. I was never going to do that.
@@ -91,7 +93,7 @@ shut|Oh! Okay! | *She turns the sign round on the door, and she turns it back. S
 told2|{A} too? | Right. Okay. I'm going to need a bigger tin. | *She laughs. It's a bit late, and a bit small, but it's hers.
 exsorry|I know you are. You've got the face. | I'm still going to be loud in the back for a bit. | Buy a roll. Buy it like a person buying a roll.
 exback|*There's a bun on the counter with your name on it. It's in icing, and she's spelled it wrong. | I was practicing. | I'm done being sad at you. I'm out of flour for it.
-shy|I burned a tray! | *She's delighted. | I've not burned a tray since I was nineteen! I was standing there with my hand on my own face!
+shy|I burned a tray! | *She's delighted. | I haven't burned a tray since I was nineteen! I was standing there with my hand on my own face!
 shy2|I put too much salt in, and Mr. Alvarez said, "Who is it?" | I said, "Who's WHAT?" | He bought two.
 again|I know you are. You've got the sorry voice. I know the sorry voice. | *She breaks a roll in half, and thinks, and gives you the half. | I'm not mad. I'm only counting. I don't like that I'm counting.
 waswe|I still make the cherry one. On Thursdays. | It sells really well! | *She wraps it a bit longer than it needs. | I don't tell anybody whose it was.
@@ -109,6 +111,7 @@ tmiss|the crows say hi. they've had 3 of your loaves
 hi5|I burned a tray, because I was thinking about your FACE.
 hi5|Okay, close your eyes. Open your mouth. | It's jam! It's only jam! Why do you look so scared?
 hi5|Somebody asked if I was in love, or if it was the oven. | I said, "Can't it be two things?"
+cabin|There's TWO CUPS on that shelf. | *She looks at you. She looks at the cups. | I held that window! That's my window! I'm going to stand here till it steams up, and I'm going to draw us.
 ## ansel
 any|Hm. | That'll do.
 any|*He nods. He puts his hat back on, and it's a bit straighter.
@@ -146,6 +149,7 @@ tmiss|Trillium's open. By the second bridge. It won't be for long.
 hi5|You walk different, when you're coming to see me. | It's faster. I've been listening to it.
 hi5|I said good morning to a jay, and I said it was from both of us.
 hi5|*He's got a leaf for you. It's got a hole in it. He holds it up, and looks at you through the hole.
+cabin|*He stops on the porch, on his own stump. He listens to the roof. | Hear that? | That's rain not coming in.
 ## roz
 any|Look at that. Somebody raised you right, or you raised yourself.
 any|You're going on the good list. | It's a short list. There's a dog on it.
@@ -183,6 +187,7 @@ tmiss|You broke down someplace, trouble? Give me a mile marker.
 hi5|There's my favorite delivery.
 hi5|I told a scale operator about you. | He said, "Is that the whole load?" I said, "That's the whole load, honey."
 hi5|You've got a way of leaning on things. | I've seen plenty of people lean. I'm only remarking on it.
+cabin|Well, look at that. A place with no wheels on it. | *She tries the bed with one hand, like a horse she's thinking of buying. | I'll be honest, honey. I parked facing in.
 ## teo
 any|*He tucks a flower behind the thing you've just done. It's his way of signing for it.
 any|You thought of me. | You were somewhere, and you thought of me, and you brought it here.
@@ -220,6 +225,7 @@ tmiss|There's a flower here that is doing your face.
 hi5|I sold all the red ones. I hid you a red one.
 hi5|A lady asked me for something that says "I'm happy." | I gave her what I'd have given you. She said, "Oh, THAT happy."
 hi5|You smell like outside. I'm outside all day, and I don't smell like that.
+cabin|There's a sill. | *He's already got something in his hand to put on it. It's in a jam jar. | A house isn't finished till something in it needs water.
 ## priya
 any|Is that for ME? | I'm going to cry, and it's nothing to do with you, it's the shift.
 any|You're so awake. | You did that with your whole brain.
@@ -257,6 +263,7 @@ tmiss|Quiet night. Nobody's been in with a joke. Just saying.
 hi5|I told a joke at handover, and everybody laughed, and I thought, "They don't even know why I'm good now."
 hi5|I had a dream that you were a spreadsheet. | It was a really NICE spreadsheet.
 hi5|*She takes your pulse. She does it with a completely straight face. | Hm. Me too.
+cabin|It's so quiet. There isn't a single fan. | *She turns all the way round, once, with her arms out. | You could sleep here in the DAY. I mean I could. I mean, hello, hi, can I?
 ## hollis
 any|Take a bow. | *They mean it. They wait until you do it.
 any|Now, that's hospitality. | I run a barn. I know it when it walks in.
@@ -294,6 +301,7 @@ tmiss|I've got a new joke and nobody who's contractually obliged.
 hi5|And who's this? Who's this I see? | It's you. I did it as a call. I couldn't stop halfway.
 hi5|I was funny all day, and I didn't hide in it once. | I kept checking. Nope. Just funny.
 hi5|Give me your worst joke. I've had good ones all day. I'm sick of them.
+cabin|*They take a breath, at the door, to announce the two of you. They look in. They let the breath go. | No. That's just a home. You don't announce that. | You wipe your feet.
 ## linh
 any|*She writes it down. You can't see what. She underlines it.
 any|Yes. | That's a very complete "yes," for her.
@@ -331,6 +339,7 @@ tmiss|No sightings. Four days.
 hi5|One. | *She writes it down. You look over her shoulder. It's under "Expected."
 hi5|I heard your bell from the far dike. | So did the geese. They didn't get up. They know you now.
 hi5|I practiced saying something nice. | *A pause. | It was better in the car.
+cabin|*She stands at the window for a long time. She moves a chair six inches. | You can see the alder from here. | …I'll want a hook. For the binoculars.
 ## graham
 any|Good heavens. | That's extraordinarily decent of you.
 any|I'd got quite used to doing without. | How foolish. Thank you.
@@ -368,6 +377,7 @@ tmiss|All quiet on this frequency. Do call in. G.
 hi5|Ah. The day's improved.
 hi5|I caught myself whistling in the hangar. | It's got a tremendous echo. Everyone knows.
 hi5|I've put you down in the log. "Visibility unlimited." | One's not supposed to be fanciful in the log.
+cabin|*He takes his cap off to come in. He looks for somewhere to put it. There's a nail by the door, and he looks at you, and you nod. | One gets used to hangars. | It's very nice to be somewhere the size of two people.
 ## oona
 any|Would you look at that. | *She does look. She gets the lens out.
 any|You're very good. You're terribly good. | I'd have died there, and been interesting to somebody.
@@ -405,6 +415,7 @@ tmiss|Found one like your ear. Come and see before it goes off
 hi5|There you are, you lovely article.
 hi5|I told a slug about you. He'd no opinion. He's never any opinion.
 hi5|I'd a look at the back of your neck, just there, and I thought, "I'd know that in a field guide."
+cabin|You mended the lot of it. With your own two hands. | *She sniffs the wall. She does it from habit. She laughs at herself. | Tell me what it smells of. Go on. Slowly.
 ## rafael
 any|Thank you. | That had a very soft landing.
 any|*He tips his head at it, as if it were the last bar of something.
@@ -442,6 +453,7 @@ tmiss|It's too quiet on my left side. It's worse on my right.
 hi5|I heard you from the road. You've got a pebble in your left shoe.
 hi5|I played the kids a recording, and I said, "What's this?" One of them said, "Somebody smiling." | It was you. You were asking about the bus.
 hi5|Stand here a moment. No, don't talk. | *He's got his eyes shut. | Thank you. That was very nice.
+cabin|*He claps, once, in the middle of the floor, and shuts his eyes. | Wood. Wool. One person who's holding their breath. | It's a very good room. It doesn't give anything back that you didn't mean.
 ## bea
 any|Okay. Wow. Somebody did a thing for the ranger.
 any|*She reaches for a granola bar, to pay you with. She stops, and puts it back, and just says thanks.
@@ -479,6 +491,7 @@ tmiss|All gates shut. All in but one.
 hi5|All present. | *She taps you on the helmet. | That's you. You're all of it.
 hi5|A lady asked me what's the best thing in the park, and I said, "They'll be here about four."
 hi5|I did an entire safety talk with a leaf stuck on my hat. | Nobody told me. You'd have told me. You'd have waited till the end.
+cabin|Is this up to code? | *She checks the chimney. She checks the latch. She checks under the bed, for some reason. | It's up to code. | *She's got her hat off. She hangs it up like she's been doing it for years.
 ## tomasz
 any|*He knocks on it, twice, with a knuckle. It's solid. He nods.
 any|This is good work. | I say this to four people. One is dead.
@@ -516,6 +529,7 @@ tmiss|Cat asks where you are. The cat. Not me.
 hi5|You ate? | *He's already looking in the jar.
 hi5|A man asked who taught me to smile. I said, "It's not a smile. It's the sun, it's in my eyes." | It was raining.
 hi5|I set four stones today, and all four are straight. | It's suspicious. I think it's you.
+cabin|*He goes straight to the hearth, and he puts his good hand on the stone. | Who laid this? It's old. He was no fool. | And the chimney, you cleaned. | *He sits down. He doesn't sit down in other people's houses.
 ## kit
 any|You did that for ME? I didn't even, like, WIN anything!
 any|*They're bouncing. They stop. They hug you, really fast, and they're off again before it's finished.
@@ -553,6 +567,7 @@ tmiss|took my pills. told nobody. telling you
 hi5|DUDE. | *That's it. That's the whole of the news.
 hi5|I walked past a hill. I looked at it, and I was like, "Not today, I've got a person."
 hi5|I got you a rock. It's from the top. | Don't worry, I WALKED up. It took so long. I saw a newt.
+cabin|You LIVE here? Like, it just stays here, and you come back to it? | *They've sat on the bed, the floor, both chairs, and the bed again. | It's so good. I don't even want to go out and come in again. I kind of do.
 ## celeste
 any|I'm not certain what one says. | "Thank you," I believe. Yes. That's the one.
 any|*She takes off her glasses, and cleans them. They were clean.
@@ -590,6 +605,7 @@ tmiss|The chapter's stopped in the middle of a.
 hi5|You've come in at exactly the right paragraph.
 hi5|I found a pressed violet in a tax manual. | I thought, "Somebody was happy in the spring of 1931, and they'd got to do their taxes."
 hi5|I was asked to recommend a love story. I said that I hadn't finished it yet.
+cabin|*She runs a finger along the shelf. There's one bag of coffee on it, and two cups. | You've left a great deal of room. | I've about nineteen things that would fit there. I'm only remarking on it.
 ## omar
 any|Well. Hey. | You're not supposed to look after the operator. It's on a sign.
 any|*He clicks the clicker, once. "That's for you," he says. "That's one."
@@ -627,6 +643,7 @@ tmiss|Clicked for you today. You weren't on. Took it off again.
 hi5|There you are. I had you from the second tower. | You wave with your whole arm. It's really easy to find.
 hi5|A kid asked me if I ever get tired of the view. | I said, "It keeps on having somebody in it."
 hi5|Mind the step. | *There isn't a step. He just wanted to hold your elbow.
+cabin|I looked for this from the top. I could only ever find the smoke. | *He goes to the window, and looks out of it, for once, from the inside. | Huh. So this is what it's like in one.
 ## vivian
 any|Oh, that's lovely. That's a lovely bit of business. | Who gave you that? You made that up?
 any|*She claps, once, with her hands up by her ear, like somebody catching a moth.
@@ -664,6 +681,7 @@ tmiss|Somebody tell me what the sky's doing. Nobody here does it right.
 hi5|Stand there. No, there. | *She turns your face with one finger. | Oh, it's wasted on daytime.
 hi5|I knew that it was you. You've got a very particular sort of blur.
 hi5|I told the crew that I was in love. They said, "Which gel?" | I've raised them right.
+cabin|Don't tell me. Fire's stage left. One window. It's low, it comes in low, and somebody's cleaned it. | *She walks to the bed, and she counts. Six. | Oh, I like this house. It's got good blocking.
 ## jonah
 any|Dude. DUDE. | Okay, I'm good. I'm normal. …DUDE.
 any|*He high-fives you, and he holds onto your hand, and he forgets to give it back.
@@ -701,6 +719,7 @@ tmiss|hey. just checking the back of the line
 hi5|HEY! It's my person! Everybody, it's my PERSON!
 hi5|I saw a dog in a sidecar today, and I couldn't tell you till NOW. It's been, like, five hours.
 hi5|I had a really quiet ten minutes, on my own. | It was okay! I was okay in it! I wanted to tell you.
+cabin|Dude, you've got a DOOR. | *He opens it, and shuts it. He opens it, and shuts it. | I'm just thinking, if somebody was late, you'd leave the light on, and they'd see it from the trail. | It's so good. Sorry. I've got something in my face.
 ## imani
 any|Mm. | *She looks at what you've done, and she looks at you. She takes her time over both.
 any|I had my mouth open to say, "You shouldn't have." | I've shut it again.
@@ -738,3 +757,4 @@ tmiss|Row by the gate's been asking after you.
 hi5|Mm-hm. I see you. | *She doesn't look up. She's smiling at a rose.
 hi5|I had one open this morning that wasn't due till next week. | I said, "Who told YOU?"
 hi5|You bring the weather in with you. | It's good. We've been needing some.
+cabin|*She stops outside before she'll come in, and looks at the ground on the south side of the step. | Something could climb there. | It'd take three years. You planning on being here in three years?

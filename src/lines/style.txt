@@ -4,7 +4,7 @@
 -loud|I heard you before I saw you. | You weren't talking.
 -neat|You'll get grease on that. | *She moves the grease.
 cold|Is that all you've got on? | *There's a sweater on a nail. She looks at you, and then she looks at the nail.
-wet|You're raining on my floor. | Buy a coat.
+wet|You've got rain in your ears. | Buy a coat.
 match|You look finished. | I don't say that about much.
 ## dell
 +easy|Hey, look at you! You look like a Saturday!
@@ -20,7 +20,7 @@ match|That all goes together! | I put on whatever's not in the washer.
 +old|Did you steal that off a grandmother? | Did she fight?
 -wild|Are you going up a mountain? | You're only going to the bank.
 cold|Where's your COAT? | Who let you out? Who's in charge of you?
-wet|Out! Out, out, you're dripping on the loaves! | Come back in, stand there, here's a towel.
+wet|You're a SPONGE! | Get under my coat. There's room. | *There isn't room. She does up the buttons anyway.
 match|You did that on purpose. | You got up this morning, and you did that on PURPOSE.
 ## ansel
 +wild|That's a good color. | You'd have to look twice for you.
@@ -131,7 +131,7 @@ cold|Aren't you cold? I'm cold, and I've got two of everything on.
 -loud|It's a great many colors. | I expect that they've been introduced.
 -sport|What's it made of? | *She touches it. She looks at her fingers. "Ah," she says. "Oil."
 cold|You've come out in your endpapers. | *She gives you a cardigan. There's a pencil in the pocket.
-wet|Not near the vellum. | …Come here, then. Come in the back. There's a stove.
+wet|You've run. Like cheap ink. | …Come here, then. It's a perfectly large umbrella.
 match|That's properly bound. | Nothing's fighting anything. I could look at it for some time. I have been.
 ## omar
 +soft|That looks warm. | I mean, it looks like it'd be nice to stand next to.
@@ -155,7 +155,7 @@ match|Somebody dressed you. | You did that? By yourself? Come here and let me se
 -neat|You look so nice! | *He's holding his hands up, away from you. They're covered in grease. He doesn't know where to put them.
 -old|It's got moths, my dude. | You're, like, sixty percent coat.
 cold|You need a cape. | *He's got a cape. Of course he's got a cape. It's got a lining.
-wet|You're soaked! That's so slippery! Get off the bike! | Get ON the couch!
+wet|You're soaked! That's so slippery! Do NOT do the hill like that! | Okay, do it once. I want to see.
 match|Whoa. It all, like, GOES. | Did somebody help you? Can they help me?
 ## imani
 +wild|Now, that's a sensible color. | You could sit down in that.
